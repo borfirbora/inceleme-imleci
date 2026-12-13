@@ -3,7 +3,10 @@ title: "İnceleme İmleci #9: Pencerelerde Paneller, Sekmeler ve Gruplar"
 description: "Bora ve Mustafa, önceki bölümlerde dış hatlarını ve standart çubuklarını inceledikleri uygulama penceresinin içine girerek paneller, sekmeler ve mantıksal grupların arayüz mimarisindeki rolünü ele alıyor. Bölümde erişilebilir Linux kurulumu üzerinden arayüz–komut satırı dengesi, sekme sayfalarının anatomisi, iç içe sekme yapıları, Windows Ayarlar örneğinde grup gezintisi tartışması ve macOS için geliştirilen Harmony ekran okuyucusunun çıkış motivasyonu değerlendiriliyor."
 categories: ["erişilebilirlik", "ekran-okuyucu", "paneller", "sekmeler", "gruplar"]
 draft: true
+date: "2026-11-23"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=6BqjuVZaSko' >}}
 
 ## Giriş
 

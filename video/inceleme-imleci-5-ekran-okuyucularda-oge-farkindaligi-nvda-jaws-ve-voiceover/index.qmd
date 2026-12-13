@@ -3,7 +3,10 @@ title: "İnceleme İmleci #5: Ekran Okuyucularda Öğe Farkındalığı: NVDA, J
 description: "Bora ve Mustafa, öğe farkındalığının neden yalnızca ileri düzey kullanıcılar için değil her ekran okuyucu kullanıcısı için temel bir kaldıraç olduğunu ve okul öncesi dönemden itibaren dokunsal arayüz eğitiminin olanaklarını tartışıyor. Windows UI Automation, macOS erişilebilirlik mimarisi ve NVDA, JAWS ile VoiceOver'ın arayüz bileşenlerini yorumlama felsefelerindeki kritik farkları keşfedin."
 categories: ["erişilebilirlik", "ekran-okuyucu", "öğe-farkındalığı", "arayüz", "kullanıcı-deneyimi"]
 draft: true
+date: "2026-10-19"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=lc8atN9j7z8' >}}
 
 ## Giriş
 

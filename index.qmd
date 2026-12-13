@@ -1,13 +1,11 @@
 ---
 title: "Anasayfa"
 listing:
-  contents: posts
-  exclude:
-    draft: true
+  contents: video
   feed: true
   sort: "date desc"
   type: default
-  categories: true
+  categories: false
   sort-ui: false
   filter-ui: false
 page-layout: full

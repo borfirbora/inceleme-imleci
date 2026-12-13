@@ -3,7 +3,10 @@ title: "İnceleme İmleci #4: Fareyi Taklit Etme, Arayüzü Keşfet | Ekran Okuy
 description: "Bora ve Mustafa Ayçelik, görenler ile görme engelliler arasındaki imleç algısı farkından yola çıkarak sistem imlecinin sınırlarını ve ekran okuyucu özel imleçlerinin sunduğu hiyerarşik keşif gücünü inceliyor. NVDA, VoiceOver ve JAWS'ın arayüz nesnelerini yorumlama felsefelerini, ebeveyn-çocuk yapısını ve 'klavyeyle gezilebiliyorsa erişilebilirdir' yanılgısını keşfedin."
 categories: ["erişilebilirlik", "ekran-okuyucu", "imleçler", "arayüz", "kullanıcı-deneyimi"]
 draft: true
+date: "2026-10-12"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=q2ZK6D-FM7I' >}}
 
 ## Giriş
 

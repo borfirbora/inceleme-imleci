@@ -3,7 +3,10 @@ title: "İnceleme İmleci #8: Pencerenin Ana Elemanları, Menü Çubukları ve D
 description: "Bora ve Mustafa, yedinci bölümde sınırlarını çizdikleri pencere kapsayıcısının içine girerek menü çubuğu, araç çubuğu, durum çubuğu ve sekme mimarisini tarihsel evrimi ve ekran okuyucu deneyimi açısından inceliyor. Bölümde klasik menülerden şerit (ribbon) ve komut çubuğu tasarımlarına geçiş, pencere–sekme ayrımıyla verimli çalışma akışları, erişim tuşları, ekmek kırıntısı (breadcrumb) gezintisi ve erişilebilir geliştirme kültürü ele alınıyor."
 categories: ["erişilebilirlik", "ekran-okuyucu", "menü-çubuğu", "sekmeler", "arayüz"]
 draft: true
+date: "2026-11-10"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=Vs_k51mn5w4' >}}
 
 ## Giriş
 

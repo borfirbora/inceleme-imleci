@@ -3,7 +3,10 @@ title: 'İnceleme İmleci #7: Arayüzün Kapsayıcısı "Pencereler", Gezinti ve
 description: "Bora ve Mustafa, altıncı bölümde bıraktıkları masaüstü yalıtımı tartışmasını Windows, macOS ve Linux kıyaslamasıyla derinleştirdikten sonra grafik arayüzlerin temel taşıyıcısı olan pencere kavramını teknik ve pratik yönleriyle ele alıyor. Bölümde pencere bileşenleri, sistem menüsü, pencere türleri, varsayılan düğme mantığı, ekran yerleşimi ve açık kaynaklı erişilebilir topluluk araçları kapsamlı biçimde inceleniyor."
 categories: ["erişilebilirlik", "ekran-okuyucu", "pencereler", "arayüz", "kullanıcı-deneyimi"]
 draft: true
+date: "2026-11-02"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=SRm-8qLhA9A' >}}
 
 ## Giriş
 

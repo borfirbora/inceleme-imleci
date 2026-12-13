@@ -3,7 +3,10 @@ title: "İnceleme İmleci #10: Masaüstü Bileşenleri Diye Başladık, Bam Teli
 description: "Bora ve Mustafa, masaüstü arayüz bileşenlerini uygulamalı incelemek üzere geliştirilen pizza siparişi simülasyonuyla başladıkları onuncu bölümde; VisionEra üzerinden yapay zekâ uygulamalarında sınırlandırılmış kullanıcı deneyimini, vibe coding ile yazılım geliştirme yaşam döngüsünü ve teknik borç gerçeğini masaya yatırıyor. Sohbet derinleştikçe gönüllülük kısır döngüsü, şeffaf topluluk finansmanı, kör topluluğundaki beceri hiyerarşileri, bağımsız hareketin dijital eksikliği ve kaybedilen zamanı geri kazanma mücadelesi açık sözlülükle tartışılıyor."
 categories: ["erişilebilirlik", "yapay-zeka", "vibe-coding", "yazılım-geliştirme", "topluluk"]
 draft: true
+date: "2026-12-08"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=BAoD53g1Iss' >}}
 
 ## Giriş
 

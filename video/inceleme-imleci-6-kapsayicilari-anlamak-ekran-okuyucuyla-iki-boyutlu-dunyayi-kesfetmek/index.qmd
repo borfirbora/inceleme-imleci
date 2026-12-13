@@ -3,7 +3,10 @@ title: "İnceleme İmleci #6: Kapsayıcıları Anlamak | Ekran Okuyucuyla İki B
 description: "Bora ve Mustafa, beşinci bölümden yarım kalan 'Eylemler' (Actions) mekanizmasının bir bileşen özelliği mi yoksa erişilebilirlik katmanı mı olduğu tartışmasını mühendislik ve son kullanıcı perspektiflerinden sonuçlandırıyor. Ardından iki boyutlu arayüzleri zihinde canlandırmanın anahtarı olan kapsayıcı (container) mantığını ve tüm pencerelerin kök taşıyıcısı olarak masaüstünün Windows, macOS ve Linux'taki yapısını inceliyorlar."
 categories: ["erişilebilirlik", "ekran-okuyucu", "kapsayıcılar", "masaüstü", "arayüz"]
 draft: true
+date: "2026-10-26"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=sPi21X0cBD0' >}}
 
 ## Giriş
 

@@ -8,7 +8,8 @@ website:
   description: "Arayüz incelemeleri ve daha neler neler..."
   site-url: https://incelemeimleci.web.app
   title: "İnceleme İmleci"
-  search: false
+  search: true
+  draft-mode: gone
   navbar:
     right:
       - about.qmd

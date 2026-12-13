@@ -2,8 +2,11 @@
 title: "İnceleme İmleci #3: Arayüz Dedikleri (2. Bölüm)"
 description: "Bora ve Mustafa, arayüz öğrenme eğrisini, görme engellilere yönelik yapılandırılmış bilgisayar eğitimi eksikliğini ve ekran okuyucuların aynı bileşenleri farklı yorumlama biçimlerini inceliyor. Grafik arayüzlerle komut satırının hibrit dengesini, mobil cihazlarda klavye-dokunmatik birleşimini ve kör kullanıcıların anlamsal kullanıcı deneyimi evrenini keşfedin."
 categories: ["erişilebilirlik", "arayüz", "kullanıcı-deneyimi", "ekran-okuyucu", "dijital-okuryazarlık"]
-draft: true
+draft: false
+date: "2026-10-05"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=WiohQOIrzQc' >}}
 
 ## Giriş
 

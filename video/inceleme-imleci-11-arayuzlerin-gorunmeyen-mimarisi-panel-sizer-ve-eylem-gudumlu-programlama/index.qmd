@@ -3,7 +3,10 @@ title: "İnceleme İmleci #11: Arayüzlerin Görünmeyen Mimarisi: Panel, Sizer 
 description: "Bora ve Mustafa, masaüstü bileşenlerini uygulamalı incelemek için hazırlanan pizza siparişi simülasyonundan önce, ekran okuyucuların doğrudan göstermediği ancak tüm pencere etkileşimini yöneten görünmeyen mimariyi —sizer, panel ve eylem güdümlü programlamayı— masaya yatırıyor. Bölümde erişilebilirlik sorunlarının geliştirme disipliniyle ilişkisi, mobil Eylemler mekanizmasının teknik doğası, etkileşim girdilerinin sınırları ve yeni kurulan İnceleme İmleci topluluğu değerlendiriliyor."
 categories: ["erişilebilirlik", "ekran-okuyucu", "arayüz-mimarisi", "eylem-güdümlü-programlama", "kullanıcı-deneyimi"]
 draft: true
+date: "2026-12-13"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=KDEY7p4_ZhI' >}}
 
 ## Giriş
 

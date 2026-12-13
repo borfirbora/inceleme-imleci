@@ -2,8 +2,11 @@
 title: "İnceleme İmleci #1: Ölçüsüz Arayüz Savunuculuğu Verimliliğini Nasıl Öldürüyor?"
 description: "Bora ve Mustafa Ayçelik, görme engelli kullanıcılar için grafik arayüzlü metin editörlerinin yarattığı gizli verimlilik kayıplarını ve işaretleme dilleri ile komut satırı araçlarının sunduğu radikal alternatifleri ele alıyor. WYSIWYG'den WYSIWYM felsefesine geçişin, Markdown, Pandoc ve temel CLI kullanımının içerik ve akademik üretimde nasıl fark yarattığını keşfedin."
 categories: ["erişilebilirlik", "markdown", "komut-satırı", "verimlilik", "ekran-okuyucu"]
-draft: true
+draft: false
+date: "2026-09-21"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=iBW-gRxYYsU' >}}
 
 ## Giriş
 

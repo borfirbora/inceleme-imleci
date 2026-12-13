@@ -2,8 +2,11 @@
 title: "İnceleme İmleci #2: Arayüz Dedikleri (1. Bölüm)"
 description: "Bora ve Mustafa, 'İnceleme İmleci' isminin ardındaki üç katmanlı felsefeden yola çıkarak arayüzlerin bir soyutlama ve nesne koleksiyonu olarak nasıl anlaşılması gerektiğini inceliyor. Görme engelli kullanıcılar için görsel yerine anlamsal etkileşimi, NVDA, JAWS ve VoiceOver arasındaki farkları ve dokunmatik ekranlarla çok kanallı geleceği keşfedin."
 categories: ["erişilebilirlik", "arayüz", "ekran-okuyucu", "nvda", "kullanıcı-deneyimi"]
-draft: true
+draft: false
+date: "2026-09-28"
 ---
+
+{{< video 'https://www.youtube.com/watch?v=pJR_UQTb6nc' >}}
 
 ## Giriş
 
