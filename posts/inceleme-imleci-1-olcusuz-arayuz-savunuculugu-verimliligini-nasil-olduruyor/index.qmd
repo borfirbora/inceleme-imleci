@@ -1,0 +1,70 @@
+---
+title: "İnceleme İmleci #1: Ölçüsüz Arayüz Savunuculuğu Verimliliğini Nasıl Öldürüyor?"
+description: "Bora ve Mustafa Ayçelik, görme engelli kullanıcılar için grafik arayüzlü metin editörlerinin yarattığı gizli verimlilik kayıplarını ve işaretleme dilleri ile komut satırı araçlarının sunduğu radikal alternatifleri ele alıyor. WYSIWYG'den WYSIWYM felsefesine geçişin, Markdown, Pandoc ve temel CLI kullanımının içerik ve akademik üretimde nasıl fark yarattığını keşfedin."
+categories: ["erişilebilirlik", "markdown", "komut-satırı", "verimlilik", "ekran-okuyucu"]
+draft: true
+---
+
+## Giriş
+
+Görme engelli bilgisayar kullanıcıları için dijital erişilebilirlik tartışmaları çoğunlukla uygulamaların ekran okuyucularla teknik olarak çalışıp çalışmadığına odaklanır. Oysa bir uygulamanın erişilebilir olması, onun verimli ve zihinsel açıdan yormayan bir üretim aracı olduğu anlamına gelmez. *İnceleme İmleci*'nin bu ilk bölümünde Bora ve sosyolog Mustafa Ayçelik, kör camiasında yeterince tartışılmayan temel bir gerilimi masaya yatırıyor: Metin yazımı, belge biçimlendirme, not alma, sunum hazırlama ve akademik üretim süreçlerinde yalnızca grafik arayüzlere bağlı kalmak, ekran okuyucu kullanıcılarının odağını ve üretkenliğini nasıl baltalıyor?
+
+Bölüm boyunca Microsoft Word ve Google Dokümanlar gibi geleneksel kelime işlemcilerin ardındaki tasarım felsefesi inceleniyor; buna karşılık Markdown, LaTeX, Pandoc, Quarto, Git ve `winget` gibi işaretleme dilleri ile komut satırı araçlarından oluşan bütüncül bir teknoloji yığını tanıtılıyor. Amaç grafik arayüzleri bütünüyle reddetmek değil, ekran okuyucunun doğrusal doğasıyla örtüşen bu yaklaşım sayesinde içerik üretiminde hız, kontrol ve sürdürülebilir erişilebilirlik kazanmanın somut yollarını ortaya koymak.
+
+## Öne Çıkan Başlıklar
+
+### 1. WYSIWYG Felsefesi ve "Ekran Okuyucu Cehennemi"
+
+Geleneksel kelime işlemcilerin temelinde **WYSIWYG** (*What You See Is What You Get* — "Ne görüyorsan onu alırsın") yaklaşımı yatar. 1970'lerin sonu ile 1990'ların başında belgelerin yazıcıdan ekranda göründüğü biçimde çıkması büyük bir sorundu; Xerox Alto gibi öncü sistemlerden bugünkü ofis yazılımlarına uzanan süreçte grafik arayüzler, kullanıcıya çıktı almadan önce görsel teyit sunmak üzere geliştirildi. Microsoft Word ve Google Dokümanlar gibi uygulamalar bu felsefeyi şerit menüler (Ribbon), yan paneller ve fare hareketlerine dayalı ("sürükle, çek, kaydır") görsel manipülasyonlarla ileri taşıdı.
+
+Ancak bu iki boyutlu ve görsel öncelikli tasarım, ekran okuyucu kullanıcılarının tek boyutlu ve doğrusal (komut ver–sonucu dinle–tekrar komut ver) etkileşim modeliyle doğrudan çatışır. Word veya Google Dokümanlar teknik olarak erişilebilir olsalar da kullanıcıyı içerik üretmekten koparıp şekil kontrolüne iter. Metnin neresinin kalın, eğik ya da başlık olduğunu anlamak için sürekli biçimlendirme teyit kısayollarına başvurmak, şerit menülerin ve dipnot/yorum panellerinin arasında dolaşmak konuşmacıların **"ekran okuyucu cehennemi"** olarak tanımladığı bir yorgunluk üretir. Üstelik bu ekosistemde erişilebilirlik son derece kırılgandır: Bir kullanıcı başlık stili kullanmak yerine yalnızca yazı tipini büyüterek görsel bir başlık oluşturduğunda, ekran okuyucu açısından semantik hiyerarşi tamamen kaybolur. Daha da önemlisi, kullanıcı basit bir not yazarken de kapsamlı bir tez hazırlarken de aynı devasa arayüz karmaşıklığına maruz kalır.
+
+### 2. WYSIWYM Yaklaşımı ve Markdown'un Gücü
+
+WYSIWYG'nin yarattığı görsel kalabalığa karşı geliştirilen **WYSIWYM** (*What You See Is What You Mean* — "Ne görüyorsan onu kastedersin") felsefesi, yazma anında biçimsel kaygıları geri plana itip kullanıcının yalnızca anlama ve niyete odaklanmasını sağlar. Akademik dünyada kökleri LaTeX'e dayanan bu yaklaşımın günlük ve profesyonel içerik üretimindeki en yalın temsilcisi, John Gruber'in 2000'lerin başında düz metin e-posta alışkanlıklarını standartlaştırarak oluşturduğu **Markdown** dilidir.
+
+Markdown'da kullanıcı imlecini metin alanından hiç ayırmadan, yalnızca standart noktalama işaretleriyle (`#` ile başlık seviyeleri, `**` ile kalın vurgu, tire veya sayılarla listeler) belgenin yapısını kesin biçimde tanımlar. Bu yapı deterministiktir: Hangi çıktı formatına dönüştürülürse dönüştürülsün, kastedilen semantik yapı eksiksiz korunur. Ekran okuyucu kullanıcıları için en büyük kazanım, noktalama okuma ayarları özelleştirildiğinde metnin biçimsel durumunun ek teyit komutlarına gerek kalmadan doğrudan okuma akışı içinde algılanabilmesidir. Ayrıca saf metin dosyaları zamana karşı dayanıklıdır; arayüzler ve yazılım sürümleri değişse de bir Markdown belgesi yıllar sonra aynı netlikle açılıp yeni dönüştürücülerle derlenebilir. Tek bir kaynak metinden Word (`.docx`), HTML web sayfası, LaTeX üzerinden baskıya hazır PDF, PowerPoint ya da mobil uyumlu ve ekran okuyucuyla rahatça kontrol edilebilen **Reveal.js** web sunumları üretmek mümkündür. Yazarken metni anında biçimlendiren canlı önizlemeli editörler ise imleç altındaki karakterleri dinamik biçimde değiştirerek ekran okuyucunun yazma ve tarama kiplerini karıştırdığından, saf metin yazıp ardından derleme yaklaşımı çok daha kararlı bir deneyim sunar.
+
+### 3. Komut Satırı Korkusunu Aşmak: Dil Bilgisi Mantığıyla CLI Kullanımı
+
+Saf metin tabanlı iş akışını güçlü kılan tamamlayıcı unsur **komut satırı arayüzüdür (CLI)**. Görme engelli kullanıcıların komut satırından çekinmesinin temel nedeni bu araçların teknik olarak zor olması değil, Türkiye'de körlere yönelik sistematik ve pedagojik bir bilgisayar eğitiminin yerleşmemiş olmasıdır. Oysa komut satırı, "yaz–Enter'a bas–sonucu dinle" döngüsüyle ekran okuyucunun doğasına en yüksek uyumu gösteren ortamdır. Yanlış bir komut yazmak bilgisayarı çökertmez; sistem yalnızca hata bildirir ve kullanıcı yukarı ok tuşuyla önceki komutu geri çağırıp tek bir harfi düzelterek işlemi yineleyebilir.
+
+Bölümde komut satırı söz diziminin, temel Türkçe cümle ögeleri ve başlangıç düzeyi İngilizce emir cümleleriyle birebir örtüştüğü somut örneklerle gösteriliyor:
+
+- **Özne (Uygulama):** İşi yapacak araç (`pandoc`, `winget`, `quarto`, `git`, `curl`).
+- **Yüklem (Eylem) ve Nesne:** Yapılacak işlem ve etkilenecek dosya veya paket (`install`, `makalem.md`).
+- **Tümleçler (Bayraklar):** İşlemin nasıl yapılacağını belirleyen standart kısa (`-o`, `-t`, `-s`) ve uzun (`--output`, `--to`, `--silent`) parametreler.
+
+Örneğin, belge dünyasının "İsviçre çakısı" sayılan **Pandoc** ile bir Markdown dosyasını MathML destekli erişilebilir matematik formülleri ve iki düzeyli içindekiler tablosuyla Word belgesine dönüştürmek tek satırlık bir komutla (`pandoc -t docx -o makalem.docx --mathml --toc --toc-depth 2 makalem.md`) saniyeler içinde tamamlanır. Benzer biçimde `winget` ile arayüzlerde "ileri–ileri" pencereleriyle uğraşmadan sessiz kurulum yapılabilir (`winget install --id <paket> --scope user --silent`), tarayıcıların durmayan güvenlik uyarı döngülerine takılmadan `curl -O <adres>` ile doğrudan dosya indirilebilir. Üstelik REAPER ses düzenleme yazılımındaki ReaConsole örneğinde görüldüğü gibi, komut satırı hızı yalnızca körlerin değil, gören profesyonellerin de aktif biçimde başvurduğu bir standarttır.
+
+### 4. Öğrenme Eğrisi Yanılgısı ve Akademik Alanda Eşitlenme
+
+Komut satırına yöneltilen en yaygın eleştiri, komut ve parametrelerin belirli bir öğrenme emeği gerektirmesidir. Konuşmacılar bu eleştirinin grafik arayüzlere dair bir yanılgıya dayandığını vurguluyor: Grafik arayüzler de sezgisel olarak "kendiliğinden" öğrenilmez. Bir ekran okuyucu kullanıcısı zaten JAWS veya NVDA kısayolları (JAWS+H, JAWS+W, JAWS+F1, Konuşma ve Ses Şemaları, Hızlı Göz Atma/Skim Reading), işletim sistemi gezinti kuralları ve kapsamlı Word kılavuzları için ciddi zaman ve zihinsel emek harcar. Üstelik yazılım güncellemeleriyle arayüzler değiştiğinde edinilen alışkanlıkların bir kısmı geçerliliğini yitirir.
+
+Buna karşın öğrenme eğrisi başta dik görünen ama yüksek geri dönüş sağlayan beceriler (Braille okuryazarlığı veya REAPER gibi profesyonel araçlar) zamanla motor beceriye dönüşerek ömür boyu konfor sağlar. Bu yaklaşım, görme engelli öğrencilerin ve akademisyenlerin gören akranlarıyla eşit koşullarda üretim yapmasının da kapısını aralar:
+
+- **İstatistik ve Sosyal Bilimler:** Görme engelli sosyal bilimciler SPSS gibi erişilebilirliği sorunlu arayüzlere mahkûm olmak yerine, bugün gören akademisyenlerin de tercih ettiği **R** diliyle bağımsız veri analizi yapabilir.
+- **Sürüm Kontrolü:** Word'ün ekran okuyucuyla takibi güç *Değişiklikleri İzle (Track Changes)* özelliği yerine **Git** tabanlı sürüm kontrolü ile belge geçmişi güvenle yönetilebilir.
+- **Bilimsel ve Matematiksel Okuryazarlık:** LaTeX ve MathML temelli üretim sayesinde görme engelli öğretmenler ve öğrenciler başkasına bağımlı kalmadan tamamen erişilebilir matematik, fizik ve kimya materyalleri oluşturabilir.
+
+### 5. İhtiyaçları Katmanlandırmak: Tasarım Ayrımı ve Hibrit Kullanım
+
+İşaretleme dillerinin sunduğu en büyük kolaylıklardan biri, **içerik üretimi ile görsel tasarımı birbirinden ayırmasıdır**. Kullanıcı yazarken yalnızca düşüncesine, başlık hiyerarşisine ve vurgularına odaklanır; satır aralığı, yazı tipi, sayfa düzeni veya kaynakça biçimi gibi görsel kurallar en sona bırakılır. Bu aşamada her seferinde sıfırdan uğraşmak yerine bir kez oluşturulan şablonlar (referans Word belgeleri, yapay zekâ desteğiyle dahi kolayca hazırlanabilen CSS stil dosyaları veya akademik atıflar için CSL dosyaları) ömür boyu yeniden kullanılabilir. Böylece karmaşıklık yalnızca gerçekten ihtiyaç duyulduğu anda devreye girer.
+
+Bölümün son kısmında önemli bir topluluk eleştirisine de yanıt veriliyor: *"Komut satırı ve metin tabanlı araçları öne çıkarmak, geliştiricilerin grafik arayüz erişilebilirliğini ihmal etmesine yol açar mı?"* Bora ve Mustafa Ayçelik, grafik arayüzlerin terk edilmesini değil **hibrit kullanımı** savunduklarının altını çiziyor. Ses düzenleme gibi alanlarda erişilebilir bir grafik arayüz hâlâ vazgeçilmezdir; ancak metin ve belge üretiminde her iş için grafik arayüze saplanıp kalmak gereksiz bir yüktür. Asıl büyük risk, komut satırını yalnızca yazılımcılara özgü aşılmaz bir duvar gibi sunarak görme engelli bireyleri çağın hibrit üretkenlik araçlarından, akademik kariyer fırsatlarından ve bağımsız bilgi üretiminden uzaklaştırmaktır.
+
+## Bölümden Kritik Notlar
+
+- **WYSIWYG vs. WYSIWYM:** WYSIWYG ("ne görüyorsan onu alırsın") görsel çıktıya odaklanırken, WYSIWYM ("ne görüyorsan onu kastedersin") semantik anlama odaklanır ve ekran okuyucunun doğrusal yapısıyla çok daha uyumludur.
+- **Erişilebilirlik ≠ Verimlilik:** Bir uygulamanın teknik olarak erişilebilir olması, aşırı arayüz kalabalığı nedeniyle içerik üretirken dikkat dağıtmadığı anlamına gelmez.
+- **Markdown ve Çoklu Çıktı:** Tek bir saf Markdown dosyasından Pandoc veya Quarto aracılığıyla Word, PDF, HTML ve erişilebilir Reveal.js sunumları tutarlı biçimde üretilebilir.
+- **Cümle Yapısıyla Komut Satırı:** Komutlar karmaşık kodlar değil; özne (araç), fiil (işlem), nesne (dosya/hedef) ve standart kısa/uzun bayraklardan (`-o`, `--toc`) oluşan yalın emir cümleleridir.
+- **İçerik ve Tasarımın Ayrıştırılması:** Yazım sırasında yalnızca içeriğe odaklanıp görsel şıklığı tekrar kullanılabilir şablonlara (Word şablonu, CSS, CSL) devretmek bilişsel yükü ciddi ölçüde azaltır.
+- **Sürüm Kontrolü ve Akademik Bağımsızlık:** Word'deki *Track Changes* yerine Git, erişilebilirliği kısıtlı istatistik arayüzleri yerine R ve denklem editörleri yerine LaTeX/MathML kullanımı akademik üretkenliği eşitler.
+- **Hibrit Arayüz Yaklaşımı:** Amaç grafik arayüzlerden vazgeçmek değil; her görev için en az sürtünme ve en yüksek verim sağlayan arayüz türünü bilinçli biçimde seçmektir.
+
+## Sonuç
+
+*İnceleme İmleci*'nin bu ilk bölümü, görme engelli kullanıcıların dijital dünyadaki tartışmasını yalnızca "erişilebilirlik talebi" sınırından çıkarıp **üretkenlik ve yetenek seti** eksenine taşıyor. Ölçüsüz biçimde her iş akışında grafik arayüzlere bağlı kalmak yerine, işaretleme dillerini ve temel komut satırı araçlarını günlük pratiğe dahil etmek; ilkokul öğrencisinden akademisyene kadar geniş bir kitleye daha hızlı, daha odaklı ve kimseye bağımlı olmayan bir üretim zemini sunuyor.
+
+Bir sonraki adım olarak, sıradaki yazınızı ya da ders notunuzu düz bir metin editöründe temel Markdown işaretleriyle yazmayı deneyebilir, ardından Pandoc ile tek bir komut çalıştırarak belgeye dönüştürmeyi veya `winget` ile basit bir uygulama kurmayı test edebilirsiniz. Bu deneyimin kendi iş akışınızda nasıl bir fark yarattığını gözlemleyip görüş ve eleştirilerinizi tartışmaya taşıyarak bu ortak gündemi büyütebilirsiniz.

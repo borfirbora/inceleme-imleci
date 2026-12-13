@@ -1,0 +1,7587 @@
+1
+00:00:10,030 --> 00:00:14,890
+Ya evet ben onu söylemiştim geçen hafta. Taplarla ben klasörlerinin dışına çıkamamam lazım.
+
+2
+00:00:14,910 --> 00:00:15,870
+Evet masa üstünden çıkmamam lazım.
+
+3
+00:00:15,870 --> 00:00:18,950
+Benim en kötü bunu F6 ile gezmem lazım.
+
+4
+00:00:19,290 --> 00:00:22,550
+Yani Windows'da öyle bir kültürel bir kısa yol tuşu oldu biliyorsun F6.
+
+5
+00:00:23,010 --> 00:00:27,330
+Uygulamanın iç bölmecikleri arasında gezmene, paneller arasında gezmene yardımcı oluyor.
+
+6
+00:00:27,390 --> 00:00:28,770
+F6, Shift, F6 bilmem ne.
+
+7
+00:00:28,870 --> 00:00:32,190
+Hatta bazı uygulamalar tribe giriyor. Ctrl F6 ve Ctrl Shift F6.
+
+8
+00:00:32,810 --> 00:00:35,270
+Ama illa bir F6 var o işin içerisinde.
+
+9
+00:00:35,510 --> 00:00:39,770
+Linux deneyim odaklı aslında. Biraz daha böyle biz kör camiası olarak şuna bir yönelsek.
+
+10
+00:00:39,770 --> 00:00:44,770
+Arkadaş 70 beğeni geçtim. 7 beğeni bile alamadık abi Mustafa'yı şöyle bir sistem almaya itelim.
+
+11
+00:00:45,090 --> 00:00:46,750
+Bekliyorum ben o videonun beğenilerini sayıyorum.
+
+12
+00:00:47,210 --> 00:00:50,150
+RAM krizi bitecek kardeşim. Onu bekliyorum.
+
+13
+00:00:50,550 --> 00:00:56,770
+Şimdi bir pencere öğelerin konulduğu bir konteyner dediğimiz gibi biz bu konteynerın ne olduğunu açıklamıştık.
+
+14
+00:00:56,850 --> 00:00:59,630
+Masa üstünün üzerinde duruyor artık. Bunlar masa üstü yapıyor bir pencere ama
+
+15
+00:00:59,630 --> 00:01:03,150
+biz pencere deyince o masa üstünün altındaki diğer öğeleri kastabiliyoruz.
+
+16
+00:01:03,210 --> 00:01:07,170
+Pratik olarak, teorik olarak değil. Bir pencerenin ama önemli özellikleri vardır.
+
+17
+00:01:07,170 --> 00:01:09,910
+Mustafa Cağustan nefret mi edecek?
+
+18
+00:01:10,710 --> 00:01:13,080
+Çok yakında.
+
+19
+00:01:15,070 --> 00:01:16,770
+Çok doğru bir zamanda.
+
+20
+00:01:17,450 --> 00:01:17,990
+Güzel bir ara.
+
+21
+00:01:18,310 --> 00:01:21,370
+Arkadaşlar gerçekten yazın. Mesela bunun benim şimdi tahminimi söyleyeceğim ama
+
+22
+00:01:21,370 --> 00:01:26,590
+hakikaten doğru mu tahmin ettim ya da doğru mu düşünüyorum diye bilemem açıkçası siz yazmazsanız.
+
+23
+00:01:26,710 --> 00:01:28,170
+Şunu söyleyecektim Bora.
+
+24
+00:01:28,330 --> 00:01:30,570
+Oğlum yazmayanın büyük harf tuşu arzalansın lan.
+
+25
+00:01:30,570 --> 00:01:36,070
+Bir köre edilebilecek en büyük haydi.
+
+26
+00:01:37,070 --> 00:01:44,060
+Bir köre yapılabilecek en büyük bir dua yaptım şu anda.
+
+27
+00:01:44,200 --> 00:01:46,100
+Benden daha kötüsü olamazsın.
+
+28
+00:01:46,620 --> 00:01:48,180
+Biz bilmiyoruz arkadaşlar.
+
+29
+00:01:48,560 --> 00:01:50,880
+Senle konuştuk ya abi geçen telefonda.
+
+30
+00:01:50,980 --> 00:01:52,360
+Bir community kuralım biz.
+
+31
+00:01:52,540 --> 00:01:52,820
+Evet.
+
+32
+00:01:52,820 --> 00:01:58,200
+Ve böyle hani yorum yazmadan ziyade böyle bir grup ortamı gibi bir şey olmalı bence bu.
+
+33
+00:01:58,960 --> 00:02:02,080
+İnsanların tepkilerini anında verebilecekleri.
+
+34
+00:02:02,180 --> 00:02:03,780
+Çünkü yorum yazma...
+
+35
+00:02:03,780 --> 00:02:05,840
+Bence bu biraz durduruyor da düşünüyorum.
+
+36
+00:02:05,980 --> 00:02:09,120
+Öyle de ben yorum yazacağım da işte bu adam bu da ne zaman okucakta.
+
+37
+00:02:09,720 --> 00:02:11,660
+İşte ne zaman cevapacaklar.
+
+38
+00:02:11,840 --> 00:02:15,520
+İnsanlar biraz artık instant messaging olayına kaydı ya hani dinamik.
+
+39
+00:02:15,760 --> 00:02:18,140
+Evet bir grup, bir community'ye ihtiyacımız var.
+
+40
+00:02:18,140 --> 00:02:20,320
+Şimdi ben normalde şey de yaptım biliyorsun.
+
+41
+00:02:22,780 --> 00:02:25,780
+Merhabalar değerli Baba Programlar kanalı takipçileri.
+
+42
+00:02:26,180 --> 00:02:29,740
+İnceleme imlecenin Yepis Yeni bölümüyle sizlerle birlikteyiz.
+
+43
+00:02:29,860 --> 00:02:30,900
+Sayın Ayşelik hoş geldin.
+
+44
+00:02:31,000 --> 00:02:31,260
+Evet.
+
+45
+00:02:31,820 --> 00:02:33,140
+Bu hoş bulduk Baracığım.
+
+46
+00:02:33,240 --> 00:02:36,120
+Bu sıfatımsı yani onu da tutmasına sevindi.
+
+47
+00:02:36,300 --> 00:02:37,260
+Yepis Yeni bölümü.
+
+48
+00:02:37,500 --> 00:02:37,660
+Evet.
+
+49
+00:02:37,660 --> 00:02:40,000
+Yepis Yeni bir bölümle karşınızdayız arkadaşlar.
+
+50
+00:02:40,260 --> 00:02:42,760
+Geçen hafta çok enteresan bir yerde bıraktık.
+
+51
+00:02:43,100 --> 00:02:45,520
+Şimdi de kaldığımız yerden devam edeceğiz.
+
+52
+00:02:45,700 --> 00:02:47,240
+Tam masanın üstünde bıraktık.
+
+53
+00:02:47,360 --> 00:02:47,460
+Evet.
+
+54
+00:02:47,460 --> 00:02:50,420
+Evet yani benim eşyalarım hala aynı yerde bu arada.
+
+55
+00:02:50,620 --> 00:02:52,600
+Klavyem aynı, bilgisayarın yeri aynı.
+
+56
+00:02:52,780 --> 00:02:55,020
+Masaya götürünce hepsi beraber geliyor benimle falan.
+
+57
+00:02:55,040 --> 00:02:55,960
+İstikrar bu arada mısın?
+
+58
+00:02:56,040 --> 00:02:57,120
+Tabii ben düzeni seviyorum.
+
+59
+00:02:57,280 --> 00:03:00,140
+Yani özel çalışma masamın belli bir sistemi olmasını severim.
+
+60
+00:03:00,220 --> 00:03:01,600
+Hatta kurcalanmasından nefet ederim?
+
+61
+00:03:01,860 --> 00:03:02,900
+Tiksinelim kurcalanmasından.
+
+62
+00:03:03,040 --> 00:03:03,520
+Yani olmaz.
+
+63
+00:03:03,720 --> 00:03:03,840
+Evet.
+
+64
+00:03:03,940 --> 00:03:04,460
+O şimdi şeyden...
+
+65
+00:03:04,460 --> 00:03:05,200
+Çalışma ortamı.
+
+66
+00:03:05,220 --> 00:03:06,820
+Genelde şeyden karaklanıyor bu arada yani.
+
+67
+00:03:06,920 --> 00:03:11,420
+Yani bilmiyorum sende değil mi o motivasyonu da hani sen bileğüsün ya neyi nereye koyduğunu.
+
+68
+00:03:11,540 --> 00:03:15,040
+Bir kör için genelde düzeninin bozulması sinir bozucu bir şeydir.
+
+69
+00:03:15,040 --> 00:03:19,180
+O duygu da o duyguyla da bağlantılı olabilir diye düşünüyorum en azından ben de öyle.
+
+70
+00:03:19,240 --> 00:03:21,680
+Bak düzenlemedir dersen değil tamam mı?
+
+71
+00:03:21,740 --> 00:03:22,920
+Yani masam düzenle mi değil?
+
+72
+00:03:23,040 --> 00:03:24,560
+Normalde dağınık bir masam vardır.
+
+73
+00:03:24,560 --> 00:03:24,580
+Dağınık bir masam vardır.
+
+74
+00:03:25,580 --> 00:03:26,540
+Ama ben buluyorum yani.
+
+75
+00:03:26,900 --> 00:03:30,220
+Bir şeylerin yerini dilediğim zaman dilediğim yere almayı severim.
+
+76
+00:03:30,340 --> 00:03:35,100
+Ama benim dışımda herhangi birisinin bu masanın üzerinde ufacık bir değişiklik yapmasına tahammülüm yoktur.
+
+77
+00:03:35,180 --> 00:03:35,580
+Tiksinirim.
+
+78
+00:03:35,720 --> 00:03:36,200
+Sevmem yani.
+
+79
+00:03:36,240 --> 00:03:36,460
+Güzel.
+
+80
+00:03:36,460 --> 00:03:36,700
+Evet.
+
+81
+00:03:37,060 --> 00:03:37,320
+Şimdi.
+
+82
+00:03:37,500 --> 00:03:39,840
+Sen nasılsın şu geçtiğimiz bir haftada?
+
+83
+00:03:39,980 --> 00:03:40,600
+Bu arada iyiyim.
+
+84
+00:03:41,000 --> 00:03:43,920
+Biraz genel olarak bazı yoğunluklar var bildiğin.
+
+85
+00:03:44,340 --> 00:03:45,600
+Arda konuştuğumuz şeyler.
+
+86
+00:03:45,820 --> 00:03:47,220
+Onun dışında sağlığınız.
+
+87
+00:03:47,220 --> 00:03:48,660
+Şey gibi bir halin var Mustafa abi.
+
+88
+00:03:48,780 --> 00:03:49,740
+Söz söz kimseye söyle söyle.
+
+89
+00:03:49,800 --> 00:03:51,200
+Hayır o kadar değil canım.
+
+90
+00:03:51,520 --> 00:03:52,000
+Yani ama.
+
+91
+00:03:52,060 --> 00:03:52,400
+Yok yok.
+
+92
+00:03:52,400 --> 00:03:53,280
+Tamam yeter yeter.
+
+93
+00:03:53,280 --> 00:03:53,960
+Öyle bir halim var.
+
+94
+00:03:53,960 --> 00:03:54,860
+Visp et abi.
+
+95
+00:03:55,160 --> 00:03:55,600
+Visp et abi.
+
+96
+00:03:55,600 --> 00:03:57,300
+Nasıl üstüne çıktım ama.
+
+97
+00:03:57,460 --> 00:03:58,740
+Nasıl bak nasıl baskı uyguladım.
+
+98
+00:03:58,840 --> 00:03:59,600
+Gördünüz mü arkadaşlar?
+
+99
+00:03:59,740 --> 00:04:02,400
+Konuk da değil ama olsun artık.
+
+100
+00:04:02,580 --> 00:04:03,920
+Peki başlayalım ama.
+
+101
+00:04:04,040 --> 00:04:05,140
+Başlayalım abi istersen.
+
+102
+00:04:05,140 --> 00:04:05,900
+Hiç vakit kaybetmiyor.
+
+103
+00:04:05,900 --> 00:04:07,640
+Geçen hafta nereden bırakmıştık?
+
+104
+00:04:07,720 --> 00:04:08,540
+Oraya böyle küçük bir.
+
+105
+00:04:08,640 --> 00:04:11,140
+Geçen hafta ben bir özetini yapayım isterseniz cevabı.
+
+106
+00:04:11,480 --> 00:04:14,360
+Şimdi arkadaşlar biz geçen hafta öncelikle şunu konuştuk.
+
+107
+00:04:14,480 --> 00:04:17,660
+Neden bir temel bir ihtiyacımız olduğundan konuştuk.
+
+108
+00:04:17,740 --> 00:04:23,400
+Yani masaüstünün neden en üst ekrandaki tasarımı tutan, o şablonu tutan, o tasarımı tutan
+
+109
+00:04:23,400 --> 00:04:25,280
+neden masaüstü var diye konuştuk.
+
+110
+00:04:25,380 --> 00:04:26,360
+Pencereler üzerinde.
+
+111
+00:04:26,460 --> 00:04:29,120
+Neden tanrı bir pencere var masaüstü penceresi.
+
+112
+00:04:29,220 --> 00:04:33,780
+Bunu konuşmuştuk ve arayüzü tanıma olaylarına biz nesneleri tanıma ya doğru giderken
+
+113
+00:04:33,780 --> 00:04:34,960
+pencereyle başladık.
+
+114
+00:04:35,040 --> 00:04:37,840
+Ve bu pencerelerin en üstünlere masaüstünün olduğunu söyledik.
+
+115
+00:04:37,940 --> 00:04:43,040
+Çünkü bizim bilgisayarımızın ekranını temsil etmesi gereken bir çok hiyerarşik bir üst
+
+116
+00:04:43,040 --> 00:04:45,500
+bir tanrıya ihtiyacımız olduğundan bahsetmiştik.
+
+117
+00:04:45,600 --> 00:04:50,960
+Ve demiştik ki bütün diğer uygulamaların, diğer bütün açılan pencerelerin, panellerin,
+
+118
+00:04:50,960 --> 00:04:56,260
+neyse o bunların hepsinin masaüstünün altına takıldığından bahsetmiştik.
+
+119
+00:04:56,380 --> 00:05:00,220
+Ve dolayısıyla NVDA'nın nesne dolaşımı kipinde en üst pencereye ulaştığımızda,
+
+120
+00:05:00,840 --> 00:05:03,960
+en üst nesneye ulaştığımızda bunun masaüstü olduğunu öğrenmiştik.
+
+121
+00:05:04,060 --> 00:05:07,400
+Hatta şöyle bir eleştiride bulunmuştuk Windows için hatırlıyorsam Mustafa abi.
+
+122
+00:05:07,760 --> 00:05:11,880
+Demiştik ki Windows'da masaüstünde aynı zamanda altta bir araç çubuğu var.
+
+123
+00:05:11,980 --> 00:05:17,380
+Burada görev çubuğu, başat çizgisi vs. bir sürü aslında ayrı paneller var.
+
+124
+00:05:17,380 --> 00:05:21,140
+Ama biz bunları ortaya dökük olarak görüyoruz demiştik.
+
+125
+00:05:21,260 --> 00:05:28,320
+Yani normalde hiyerarşik olarak bunların ayrı ayrı pencere olarak ekran okuyucumuza sunulması gerekenini konuşmuştuk.
+
+126
+00:05:28,400 --> 00:05:30,360
+Ama bu uyum Windows'da yok demiştik.
+
+127
+00:05:30,460 --> 00:05:32,920
+Yani böyle bir düzen Windows getirmiyor demiştik.
+
+128
+00:05:33,040 --> 00:05:40,460
+Ve pencerelere geçmek üzereyken önceki tartışmamız yüzünden süremiz yetmemişse burada kalmıştık sevgili Mustafa.
+
+129
+00:05:40,460 --> 00:05:43,080
+Şimdi tabii belki şeyi söylememiştik, onu söyleyelim.
+
+130
+00:05:43,080 --> 00:05:53,580
+Yani bu masaüstü yani olmasının bu kök, hiyerarşinin kökünün masaüstüyle temsil edilmesinin sebebi tamamen ara yüz kültürünün 80'lerde böyle gelişmesi.
+
+131
+00:05:53,720 --> 00:06:02,660
+Yani temsil edici bir nesne aramışlar ve o zaman ofis ortamlarında kullanıldığı için bu makineler 80'lerin başında ilk temsil edici nesneyde masaüstü olarak bulmuşlar.
+
+132
+00:06:02,740 --> 00:06:07,080
+Bugün biraz ilkel kaldığını söyleyen yani tasarım, yani araştırmacılar da var.
+
+133
+00:06:07,180 --> 00:06:09,020
+45 yılı bu ara az bir şey değil.
+
+134
+00:06:09,180 --> 00:06:10,080
+50 yılın temel...
+
+135
+00:06:10,080 --> 00:06:12,280
+Yarım yüz yılı abi kolay değil mi?
+
+136
+00:06:12,280 --> 00:06:18,820
+Yani simgesi olduğu için artık hani herkes masaüstü deyince ortak bir şey anlıyor, bir deklarasyon olmuş.
+
+137
+00:06:19,080 --> 00:06:21,740
+Bora'yla o meseleyi de konuştuk geçen hafta.
+
+138
+00:06:21,960 --> 00:06:23,900
+Yine Bora da değindi, altını çizdi.
+
+139
+00:06:24,020 --> 00:06:26,620
+Yani ekonok uyucularla Windows'da daha büyük bir kritik problem.
+
+140
+00:06:26,820 --> 00:06:30,540
+Masaüstü deneyimi çok böyle sezgisel değil yani görsel olduğu kadar.
+
+141
+00:06:30,700 --> 00:06:33,020
+Yani görenleri olduğu kadar bize sezgisel değil.
+
+142
+00:06:33,020 --> 00:06:38,020
+Çünkü normalde Mac'te de mesela masaüstü dediğin şey biraz daha iyi yalıtılmış.
+
+143
+00:06:38,180 --> 00:06:46,740
+Mesela üstteki menü çubuğundan, alttaki işte demin daktan teknik olarak daha yalıtılmış gibi ama aslında gerçekte hepsi orada da masaüstüne bağlı.
+
+144
+00:06:46,900 --> 00:06:53,720
+Burada da mesela bir tek avantaj yine hakikaten de buranın istediği o masaüstünde kalma şeyini kalabiliyorsun masaüstünde.
+
+145
+00:06:53,720 --> 00:06:56,280
+Ama oradaki sıkıntı ne, dezavantaj ne?
+
+146
+00:06:56,400 --> 00:06:58,340
+Yine orada da her şeyin bir kısa yolu var.
+
+147
+00:06:58,460 --> 00:07:02,440
+Yani aslında tamamen o bahsettiğimiz o işte üstte menü çubuğu var.
+
+148
+00:07:02,640 --> 00:07:05,660
+Sağ sol üstte hemen karşısında durum menüleri var.
+
+149
+00:07:05,760 --> 00:07:07,440
+En altta DAC var, ortada masaüstü var.
+
+150
+00:07:07,540 --> 00:07:10,060
+Tamamen bu kültürü bildiğin için biliyorsun onu.
+
+151
+00:07:10,180 --> 00:07:13,360
+Yani yoksa VoiceOver onu sana çok da öyle sezdirmiyor.
+
+152
+00:07:13,500 --> 00:07:15,980
+Çünkü masaüstüne ayrı bir kısa yolda gidiyorsun.
+
+153
+00:07:16,120 --> 00:07:17,540
+DAC'a ayrı bir kısa yolda gidiyorsun.
+
+154
+00:07:17,700 --> 00:07:20,200
+Menü çubuğunu zaten standart kısa yolla çağırıyorsun.
+
+155
+00:07:20,200 --> 00:07:24,960
+Sen bunları adlısıyla aslında yalıtık görüyorsun birbirleriyle ilişkisini bilmiyorsun.
+
+156
+00:07:25,200 --> 00:07:26,140
+WoW kullanırken.
+
+157
+00:07:26,260 --> 00:07:27,560
+Şey kullanırken de bilmiyorsun.
+
+158
+00:07:27,760 --> 00:07:29,420
+Yani Windows kullanırken de bilmiyorsun.
+
+159
+00:07:29,580 --> 00:07:32,120
+Tek mevzu tapla bir düz navigasyonu var onun.
+
+160
+00:07:32,200 --> 00:07:32,580
+Gidiyorsun.
+
+161
+00:07:33,180 --> 00:07:35,200
+Orada o onların sıralı olduğunu düşünüyorsun.
+
+162
+00:07:35,840 --> 00:07:38,960
+O bile ama çünkü bunun nesne imlecine geçince fark ediyor insan.
+
+163
+00:07:39,080 --> 00:07:39,740
+Onu Bora geçen...
+
+164
+00:07:39,740 --> 00:07:41,080
+Hiyerarşik olarak yanlış.
+
+165
+00:07:41,140 --> 00:07:42,020
+Yanlış olduğunu.
+
+166
+00:07:42,180 --> 00:07:45,480
+Yani aslında burada o masaüstünün yalıtılması lazım.
+
+167
+00:07:45,620 --> 00:07:48,840
+Masaüstü simgelerinin masaüstü simgesi olarak orada durması.
+
+168
+00:07:48,840 --> 00:07:52,580
+Sen başlata gideceksen işte ne bileyim Windows tuşuna masman lazım.
+
+169
+00:07:52,700 --> 00:07:54,880
+Yani tabun oraya sızmaması lazım normalde.
+
+170
+00:07:54,980 --> 00:07:56,740
+Ya evet ben onu söylemiştim geçen hafta abi.
+
+171
+00:07:56,840 --> 00:07:59,640
+Tablarla ben klasörlerin dışına çıkamamam lazım.
+
+172
+00:07:59,660 --> 00:08:00,660
+Evet masaüstünden çıkmamam lazım.
+
+173
+00:08:00,660 --> 00:08:03,580
+Benim en kötü bunu F6 ile gezmem lazım.
+
+174
+00:08:03,700 --> 00:08:07,240
+Yani Windows'da öyle bir kültürel bir kısa yol tuşu oldu biliyorsun F6.
+
+175
+00:08:07,240 --> 00:08:12,020
+Uygulamanın iç bölmecikleri arasında gezmene, paneller arasında gezmene yardımcı oluyor.
+
+176
+00:08:12,080 --> 00:08:13,460
+F6, Shift, F6 bilmem ne.
+
+177
+00:08:13,580 --> 00:08:15,040
+Hatta bazı uygulamalar tribe giriyor.
+
+178
+00:08:15,140 --> 00:08:16,860
+Ctrl F6 ve Ctrl Shift F6.
+
+179
+00:08:17,320 --> 00:08:19,960
+Ama illa bir F6 var o işin içerisinde.
+
+180
+00:08:20,060 --> 00:08:25,040
+Dediğim gibi o yüzden benim masaüstü üstünde taplarla gittiğimde klasörlerden uzaklaşamıyor olmam gerekir.
+
+181
+00:08:25,480 --> 00:08:27,220
+Mesela F6 ile atıyorum ben.
+
+182
+00:08:27,340 --> 00:08:28,660
+Şimdi Windows'u mailenme, Shift yaptım.
+
+183
+00:08:28,720 --> 00:08:29,620
+F6'ya bastım.
+
+184
+00:08:29,700 --> 00:08:31,420
+Başlat geçitiyor mesela basılı değil diyor.
+
+185
+00:08:31,520 --> 00:08:34,780
+Ben mesela burada taplarla gideyim de gerçekten şeyi görüyorum.
+
+186
+00:08:34,880 --> 00:08:36,360
+İşte ara geçitiyor mesela basılı değil.
+
+187
+00:08:36,460 --> 00:08:38,580
+İşte görev görünümü geçitiyor mesela basılı değil diyor.
+
+188
+00:08:38,860 --> 00:08:41,300
+Orada mesela başlat menüsüne geri dönmesi lazım.
+
+189
+00:08:41,420 --> 00:08:43,380
+Çünkü sonra benim görev çubuğuma geçiyor.
+
+190
+00:08:43,460 --> 00:08:49,560
+İşte Onigram'ın olduğu, Whatsapp, işte Miniflux, Bimayaz'ın olduğu kısma geçmemesi lazım mesela taba bastığımda.
+
+191
+00:08:49,560 --> 00:08:51,940
+Buraya da ben F6 ile ulaşabilmem lazım.
+
+192
+00:08:51,940 --> 00:08:55,980
+Buradaki uygulamalarımı sadece ben yöntüsüyle bu dört uygulama arasında gezmem lazım.
+
+193
+00:08:56,220 --> 00:08:59,100
+Bir daha F6'ya bastım mı benim işte şeye geçmem lazım.
+
+194
+00:08:59,260 --> 00:09:01,160
+Hani gizli simgeleri gösterme kısmı var ya.
+
+195
+00:09:01,500 --> 00:09:02,800
+Bu OneDrive var burada.
+
+196
+00:09:03,100 --> 00:09:04,680
+İşte ne bileyim güncellemeler var.
+
+197
+00:09:04,860 --> 00:09:06,520
+Wi-Fi'dir, A'dır bilmem ne.
+
+198
+00:09:06,600 --> 00:09:08,500
+Bunları falan gördüğü kısım var.
+
+199
+00:09:08,620 --> 00:09:12,780
+O sağ ekranı görenlerin sağ en altta gördüğü o bildirim simgeleri.
+
+200
+00:09:12,980 --> 00:09:13,960
+Aa bak internet gitti.
+
+201
+00:09:14,060 --> 00:09:15,420
+Aa saat şu zaman şu falan diye.
+
+202
+00:09:15,460 --> 00:09:16,100
+O görüyorlar tabii.
+
+203
+00:09:16,100 --> 00:09:21,580
+İşte onlara mesela benim F6 ile ulaştıktan sonra taplarla onların dışına çıkamamam lazım.
+
+204
+00:09:21,580 --> 00:09:23,040
+Eğer yalıtık olsaydı burası.
+
+205
+00:09:23,200 --> 00:09:24,480
+Yalıtık olmasaydı gerçekten.
+
+206
+00:09:24,660 --> 00:09:26,620
+Mantıklı bir düzeni olsaydı.
+
+207
+00:09:26,700 --> 00:09:28,920
+Ya da doğru bir şekilde hiyerarşilendirilseydi.
+
+208
+00:09:29,000 --> 00:09:31,640
+Mesela Windows Bay ile gittiğimizde hani bu abi şey var ya.
+
+209
+00:09:31,820 --> 00:09:34,800
+Gizli simgeleri göster bu sistem tepsisinde çalışanlara.
+
+210
+00:09:35,400 --> 00:09:39,900
+Mesela buna bastığında abi normalde görenlerde bir panel açılıyor ekranda.
+
+211
+00:09:40,080 --> 00:09:42,000
+O düğmenin tam üstünde.
+
+212
+00:09:42,520 --> 00:09:43,540
+Panel açılıyor.
+
+213
+00:09:43,540 --> 00:09:46,340
+Ama biz de abi düğmelerden oluşan bir silsile görüyoruz.
+
+214
+00:09:46,360 --> 00:09:47,520
+Izgara gibi biraz.
+
+215
+00:09:47,740 --> 00:09:47,920
+Evet.
+
+216
+00:09:48,120 --> 00:09:48,940
+Şey bölmüş.
+
+217
+00:09:48,960 --> 00:09:50,220
+Orası harbiden grid.
+
+218
+00:09:50,400 --> 00:09:50,660
+Grid.
+
+219
+00:09:50,880 --> 00:09:51,100
+Aslında.
+
+220
+00:09:51,560 --> 00:09:54,500
+Uygulamaları birkaçlı satırlar halinde saklayan bir grid.
+
+221
+00:09:54,500 --> 00:09:55,660
+Ya üçlü ya dörtlü.
+
+222
+00:09:55,700 --> 00:09:57,100
+Şimdi ben de unuttum yani onu evet.
+
+223
+00:09:57,220 --> 00:09:57,980
+Hemen söyleyeyim.
+
+224
+00:09:58,040 --> 00:09:59,440
+Bir, iki, üç, dört, beş.
+
+225
+00:09:59,700 --> 00:10:00,060
+Beşli.
+
+226
+00:10:00,140 --> 00:10:00,600
+Beşli mi?
+
+227
+00:10:00,740 --> 00:10:06,260
+Beşli ızgara hani beş sütunluk bir tablo halinde ızgara halinde veriyor sana.
+
+228
+00:10:06,480 --> 00:10:10,940
+Ama mesela bu becerenin açılır kapanır olduğu hissiyatını da uyandırmıyor sende.
+
+229
+00:10:11,080 --> 00:10:12,200
+Ya şimdi burada şey var.
+
+230
+00:10:12,600 --> 00:10:15,120
+Arkadaşlar bunu buraya yine buradan devam ediyoruz.
+
+231
+00:10:15,240 --> 00:10:17,880
+Çünkü bir şey yere bağlayacağımız inşallah.
+
+232
+00:10:17,880 --> 00:10:21,380
+Bunu yapmalarının sebebi tab navigasyonunu yapmalarının sebebi.
+
+233
+00:10:21,520 --> 00:10:25,600
+Şimdi düşün ki sen bilgisayarı başla yeni başlayan bir körsün tamam mı?
+
+234
+00:10:25,780 --> 00:10:30,100
+İlk makinenin başına oturduğunda basmak isteyeceğin iki üç tane tuş var.
+
+235
+00:10:30,420 --> 00:10:32,640
+Yani ön tuşu tab işte return falan filan.
+
+236
+00:10:32,640 --> 00:10:39,700
+Orada yani o duyguyu vermek için ama gerçekten de tab navigasyonunu ara yüzdeki hiyerarşiyi
+
+237
+00:10:39,700 --> 00:10:41,800
+yani masaüstü özelinde konuşuyorum bu arada.
+
+238
+00:10:42,160 --> 00:10:45,620
+Masaüstü ara yüzündeki hiyerarşiyi bilmede hiçbir katkısı yok.
+
+239
+00:10:45,720 --> 00:10:50,920
+Çünkü sen sadece onu bir şeyde düğümde geziyorsun yani birbirlerine karşı konumlarını bilmiyorsun.
+
+240
+00:10:51,040 --> 00:10:53,960
+Ve üstelik görev görünümü deyince ne demek ki görev görünümü?
+
+241
+00:10:54,080 --> 00:10:58,920
+Masaüstüyle, masaüstleriyle görev çubuğunun bileşimi, özel bir deneyim olduğunu bilmiyorsun.
+
+242
+00:10:59,220 --> 00:11:01,260
+Anlatılması lazım yani eğitime muhtemel.
+
+243
+00:11:01,260 --> 00:11:03,240
+Demek ki öyle sezgisel bir avantajı da yok.
+
+244
+00:11:03,340 --> 00:11:08,900
+O yüzden aslında dediğin gibi yani onun F6 ile şey yapılabilmesi olması lazım.
+
+245
+00:11:09,020 --> 00:11:11,520
+Masaüstünün masaüstü olarak yalıtılması lazım da.
+
+246
+00:11:11,640 --> 00:11:14,600
+Fakat dediğim sebepten tahmin ediyorum yani en azından.
+
+247
+00:11:14,860 --> 00:11:18,360
+Mesela abi bak Linux tarafında sana çok güzel bir şey söyleyeceğim.
+
+248
+00:11:18,580 --> 00:11:20,520
+Şimdi bu seni çok tatmin edecek.
+
+249
+00:11:20,800 --> 00:11:22,400
+Oh be diyeceğin bir özellik göster.
+
+250
+00:11:22,400 --> 00:11:22,900
+Merak ettim.
+
+251
+00:11:23,060 --> 00:11:32,780
+Abi Linux'te Fedora, Mate işte bu Gnome'da vesaire falan bu Mate tabanlı arayüzlerde, masaüstü ortamlarında normalde sen biliyor musun?
+
+252
+00:11:32,780 --> 00:11:35,200
+Tablarla masaüstünden uzaklaşamıyorsun.
+
+253
+00:11:35,860 --> 00:11:42,180
+Ctrl Alt Tab ve Ctrl Alt Shift Tablarla sen paneller ve masaüstü arasında gezinebiliyorsun.
+
+254
+00:11:42,300 --> 00:11:44,860
+Mesela diyelim üst panele geldin, Ctrl Alt Tab'la.
+
+255
+00:11:45,000 --> 00:11:49,400
+Üst panelde yön tuşlarıyla geziyorsun ama tablarla başka bir yere ulaşamıyorsun.
+
+256
+00:11:49,560 --> 00:11:50,880
+Oradan da uzaklaşamıyorsun.
+
+257
+00:11:51,060 --> 00:11:54,820
+Masaüstüne dönmek için ya Ctrl Alt D yapıp masaüstüne dönmen gerekiyor.
+
+258
+00:11:54,820 --> 00:11:58,820
+Ya da Ctrl Alt Tab veya Ctrl Alt Shift Tablarla o şeye geri dönmen gerekiyor.
+
+259
+00:11:58,880 --> 00:11:59,200
+Anladım.
+
+260
+00:11:59,520 --> 00:12:04,260
+Üst, alt, sol, sağ bölmeleri gezip ondan sonra masaüstüne geri ulaşman gerekiyor mesela.
+
+261
+00:12:04,660 --> 00:12:06,840
+Bak Linux bu tarafta çok başarılı bir iş yapmış.
+
+262
+00:12:07,140 --> 00:12:10,820
+Tam olarak ekranın bölmelerini keskin bir çizgiyle ayırmış senden.
+
+263
+00:12:11,000 --> 00:12:12,140
+Mate'de de benzer işliyor.
+
+264
+00:12:12,420 --> 00:12:14,640
+Yani aynı şeyle D ile DAC'a gidiyorsun.
+
+265
+00:12:14,860 --> 00:12:16,900
+Shift D ile masaüstüne düşüyorsun.
+
+266
+00:12:17,120 --> 00:12:19,280
+İşte VoiceOver artı M ile.
+
+267
+00:12:19,480 --> 00:12:20,820
+Ama bak bunlar hep VoiceOver.
+
+268
+00:12:21,120 --> 00:12:21,340
+Tabii.
+
+269
+00:12:21,340 --> 00:12:23,140
+Yani kendi deneyimi...
+
+270
+00:12:23,140 --> 00:12:24,260
+Onun kısa yolları bilmiyorum.
+
+271
+00:12:24,260 --> 00:12:26,340
+Açıkçası normalde bir Mac'te de var ya.
+
+272
+00:12:26,700 --> 00:12:29,360
+Fakat VoiceOver kullanıcısı genelde bunları kullanıldığı için.
+
+273
+00:12:29,480 --> 00:12:30,300
+Ama şey hoşuma gitti.
+
+274
+00:12:30,420 --> 00:12:33,980
+Bunun klasik segment tuşlarıdır ya bu Ctrl Tab genelde.
+
+275
+00:12:34,060 --> 00:12:36,500
+O panel duygusunu veriyor yani o kısa yolun kendisi de.
+
+276
+00:12:36,500 --> 00:12:40,200
+O Ctrl Tab'a ya da Alt Tab'a Ctrl ve Alt'ı birleştirip eklemiş.
+
+277
+00:12:40,340 --> 00:12:44,600
+Yani şeyi daha büyük bir hiyerarşinin parçası olduğunu hissettirebilmek için.
+
+278
+00:12:44,660 --> 00:12:45,720
+Bunu eklemişler.
+
+279
+00:12:45,880 --> 00:12:47,300
+Benim de çok hoşuma gitmişti.
+
+280
+00:12:47,400 --> 00:12:47,920
+Allah Allah.
+
+281
+00:12:47,920 --> 00:12:52,320
+Hatta bir ara bana söylüyorlar tamam diyorlar ki ya Bora işte bak hani altta bir çubuk var.
+
+282
+00:12:52,320 --> 00:12:54,760
+Üstte de ayrı bir çubuk var lan F6'ya basıyorum gitmiyor.
+
+283
+00:12:54,760 --> 00:12:56,100
+Allah Allah nerede bu çubuklar?
+
+284
+00:12:56,100 --> 00:12:56,480
+Evet.
+
+285
+00:12:56,480 --> 00:13:00,920
+Gittim işletim siteminin dokumentasyonundan o key bindings kısmından baktım.
+
+286
+00:13:00,920 --> 00:13:04,360
+Ctrl Tab ve Ctrl Shift Tab'mış onlarla gezme kısa yolları.
+
+287
+00:13:04,360 --> 00:13:04,760
+Evet.
+
+288
+00:13:04,760 --> 00:13:05,560
+Ve çok rahat ettim.
+
+289
+00:13:05,560 --> 00:13:08,400
+Mesela bir çubuğumu komple bildirimlere ayırmıştım ben.
+
+290
+00:13:08,400 --> 00:13:11,360
+Bluetooth'u oraya koydum, Wi-Fi'ya koydum, VPN'i koydum.
+
+291
+00:13:11,360 --> 00:13:13,320
+Bu arada VPN yerleşik abi Linux'te.
+
+292
+00:13:13,460 --> 00:13:14,740
+Biraz konuyu dağıtacağım ama.
+
+293
+00:13:14,740 --> 00:13:15,420
+Yani Linux şöyle.
+
+294
+00:13:16,040 --> 00:13:16,920
+Şimdi şey var.
+
+295
+00:13:17,440 --> 00:13:20,420
+Bu atıyorum Kasper Sky VPN aldın bilmem ne aldın mesela.
+
+296
+00:13:20,620 --> 00:13:21,760
+Bu arada sponsorumuz yok.
+
+297
+00:13:22,880 --> 00:13:24,560
+Hani onun da söylediği şey var ya.
+
+298
+00:13:24,700 --> 00:13:25,260
+Yapıyorlar ya.
+
+299
+00:13:25,360 --> 00:13:26,520
+Evet şimdi arkadaşlar.
+
+300
+00:13:27,280 --> 00:13:30,220
+Arkadaşlar ben bu sistemi şu sunucuya kurdum falan diye.
+
+301
+00:13:30,460 --> 00:13:32,260
+Bunu da net verimden aldım falan diye.
+
+302
+00:13:32,400 --> 00:13:34,100
+Bir gün böyle bir yayın yaparsın.
+
+303
+00:13:34,620 --> 00:13:35,760
+Onu bildiririz kesin.
+
+304
+00:13:35,920 --> 00:13:37,080
+Zaten o şeyi tikleriz.
+
+305
+00:13:37,080 --> 00:13:39,340
+Ücretli abonel, ücretli içerik diye bir şey var ya.
+
+306
+00:13:39,340 --> 00:13:41,020
+Ücretli, ücretli tanıtım içeriyor.
+
+307
+00:13:41,200 --> 00:13:41,360
+Evet.
+
+308
+00:13:41,480 --> 00:13:43,420
+Onu tikleriz bir gün ölçü olursa.
+
+309
+00:13:44,220 --> 00:13:45,740
+Ama şöyle bir şey söyleyeyim abi.
+
+310
+00:13:45,840 --> 00:13:47,240
+Mesela Linux'te şey var.
+
+311
+00:13:47,680 --> 00:13:50,560
+VPN kısmı yine durum çubuğu olarak koyabiliyorsun.
+
+312
+00:13:50,720 --> 00:13:53,020
+Ve durum çubuğuna sana yerel bir anahtar getiriyor.
+
+313
+00:13:53,120 --> 00:13:56,060
+Sen satın aldığın VPN ile alakalı bir bilgi istiyor senden.
+
+314
+00:13:56,160 --> 00:13:58,260
+O bilgiyi VPN şirketleri sana veriyor.
+
+315
+00:13:58,400 --> 00:14:01,560
+O bilgiyi alıp Linux'te o dosyayı gösterdiğin zaman.
+
+316
+00:14:01,720 --> 00:14:03,100
+Açılışım kutusu gibi iletişim kutusu geliyor.
+
+317
+00:14:03,300 --> 00:14:05,380
+O VPN ayar dosyasını gösteriyorsun.
+
+318
+00:14:05,560 --> 00:14:06,580
+Anahtar etkinleşiyor abi.
+
+319
+00:14:06,580 --> 00:14:10,340
+Açıp kapatarak direkt VPN'i orada alt menüsünden, içerik menüsünden de
+
+320
+00:14:10,340 --> 00:14:12,320
+ülkeli bölgeni falan seçebiliyorsun abi.
+
+321
+00:14:12,560 --> 00:14:16,860
+Tabii bu şey olduğu için, o komünitenin çok kullandığı şeyler olduğu için
+
+322
+00:14:16,860 --> 00:14:19,660
+oradan deneyimin en tepesine koymuşlar onları yani.
+
+323
+00:14:19,800 --> 00:14:21,160
+Linux deneyim odaklı aslında.
+
+324
+00:14:21,320 --> 00:14:23,900
+Biraz daha böyle biz kör camiası olarak şuna bir yönelsek.
+
+325
+00:14:24,140 --> 00:14:25,440
+Arkadaş 70 beğeni geçtim.
+
+326
+00:14:25,500 --> 00:14:28,880
+7 beğeni bile alamadık abi Mustafa'yı şöyle bir sistem almaya itelim.
+
+327
+00:14:29,220 --> 00:14:29,680
+Bekliyorum.
+
+328
+00:14:29,740 --> 00:14:30,900
+Ben o videonun beğenilerini sayıyorum.
+
+329
+00:14:31,360 --> 00:14:32,900
+RAM krizi bitecek kardeşim.
+
+330
+00:14:33,280 --> 00:14:34,320
+Onu bekliyorum.
+
+331
+00:14:34,320 --> 00:14:38,640
+Şimdi abi masaüstü kök penceremiz bize.
+
+332
+00:14:38,640 --> 00:14:44,200
+Ama artık masaüstünden aşağı doğru inildikçe pencereler ve paneller işin içerisine
+
+333
+00:14:44,200 --> 00:14:45,060
+girmeye başlıyor.
+
+334
+00:14:45,340 --> 00:14:50,320
+İstersen yavaş yavaş artık ilk ve en büyük arayüz elemanımız olan pencereye
+
+335
+00:14:50,320 --> 00:14:50,580
+geçelim.
+
+336
+00:14:50,580 --> 00:14:51,880
+Evet pencereye geçelim.
+
+337
+00:14:52,020 --> 00:14:58,040
+Şimdi aslında pencere fikri grafik arayüzün temeli yani bütün grafik arayüzler de
+
+338
+00:14:58,040 --> 00:15:01,240
+temel olmasına rağmen çok kolayca Windows ile işleştiriliyor.
+
+339
+00:15:01,520 --> 00:15:03,120
+Yani hani işletme sisteminin adı o ya.
+
+340
+00:15:03,220 --> 00:15:05,660
+Bir de şey tabii pencere yönetimi Windows'un iyidir.
+
+341
+00:15:05,780 --> 00:15:07,740
+Linux'ı bilmiyorum tabii onu da çok övüyorlar.
+
+342
+00:15:07,820 --> 00:15:09,380
+Mac'teki pencere yönetimi kötü mesela.
+
+343
+00:15:09,580 --> 00:15:13,520
+Ama genel olarak son kullanıcı için pencere yönetimi deyince böyle Windows akla geliyor.
+
+344
+00:15:13,600 --> 00:15:14,460
+Biz de Windows üzerinden anlatacağız.
+
+345
+00:15:14,460 --> 00:15:19,780
+Mac'te de çünkü büyük bir takipçi kitlesini biliyoruz ki Windows'da Mac'teki kötü
+
+346
+00:15:19,780 --> 00:15:24,060
+zaten yani onu da açık söyleyeyim görev çubuğu Windows'un görev çubuğu yani
+
+347
+00:15:24,060 --> 00:15:29,240
+uygulamalar arası geçiş yönetimini ve şeyi Mac'e göre tutuyorum yani açıkçası.
+
+348
+00:15:29,400 --> 00:15:29,880
+O Mac'in zayıfı.
+
+349
+00:15:29,880 --> 00:15:30,280
+Linux'in de abi.
+
+350
+00:15:30,360 --> 00:15:31,920
+Linux'in Windows'dan da kaliteli abi.
+
+351
+00:15:31,960 --> 00:15:33,240
+Onu söyleyeyim.
+
+352
+00:15:33,280 --> 00:15:35,560
+Linux'de local keybinding çok fazla.
+
+353
+00:15:35,740 --> 00:15:37,720
+He yani şey yapabiliyorsun sürekli.
+
+354
+00:15:37,860 --> 00:15:39,980
+Her şeyi klavye kısolarıyla yönetebiliyorsun.
+
+355
+00:15:40,140 --> 00:15:42,520
+Her şeyi pencereyle ilgili yapabileceğin her şeyi.
+
+356
+00:15:42,520 --> 00:15:47,400
+Tabii norm'la ilgili norm'un şeyi o artık HD'yi de Lazma'da neler neler var ayrı ayrı.
+
+357
+00:15:47,500 --> 00:15:48,560
+Kullanmak lazım evet.
+
+358
+00:15:49,260 --> 00:15:52,480
+Bunu bir ayrı bir Linux yayını yapacağız büyük ihtimalle.
+
+359
+00:15:52,720 --> 00:15:57,300
+Hatta ben o yayını hazırlanırken abi baya böyle bir hafta falan komple Linux kullanıp
+
+360
+00:15:57,300 --> 00:15:57,700
+geleceğim.
+
+361
+00:15:57,760 --> 00:16:01,020
+Hatta böyle giderse çünkü Windows'a Mac'e de çok yayınlıyoruz.
+
+362
+00:16:01,160 --> 00:16:03,480
+Ayrı ayrı deneyimlerinin kendilerini de konuşuyoruz yani.
+
+363
+00:16:03,660 --> 00:16:05,160
+Niye başlatın üstü çubuğu var?
+
+364
+00:16:05,260 --> 00:16:05,840
+Niye DAC var?
+
+365
+00:16:05,940 --> 00:16:10,420
+Niye Mac OS masaüstü ile Windows masaüstü arasındaki kullanıcı deneyimi farkının temeli
+
+366
+00:16:10,420 --> 00:16:14,080
+bilinlerde yani sadece körcül olarak değil de genel olarak niye fark tasarlanmış?
+
+367
+00:16:14,160 --> 00:16:15,340
+Linux burada nerede duruyor?
+
+368
+00:16:15,420 --> 00:16:20,580
+Dur bakalım yani bu temel seriden sonra temel yol haritamızdan sonra bunlara da bakarız.
+
+369
+00:16:20,700 --> 00:16:23,480
+Çünkü gerektiğini hissediyorum şu anda yani sürekli değiyoruz.
+
+370
+00:16:23,480 --> 00:16:26,000
+Evet farklı işletim sistemlerine dokunup dokunup duruyoruz.
+
+371
+00:16:26,100 --> 00:16:26,260
+Evet.
+
+372
+00:16:26,620 --> 00:16:28,640
+Peki ben sana bir soru sorayım Mustafa abi.
+
+373
+00:16:28,720 --> 00:16:30,160
+What is the window Mustafa abi?
+
+374
+00:16:30,300 --> 00:16:31,040
+Pencere nedir?
+
+375
+00:16:31,560 --> 00:16:36,800
+Şimdi bir pencere öğelerin konulduğu bir container dediğimiz gibi biz bu container'ın
+
+376
+00:16:36,800 --> 00:16:37,780
+ne olduğunu açıklamıştık.
+
+377
+00:16:37,840 --> 00:16:41,800
+Masaüstünün üzerinde duruyor artık bunlar masaüstü bir pencere ama biz pencere deyince
+
+378
+00:16:41,800 --> 00:16:44,120
+masaüstünün altındaki diğer öğeleri kastediyoruz.
+
+379
+00:16:44,220 --> 00:16:45,540
+Pratik olarak, yoğunik olarak değil.
+
+380
+00:16:45,540 --> 00:16:48,200
+Bir pencerenin ama önemli özellikleri vardır.
+
+381
+00:16:48,400 --> 00:16:51,320
+Yani bir pencere boyutlandırılabilir, kapatılabilir.
+
+382
+00:16:51,660 --> 00:16:54,580
+Bir başka pencerenin içinde açılır veya bağımsızdır.
+
+383
+00:16:54,700 --> 00:16:57,460
+Yani siz onu alttapla gidip gelme gibi düşünebilirsiniz.
+
+384
+00:16:57,680 --> 00:17:02,240
+En önemli şeylerinden yani özelliklerinden bir tanesi de işletim sistemlerine göre farklı
+
+385
+00:17:02,240 --> 00:17:04,600
+olmakla beraber çok ilginç bir şey söyleyeyim.
+
+386
+00:17:04,680 --> 00:17:05,980
+Pencere bir denetimdir.
+
+387
+00:17:06,180 --> 00:17:08,980
+Yani nasıl mesela buton bir denetimse ekran yani erişim.
+
+388
+00:17:08,980 --> 00:17:10,200
+O da bir ekran öğesidir aslında.
+
+389
+00:17:10,200 --> 00:17:11,180
+Öğesidir aslında.
+
+390
+00:17:11,180 --> 00:17:16,160
+Yani ekran okuyucu için buton neyse pencerede öyle bir nesnedir.
+
+391
+00:17:16,260 --> 00:17:20,420
+Yani pencere nesnelerin konteynerıdır ama pencere bir nesnedir arkadaşlar.
+
+392
+00:17:20,640 --> 00:17:26,500
+Hatta işte JAWS-TL ya da ne bileyim NVIDIA Insert TL kasası diyeyim yani.
+
+393
+00:17:26,700 --> 00:17:28,860
+Sürekli o pencere başlıkları.
+
+394
+00:17:28,860 --> 00:17:31,380
+JAWS'a gelince JAWS'a, NVIDIA gelince Insert.
+
+395
+00:17:31,500 --> 00:17:32,840
+Ne kadar acımasızsın ya.
+
+396
+00:17:33,780 --> 00:17:35,280
+JAWS'çı olduğu buradan belli arkadaşlar.
+
+397
+00:17:35,280 --> 00:17:35,680
+Belli.
+
+398
+00:17:35,880 --> 00:17:40,060
+Bir yayında bu zaten ekran okuyucuyu konuşacağız ama.
+
+399
+00:17:40,060 --> 00:17:42,880
+Bir yayında ben seninle kavga edeceğim aslında Allah'ını bekliyorum ben de.
+
+400
+00:17:43,120 --> 00:17:45,600
+Ayrıca JAWS sürümü çıkıyor 27.
+
+401
+00:17:45,860 --> 00:17:47,440
+Biraz onu eleştireceğiz gibime geliyor.
+
+402
+00:17:47,540 --> 00:17:49,000
+İyi haberler almıyorum dur bakalım.
+
+403
+00:17:49,100 --> 00:17:49,340
+Neyse.
+
+404
+00:17:49,560 --> 00:17:51,740
+Mustafa JAWS'dan nefret mi edecek?
+
+405
+00:17:53,780 --> 00:17:54,920
+Çok yakında.
+
+406
+00:17:56,940 --> 00:17:58,600
+Çok doğru bir zamanda.
+
+407
+00:17:59,260 --> 00:17:59,800
+Güzel var.
+
+408
+00:17:59,900 --> 00:18:01,860
+Onun için de özel bir yayın yapacağız.
+
+409
+00:18:02,060 --> 00:18:03,140
+Yani yapmak istiyorum en azından.
+
+410
+00:18:03,140 --> 00:18:05,980
+Hatta NVIDIA'nın 27'i daha geç gelir de.
+
+411
+00:18:06,080 --> 00:18:08,440
+Ne oluyor bu son sürümlerde falan diye düşüyoruz.
+
+412
+00:18:08,440 --> 00:18:15,820
+Şimdi pencere için söylemiştik o T ile geldiğiniz şey pencere başlıklığı title dediğin şey de aslında ayrı bir nesnedir.
+
+413
+00:18:15,920 --> 00:18:18,260
+Yani pencerenin üzerindeki dekoratif ikon değildir.
+
+414
+00:18:18,320 --> 00:18:20,600
+Çünkü pencerenin bir başlığı olmalıdır.
+
+415
+00:18:20,700 --> 00:18:24,300
+O pencerenin başlığı o pencereyi açıkça tanımlamalıdır.
+
+416
+00:18:24,380 --> 00:18:33,820
+Tabi burada mesela pencereyi işte host üzerine nasıl tanımlandığına dair yani işte uygulama kimliğine görev çubuğuyla ilişkisine dair bazı teknik detaylar da var.
+
+417
+00:18:33,820 --> 00:18:36,780
+Fakat bizi ilgilendiren kısım aslında bunlar değil zaten.
+
+418
+00:18:36,900 --> 00:18:37,560
+Bunlar değil.
+
+419
+00:18:37,700 --> 00:18:38,340
+Ama bizim bilmemiz.
+
+420
+00:18:38,340 --> 00:18:42,380
+Bunlar biraz bunlar sadece bizim abi hani alt katla gezebiliyor muyuz?
+
+421
+00:18:42,520 --> 00:18:43,480
+Geyse ki iyi olur.
+
+422
+00:18:43,520 --> 00:18:46,920
+Görev çubuğunda görebiliyor muyuz bu açılan pencere.
+
+423
+00:18:46,980 --> 00:18:48,980
+Çünkü bazıları gözükmüyor biliyorsun görev çubuğunda.
+
+424
+00:18:49,080 --> 00:18:50,480
+Açtığın zaman bile gözükmüyor.
+
+425
+00:18:50,620 --> 00:18:53,880
+Bu pencere kendileri aslında bunları ilgilendi.
+
+426
+00:18:53,980 --> 00:18:55,800
+Bunları doğrudan etkileyen bir şey.
+
+427
+00:18:55,800 --> 00:19:02,800
+Bir pencere için yine öğeler konulduğu için arkadaşlar pencerelerin konumlandırılması ve boyutlandırılması da mümkündür.
+
+428
+00:19:03,480 --> 00:19:06,200
+Bu grafik arayüz deneyiminin en önemli şeyler nedir?
+
+429
+00:19:06,240 --> 00:19:09,300
+Bir pencereden bahsediyorsak o pencereyi boyutlandırabiliriz.
+
+430
+00:19:09,380 --> 00:19:11,920
+Aynı zamanda konumlandırabiliriz tabi yeteneğine göre.
+
+431
+00:19:12,060 --> 00:19:18,340
+Bir şey daha pencerelerin o üstünde gördüğümüz yani hani sistem menüsü diye okuyor ya ekran okuyucular onu bize.
+
+432
+00:19:18,480 --> 00:19:20,620
+Kapat ekranı kapla falan yine.
+
+433
+00:19:20,640 --> 00:19:23,460
+Herhangi bir AI uygulaması kullanmıyorsanız alt boşlukla açılan.
+
+434
+00:19:23,460 --> 00:19:26,920
+Evet evet onu şeye ıhtıyor ama şey.
+
+435
+00:19:27,140 --> 00:19:30,060
+AI'lar da o tuşa çöktü ha hepsi o tuşa koyuyor.
+
+436
+00:19:30,640 --> 00:19:32,940
+Direkt oraya çöktüler çünkü klavyeyle çöktüler.
+
+437
+00:19:33,020 --> 00:19:37,640
+Şimdi normalde alt shift space öneriyorlar değil mi artık sistem menülerini açmak için.
+
+438
+00:19:37,760 --> 00:19:39,640
+Öyle hatırlıyorum alt shift space yapalım.
+
+439
+00:19:39,640 --> 00:19:41,060
+Valla henüz öyle bir değişiklik yok.
+
+440
+00:19:41,320 --> 00:19:43,460
+Yok galiba öyle bir şey vardı Bora ya.
+
+441
+00:19:43,540 --> 00:19:45,620
+Ben power toys kullanıyorum diye mi öyle acaba?
+
+442
+00:19:45,780 --> 00:19:47,320
+Mesela ben deneyeyim.
+
+443
+00:19:47,360 --> 00:19:48,720
+Alt shift space de sistem menüsü.
+
+444
+00:19:48,720 --> 00:19:50,080
+Getirmişler abi doğru söylüyorsun.
+
+445
+00:19:50,080 --> 00:19:53,220
+Geçiyor yani de power toys kullanıyorum diye mi diye düşündüm ama
+
+446
+00:19:53,220 --> 00:19:53,860
+Bayağı bir şey.
+
+447
+00:19:54,000 --> 00:19:55,180
+Yok getirmişler.
+
+448
+00:19:55,560 --> 00:19:57,840
+Ne kadar hemen de AI uygulamalarına teslim olmuş.
+
+449
+00:19:57,920 --> 00:20:00,100
+Ben olsam AI'lara alt shift space kullanılan derdi.
+
+450
+00:20:00,100 --> 00:20:00,380
+Değil mi?
+
+451
+00:20:00,740 --> 00:20:02,360
+İşte bak mesela ne kadar için.
+
+452
+00:20:02,480 --> 00:20:07,100
+Çünkü kim görevçü yani gider zaten pencerenin tepesinde o butonları odantıyor yani.
+
+453
+00:20:07,100 --> 00:20:09,420
+Kim bu klavye kısa yol tuşuna basar diye düşünüyorlar.
+
+454
+00:20:09,460 --> 00:20:10,740
+Bizi içmişler burada aslında.
+
+455
+00:20:10,940 --> 00:20:12,660
+Evet körleri bir kenara bırakmışlar abi.
+
+456
+00:20:12,660 --> 00:20:13,060
+Bırakmışlar.
+
+457
+00:20:13,140 --> 00:20:13,640
+O butonlar.
+
+458
+00:20:13,640 --> 00:20:15,920
+İşitim sistemleri engellileri eziyor mu?
+
+459
+00:20:15,920 --> 00:20:20,560
+Şimdi o butonlar ki bunların hepsini anlatacağız bu arada.
+
+460
+00:20:20,840 --> 00:20:22,400
+Yani şom başlık olarak söylüyorum.
+
+461
+00:20:22,500 --> 00:20:26,460
+O butonların hepsi arkadaşlar her uygulama için ayrı ayrı tasarlanan butonlar değil.
+
+462
+00:20:26,620 --> 00:20:29,820
+Onlar kapatma boyutlandırma için yine ayrı denetimlerdir.
+
+463
+00:20:29,900 --> 00:20:33,380
+Biz bunları buton diye duyarız ama onlar aslında özel denetimlerdir.
+
+464
+00:20:33,380 --> 00:20:38,060
+Hatta pencereleri konumlandırma boyutlandırma dediğim ya ekranlar arasında da taşırız.
+
+465
+00:20:38,180 --> 00:20:40,140
+Yani birden fazla ekran kullanıyorsak.
+
+466
+00:20:40,220 --> 00:20:42,440
+Bunu genelde biz körler için çok işlevi yok.
+
+467
+00:20:43,120 --> 00:20:44,960
+Somutlaması da kolay değil zaten de.
+
+468
+00:20:45,020 --> 00:20:46,800
+Biz sanal masaüstleriyle çalışıyoruz.
+
+469
+00:20:47,400 --> 00:20:50,580
+Onlar için de yine kısa yollar ve şeyler bunları taşıyırlar.
+
+470
+00:20:50,660 --> 00:20:54,960
+Pencerelerin boyutlandırılması, konumlandırılması dediğim pencerelerin öğeleri vardır.
+
+471
+00:20:55,100 --> 00:21:01,220
+Ve dikkat ederseniz bu konteyner olan pencere boyutlandırılabilme, konumlandırılabilme, öğe taşıma
+
+472
+00:21:01,220 --> 00:21:05,720
+ve başka bir pencerenin içinde açılma veya o bağımsızlık kimlik ilişkileri bakımından
+
+473
+00:21:05,720 --> 00:21:11,060
+açıkça bir taşıyıcı nesnenin yani grafik arayüzde taşıyıcı nesnenin sahip olması gereken
+
+474
+00:21:11,060 --> 00:21:14,800
+bütün nitelikleri taşıyan üst seviye nesnedir diyelim.
+
+475
+00:21:14,960 --> 00:21:15,640
+Şimdi öğe taşıyız.
+
+476
+00:21:15,660 --> 00:21:21,360
+Ben bunu, şimdi bu meseleyi teknik boyutundan biraz daha günlük kullanım boyutuna indirgeyeceğim arkadaşlar.
+
+477
+00:21:21,540 --> 00:21:23,760
+Mustafa abi bu işin teknik boyutundan bahsetti.
+
+478
+00:21:23,900 --> 00:21:28,600
+Özellikle işletim sistemiyle pencereler üzerinde etkileşim kurmamızın aslında arka planında
+
+479
+00:21:28,600 --> 00:21:30,560
+neler olduğunu Mustafa abi özetledi bize.
+
+480
+00:21:30,560 --> 00:21:32,740
+Ama pratikte bu iş nasıl yürüyor?
+
+481
+00:21:32,940 --> 00:21:34,900
+Ben size biraz bundan bahsetmek istiyorum.
+
+482
+00:21:35,020 --> 00:21:40,700
+Çünkü pratikte bunun anlaşılması teoride anlaşılmasından bir tık daha belki zor olabilir.
+
+483
+00:21:40,880 --> 00:21:45,940
+Çünkü pencere kavramı ne bileyim işte kaydırma, boyutlandırma, bir yer kaplama, taşına,
+
+484
+00:21:46,020 --> 00:21:48,080
+bunlar biraz soyut gibi duruyor değil mi aslında?
+
+485
+00:21:48,540 --> 00:21:52,640
+Yani baktığınız zaman çok böyle zeminde canlanabilecek şeyler değilmiş gibi duruyorlar.
+
+486
+00:21:52,640 --> 00:21:55,680
+Ayrıca ekranın kuyucuda çok fazla kullanımı da yok yani kısıtlı.
+
+487
+00:21:55,680 --> 00:21:57,800
+Yok, bunun gereği de yok zaten.
+
+488
+00:21:57,800 --> 00:22:02,540
+Yani sen çünkü pencere ekranın sol üstünde de olsa aynı şekilde kullanıyorsun o pencereyi,
+
+489
+00:22:02,660 --> 00:22:04,620
+sağ altta olsa da aynı şekilde kullanıyorsun.
+
+490
+00:22:04,880 --> 00:22:06,420
+Tam ekran olsa da senin için aynı.
+
+491
+00:22:06,520 --> 00:22:11,480
+Bir tek, bir tek nesne yani bu inceleme imletçileri sayesinde kazanılan avantaj,
+
+492
+00:22:11,560 --> 00:22:15,320
+o pencerenin gerçek neyin içinde olduğunu yani hangi nesne...
+
+493
+00:22:15,320 --> 00:22:18,580
+O da yani kimliklendirme olarak doğru yapıldıysa.
+
+494
+00:22:18,640 --> 00:22:19,520
+O da doğru yapıldıysa.
+
+495
+00:22:19,520 --> 00:22:24,940
+Şimdi mesela bazı uygulamalarda bunu konuşacağım, pencerelerin birkaç dakika içinde bundan bahsedeceğim.
+
+496
+00:22:25,060 --> 00:22:27,940
+Bazı uygulamalarda çünkü bunu takmıyor geliştirici.
+
+497
+00:22:28,060 --> 00:22:31,640
+Yani işte bu olduğu zaman neler olduğunu şimdi anlatacağım.
+
+498
+00:22:31,640 --> 00:22:40,600
+Arkadaşlar pencere dediğimiz şey ekranın herhangi bir yerine götürülebilen ve oluşturulduğu andan itibaren kullanılma amacına göre
+
+499
+00:22:40,600 --> 00:22:46,760
+oluşturulduğu uygulama tarafından kullanılan en geniş alanı temsil eden bir kontrol.
+
+500
+00:22:46,840 --> 00:22:49,660
+Şimdi ne demek en geniş alanı temsil edebilen bir kontrol.
+
+501
+00:22:49,880 --> 00:22:51,380
+Şimdi bir web sayfasındasınız.
+
+502
+00:22:51,580 --> 00:22:53,280
+Mesela biz şu anda videonun ince kullanıyoruz.
+
+503
+00:22:53,380 --> 00:22:56,740
+Kayıt alıyoruz şu anda bu toplantımızı, bu kaydımızı, videomuzu.
+
+504
+00:22:56,740 --> 00:23:07,080
+Şimdi bu pencereyi ben atıyorum ekranın sol üstünde biraz daha küçük tutarsam web sayfası sadece o pencerenin boyutları kadar ekranı kaplayabilir, kullanabilir.
+
+505
+00:23:07,380 --> 00:23:11,820
+Atıyorum benim ekranım 1920'ye 1200 piksel çözünürlüğüne sahip tamam mı?
+
+506
+00:23:11,880 --> 00:23:18,420
+Şimdi ben web tarihesine dedim ki arkadaş sen 800 piksel genişlik alacaksın, 600 piksel yükseklik alacaksın,
+
+507
+00:23:18,540 --> 00:23:21,800
+yatay küçük bir dikdörtgen olarak kalacaksın ekranda dedim diyelim ki buna.
+
+508
+00:23:21,860 --> 00:23:24,120
+O ekranda tuttum pencereyi öyle boyutlandırdım.
+
+509
+00:23:24,120 --> 00:23:31,800
+Web sayfası şu an pencerenin içerisinde yaralan video nincanın kendi arayüzü 800x600'ün üstüne çıkamaz arkadaşlar.
+
+510
+00:23:31,940 --> 00:23:35,620
+Pencere uygulamanın tamamını sınırlandıran bir kapsayıcıdır.
+
+511
+00:23:35,740 --> 00:23:40,860
+Yani o masaysa mesela Windows'daki o masaüstü kavruma benim önümdeki şu an masaysa,
+
+512
+00:23:41,340 --> 00:23:47,380
+ben bilgisayarımı bir pencere olarak düşünürsem ya da bir tarayıcıyı, önümdeki kablosuz klavyeyi bir pencere olarak düşünürsem,
+
+513
+00:23:47,660 --> 00:23:53,040
+ben bu pencereyi nereye götürürsem götüreyim, bu mesela klavyeyi nereye alır buradan taşırsam taşıyayım,
+
+514
+00:23:53,040 --> 00:23:57,040
+klavye'deki tuşlar yine aynı aracın içerisinde kalmak zorundadır.
+
+515
+00:23:57,860 --> 00:24:04,320
+Butonlar, kaydırıcılar, işte ne bileyim metinler, görseller bunların hepsi ben o pencereyi büyütüp küçültürsem,
+
+516
+00:24:04,460 --> 00:24:09,740
+hangi boyutu vermişsem ona X ve Y düzleminde, o koordinatlarda hangi sınırı çizmişsem,
+
+517
+00:24:09,840 --> 00:24:13,280
+o pencereler o sınırın içerisinde elemanlarını barındırır.
+
+518
+00:24:13,280 --> 00:24:19,180
+Ve biz her bir uygulamayı özünde, kökünde, hani geleneksel olarak bir pencere olarak aslında tavir ederiz.
+
+519
+00:24:19,240 --> 00:24:26,280
+Ekran okuyucularımızda biz alt taplarla gezdiğimizde, biz uygulamaların ana pencereleri arasında gezim yapmaya odaklı,
+
+520
+00:24:26,940 --> 00:24:27,280
+onu bekleriz.
+
+521
+00:24:27,920 --> 00:24:32,740
+Alt taplarda açtığımız uygulama sayısı kadar pencere olmasını bekleriz aslında.
+
+522
+00:24:33,100 --> 00:24:35,040
+Ama günümüzde bu çok değişti biliyorsun.
+
+523
+00:24:35,040 --> 00:24:41,360
+Şimdi uygulamaların sekmeleri var, kendi içinde pencere açma özellikleri geldi modern dünyada.
+
+524
+00:24:41,560 --> 00:24:43,040
+Bizim alt tapımız biraz kalabalıklaştı.
+
+525
+00:24:43,880 --> 00:24:47,680
+Yani aynı uygulamanın birden çok penceresini de görür hale geldik.
+
+526
+00:24:47,780 --> 00:24:50,080
+Atıyorum Chrome'da iki ayrı pencerede çalışıyorsun.
+
+527
+00:24:50,480 --> 00:24:55,420
+Alt taplarda bir Chrome Gemini'yi görüyorsun, bir Chrome'da Google dokümanları kullanıyorsun.
+
+528
+00:24:55,540 --> 00:24:59,520
+Eğer uygulama içinde sekme açmıyorsan, o sekmeleri de konuşacağız tabii ilerleyen bölümlerde.
+
+529
+00:24:59,520 --> 00:25:07,080
+Ama pencerelerin özündeki görevi bir uygulamanın ekrandaki yerini belirlemektir, boyutunu belirlemektir.
+
+530
+00:25:07,180 --> 00:25:10,120
+Ve o pencerenin çok önemli bir görevi vardır.
+
+531
+00:25:10,620 --> 00:25:16,060
+Uygulamaya gidecek klavye ve fare vuruşlarını kontrol altında tutmaktır.
+
+532
+00:25:16,220 --> 00:25:18,760
+Aslında pencerenin bizim için en önemli görevi budur.
+
+533
+00:25:18,780 --> 00:25:20,940
+Bak onu düşünmem, çok önemli bir şey yok.
+
+534
+00:25:20,940 --> 00:25:28,280
+Masa üstündeyken alt taplarda açık bir Chrome'a B harfiyle sonraki buton emirini gönderemezsin.
+
+535
+00:25:28,360 --> 00:25:29,140
+Neye vedalanıyorsa.
+
+536
+00:25:29,140 --> 00:25:32,360
+Alt taplarla o pencereye odaklanmış olman gerekir.
+
+537
+00:25:32,520 --> 00:25:35,440
+Ve bu pencerenin boyutunun ne olduğu önemsizdir.
+
+538
+00:25:35,780 --> 00:25:38,060
+Pencerenin içerisine odak alman önemlidir.
+
+539
+00:25:38,220 --> 00:25:44,880
+Yazdığın bütün klavye tuşları, işte ne bileyim mouse hareketleri, o pencerenin içinde algılanıp yakalanması gerekir.
+
+540
+00:25:44,960 --> 00:25:49,060
+Mesela bir oyun oynadığınızda, bunu en çok oyun camiasından belirler.
+
+541
+00:25:49,260 --> 00:25:51,900
+Kör camiasındaki oyunlardan da keza böyledir.
+
+542
+00:25:52,120 --> 00:25:53,720
+Diyelim ki bir oyunu enterladınız.
+
+543
+00:25:53,840 --> 00:25:55,180
+Oyun açılacaksınız bir şey oldu.
+
+544
+00:25:55,320 --> 00:25:56,380
+CTRL'e bastınız.
+
+545
+00:25:56,500 --> 00:25:57,780
+Oyun alt taplarda açıldı.
+
+546
+00:25:57,780 --> 00:26:00,200
+Yani görev çubuğuna küşürtülmüş olarak açıldı oyun.
+
+547
+00:26:00,440 --> 00:26:06,280
+Çünkü bir uygulamaya bastıktan sonra bir kere CTRL'e basarsanız, o uygulama otomatik olarak görev çubuğuna itilerek açılıyor.
+
+548
+00:26:06,400 --> 00:26:08,880
+Bu böyle bir özelliği var Windows tarafında.
+
+549
+00:26:08,960 --> 00:26:09,080
+Evet, evet, evet.
+
+550
+00:26:09,080 --> 00:26:10,480
+Belki bunu duyduğum mu Mustafa abi bilmiyorum.
+
+551
+00:26:10,820 --> 00:26:12,180
+Ben bunu yanlışlıkla öğrendim.
+
+552
+00:26:12,320 --> 00:26:13,340
+Oyunu açtınız.
+
+553
+00:26:13,540 --> 00:26:14,600
+Oyun müziği başladı.
+
+554
+00:26:14,720 --> 00:26:15,880
+Hani ana menüsü geldi oyunun.
+
+555
+00:26:16,000 --> 00:26:18,560
+Ama yön tuşlarıyla o menüyü kontrol edemiyorsunuz.
+
+556
+00:26:18,560 --> 00:26:23,920
+Ne zaman alt taplarla oyuna döndünüz, işte yön tuşları o zaman oyuna gönderilmeye başlanıyor.
+
+557
+00:26:24,140 --> 00:26:29,340
+Görenler de mesela mouse'un oyun açıldığında oyun hareketlerinde kilitlendiğini bilirler.
+
+558
+00:26:29,700 --> 00:26:36,020
+Ne zamanki oyunu küçültürler, mouse o zaman normale döner ve bilgisayarın kontrolünü ellerine alabilirler.
+
+559
+00:26:36,140 --> 00:26:38,260
+İşte pencerelerin en önemli görevi budur.
+
+560
+00:26:38,260 --> 00:26:42,280
+Yani bizim girdi cihazlarımızı uygulamalara bağlarlar.
+
+561
+00:26:42,560 --> 00:26:49,980
+Bunun neticesinde de biz her uygulamaya özel klavye kısayollarını o uygulama önümüzde olduğu sürece kullanabiliriz.
+
+562
+00:26:50,260 --> 00:26:52,820
+Bir de pencerelerin çok önemli özellikleri vardır.
+
+563
+00:26:52,980 --> 00:26:56,900
+Pencereler, dedik ya işte boyutlandırılabilirler, taşınabilirler diye.
+
+564
+00:26:57,220 --> 00:27:01,140
+Bunlarla alakalı önemli standart simgeler barındırırlar.
+
+565
+00:27:01,260 --> 00:27:05,880
+Ve bu simgeler pencerede her zaman standart bir hiyerarşik düzende olur.
+
+566
+00:27:05,880 --> 00:27:12,280
+Örneğin pencerenin en sol üstünde bir nasıl diyelim size bir sistem menüsü benzeri bir şey olur.
+
+567
+00:27:12,320 --> 00:27:13,520
+Bir başlık çubuğu olur.
+
+568
+00:27:13,720 --> 00:27:16,860
+Bu başlık çubuğunda bazı simgeler yer alır.
+
+569
+00:27:17,180 --> 00:27:25,860
+Bu simgelerin başında sistem menüsü dediğimiz aslında Windows'un pencere ile ilgili çeşitli kısayolları barındırdığı menü yer alır.
+
+570
+00:27:26,320 --> 00:27:31,760
+Görenlerin mouse hareketleriyle yaptıkları şeyleri aslında bu menün içerisine gizer.
+
+571
+00:27:31,880 --> 00:27:32,760
+Ne vardır burada?
+
+572
+00:27:32,760 --> 00:27:41,500
+Geri yükle vardır, taşıma kısa yolu vardır, pencere büyüklüğünü ayarlayabilirsin, simge durumunu küçültebilirsin, tam ekran yapabilirsin, kapatabilirsin.
+
+573
+00:27:41,780 --> 00:27:47,440
+Bunların her birini menü şekline getirmişlerdir ve her uygulamada bu menü yerleşik olarak gelir.
+
+574
+00:27:47,580 --> 00:27:54,500
+Eğer doğru işletim sistemi komponentinden yararlanıyorsa uygulama geliştirici, her pencerenin bir sistem menüsü vardır.
+
+575
+00:27:54,740 --> 00:28:01,260
+Bu sistem menüsü görenlerin mouse hareketleriyle yaptığı şeylerin aslında tıklamalara indirgenmiş halidir.
+
+576
+00:28:01,260 --> 00:28:03,960
+Onun yanında başlık çubuğu bulunur pencerede.
+
+577
+00:28:04,360 --> 00:28:08,680
+Bu pencerenin başlık çubuğu o anki pencerenin adını yazabilir, durumunu yazabilir.
+
+578
+00:28:08,880 --> 00:28:12,180
+İşte pencerede açık olan sekmenin bilgisini verebilir.
+
+579
+00:28:12,320 --> 00:28:17,440
+Yani uygulamanın o anki haliyle alakalı bir başlık belirtir ve ekranın en üstünde de bu başlık çubuğundadır.
+
+580
+00:28:17,680 --> 00:28:21,740
+Bu başlık geleneksel olarak birkaç şekilde kullanılabiliyor.
+
+581
+00:28:22,040 --> 00:28:24,480
+Birincisi sadece uygulamanın adını barındırabiliyor.
+
+582
+00:28:24,540 --> 00:28:26,080
+Atıyorum sadece Google Chrome diyebilir.
+
+583
+00:28:26,080 --> 00:28:33,140
+İkinci ve en çok kullanılan yöntemi sekmenin ya da açık olan işlemin adını yazıp tire koyup uygulamanın adını verebilir.
+
+584
+00:28:33,220 --> 00:28:36,280
+İşte atıyorum video ninca boşluk tire boşluk Google Chrome diyebilir.
+
+585
+00:28:36,420 --> 00:28:38,120
+Buradan da biz şeyi anlarız.
+
+586
+00:28:38,340 --> 00:28:44,160
+Hem uygulamanın adını hem de açık olan sayfayla alakalı başlığı biz burada geleneksel olarak alabiliriz.
+
+587
+00:28:44,460 --> 00:28:50,740
+Onun yanı sıra sağ en üstte uygulamalarda geldi başlık çubuğunun en sonunda yer alan 3 adet buton bizi karşılar.
+
+588
+00:28:50,860 --> 00:28:54,320
+Bu butonlardan bir tanesi simge durumuna küçültmek için kullanılır.
+
+589
+00:28:54,320 --> 00:29:00,320
+Bu butona basıldığında uygulama ekrandan gizlenir ve aşağıya görev çubuğuna bir simge olarak yerleşir.
+
+590
+00:29:01,180 --> 00:29:08,200
+Zaten uygulama görev çubuğunda bir simge olarak önümüzde açık olsa bile duruyordur da önümüzdeki hali gider o uygulamanın.
+
+591
+00:29:08,480 --> 00:29:09,640
+Tabii biz bunu nasıl yapıyoruz?
+
+592
+00:29:09,780 --> 00:29:14,120
+Windows D ile masa üstüne giderek ya da işte başlatma ile masa üstüne giderek.
+
+593
+00:29:14,200 --> 00:29:15,480
+Hangisini kullanıyorsanız yaparız.
+
+594
+00:29:15,840 --> 00:29:17,340
+Aslında bilinmeyen şey şudur abi.
+
+595
+00:29:17,600 --> 00:29:23,620
+Alt taplarla başka bir uygulamaya geçmek demek de uzaklaşsın uygulamayı görev çubuğuna düşürmek demektir baktığınız olarak.
+
+596
+00:29:23,620 --> 00:29:25,600
+Evet çünkü o uygulama da görev çubuğuna düşer.
+
+597
+00:29:25,620 --> 00:29:26,660
+Düşüyor çünkü evet.
+
+598
+00:29:26,780 --> 00:29:28,940
+Çünkü fokustan yani odaktan gidiyor.
+
+599
+00:29:29,180 --> 00:29:31,620
+Ondan sonra bir tane ekranı kaplama butonu vardır.
+
+600
+00:29:31,880 --> 00:29:38,880
+Bu butona basıldığında ekrandaki boyut neyse uygulamanın eni boyu ekran boyutuna göre tam olarak yerleştirilir.
+
+601
+00:29:38,920 --> 00:29:39,980
+Uygulama genişletilir.
+
+602
+00:29:40,280 --> 00:29:42,620
+Ekranda başka hiçbir şeye yer olmaması sağlanır.
+
+603
+00:29:43,480 --> 00:29:45,620
+Üçüncü düğmemiz de tabii kapat düğmesi.
+
+604
+00:29:46,460 --> 00:29:50,400
+Bu kapat düğmesi eskiden sadece ilgili uygulamayı kapatıyordu.
+
+605
+00:29:50,540 --> 00:29:54,000
+Yani tıklandığında uygulama işletim sisteminde tam olarak sonlandırılıyordu.
+
+606
+00:29:54,180 --> 00:29:56,540
+Ve o uygulamadan sonsuza dek kurtululuyordu.
+
+607
+00:29:56,600 --> 00:29:57,620
+Bir dahaki açıncaya dek.
+
+608
+00:29:57,820 --> 00:30:01,920
+Eğer bazı uygulamalar, eğer kelime işlemci gibi bir uygulama kullanıyorsanız,
+
+609
+00:30:02,020 --> 00:30:07,640
+kapat tuşuna bastığınızda herhangi bir değişiklik yapmadıysanız ve onu kaydetmediyseniz yaptığınız değişikliği daha doğrusu,
+
+610
+00:30:07,640 --> 00:30:10,100
+sizi uyarır değişiklikleri kaydetmek istemiyorsunuz.
+
+611
+00:30:10,160 --> 00:30:11,240
+Evet, hayır, kaydet kaydetme.
+
+612
+00:30:11,280 --> 00:30:12,800
+Hayır istemiyorum, karışma bana falan gibi.
+
+613
+00:30:12,900 --> 00:30:13,600
+Butonları olur.
+
+614
+00:30:13,780 --> 00:30:15,780
+Basarsınız ve ilgili cevabı verirsiniz.
+
+615
+00:30:15,980 --> 00:30:23,460
+Ama son dönemlerde özellikle veri kaybını önlemek adına çoğu uygulama bizim sistem tepsisi adını verdiğimiz bir yerde çalışıyor.
+
+616
+00:30:23,560 --> 00:30:27,100
+Bunun da konuşuyoruz ama bu komponatlerden bağımsız bir konu.
+
+617
+00:30:27,200 --> 00:30:29,320
+Bunu ayrıca belki bir yerde ele almak önemli.
+
+618
+00:30:29,900 --> 00:30:32,680
+Sistem tepsisinde çalışır bazı uygulamalar.
+
+619
+00:30:32,820 --> 00:30:35,100
+Görev çubuğu yerine sistem tepsisinde çalışır.
+
+620
+00:30:35,100 --> 00:30:38,880
+Siz çarpıyla bu kapat düğmesini bastığı zaman uygulama sonlandırılmaz.
+
+621
+00:30:39,180 --> 00:30:43,600
+Penceresini yok edersiniz ama uygulama arka planda çalışmaya devam eder.
+
+622
+00:30:43,760 --> 00:30:48,700
+Siz sistem tepsisindeki ikonuna tıkladığınızda uygulama penceresini yeniden üretebilir.
+
+623
+00:30:48,920 --> 00:30:50,160
+Mektor uygulamalara.
+
+624
+00:30:50,180 --> 00:30:51,920
+Mektor uygulamaları mesela, burnuna çok rahatsız olurlar.
+
+625
+00:30:51,960 --> 00:30:54,940
+Mektor uygulamaları kapatamadıklarını düşünüyor.
+
+626
+00:30:55,080 --> 00:30:56,840
+Ben Windows'da çünkü bunun şeyi de oluyor.
+
+627
+00:30:57,080 --> 00:31:00,360
+Hani bu normal bir istisna ama Mektor standart mesela.
+
+628
+00:31:00,360 --> 00:31:04,140
+Adam basıyor, kapanmadığını aşağıda dakta kalıyor falan.
+
+629
+00:31:04,140 --> 00:31:04,760
+Bu açıdan...
+
+630
+00:31:04,760 --> 00:31:10,380
+Evet yani silinmediğini, onu ben deneyimledim de Hackintosh kullandığında çok sinir olmuştum ben o işi.
+
+631
+00:31:10,480 --> 00:31:12,080
+Oğlum kapatmak için, kapansana ya.
+
+632
+00:31:12,120 --> 00:31:15,620
+Evet o mesela ama o körler orada avantajdı biraz.
+
+633
+00:31:15,960 --> 00:31:16,400
+Çünkü zaten...
+
+634
+00:31:16,400 --> 00:31:17,740
+Bizim için çok bir şey fark etmiyor.
+
+635
+00:31:17,860 --> 00:31:20,720
+Q ile direkt kapatıyorsun ya, komutu Q ile.
+
+636
+00:31:20,780 --> 00:31:21,880
+Ha, command Q ile evet.
+
+637
+00:31:22,000 --> 00:31:22,780
+Bir de orada...
+
+638
+00:31:22,780 --> 00:31:24,360
+Alt Q ile mi küçültüyordun onu?
+
+639
+00:31:24,440 --> 00:31:25,400
+Öyle bir şeydi sanki değil mi?
+
+640
+00:31:25,400 --> 00:31:26,640
+Hayır o alt...
+
+641
+00:31:26,640 --> 00:31:28,180
+Zaten o komut Q'ya W ile.
+
+642
+00:31:28,200 --> 00:31:29,580
+W ile pencereyi kapatıyorsun.
+
+643
+00:31:29,760 --> 00:31:32,260
+Onun uygulamanın, uygulamanın penceresini kapatıyorsun.
+
+644
+00:31:32,380 --> 00:31:34,480
+Şey var, senin dediğin evet bir shift şeyi var.
+
+645
+00:31:34,560 --> 00:31:35,340
+Ben hiç yapmıyorum diyor.
+
+646
+00:31:35,340 --> 00:31:36,040
+Onu küçültüyorsun.
+
+647
+00:31:36,180 --> 00:31:37,320
+Unuttum şimdi o kısa yolu.
+
+648
+00:31:37,560 --> 00:31:38,540
+Masa üstüne düşüyor.
+
+649
+00:31:38,540 --> 00:31:39,080
+Öne getir.
+
+650
+00:31:39,220 --> 00:31:41,040
+Yani diğer bu uygulamayı arkaya alıyorsun.
+
+651
+00:31:41,160 --> 00:31:42,180
+Masa üstüne öne getiriyorsun.
+
+652
+00:31:42,280 --> 00:31:42,580
+Biliyorum.
+
+653
+00:31:42,660 --> 00:31:44,760
+Çok kafa karıştırıcı bir deneyim var orada.
+
+654
+00:31:44,840 --> 00:31:45,960
+Ben kafamı çok karıştırmıştım.
+
+655
+00:31:45,960 --> 00:31:47,820
+Onu söyleyeceğim neden kafa karıştırırız diye.
+
+656
+00:31:47,820 --> 00:31:52,660
+Çünkü Mac'te Windows olayı ekran kuyucu için hemen hemen acayip bir şeydi.
+
+657
+00:31:52,720 --> 00:31:53,960
+Elle tutulamayacak bir şeydir.
+
+658
+00:31:54,080 --> 00:31:54,820
+Sebepleri var.
+
+659
+00:31:54,920 --> 00:31:55,940
+Biraz ona da değineceğim de.
+
+660
+00:31:56,080 --> 00:31:59,960
+Mesela Bora'nın o söylediği kapat, ekranı kapla falan butonunun Mac'teki karşılığı
+
+661
+00:31:59,960 --> 00:32:04,660
+da o en sağda gördüğü, solda tabii genelde navigasyonda en solda düğümde gördüğümüz
+
+662
+00:32:04,660 --> 00:32:07,840
+o kapat, tam ekranına gir ya da tam ekranına çık butonları.
+
+663
+00:32:07,840 --> 00:32:09,920
+Mac'teki mesele de şu var.
+
+664
+00:32:10,640 --> 00:32:11,680
+Görev çubuğu.
+
+665
+00:32:11,800 --> 00:32:14,300
+Şimdi normalde bizde Windows'da görev çubuğu var.
+
+666
+00:32:14,400 --> 00:32:14,960
+Yani malum.
+
+667
+00:32:14,960 --> 00:32:20,820
+Mac'te ise uygulamaları listemek, listelemek ve uygulamaların açık pencerelerini listelemek
+
+668
+00:32:20,820 --> 00:32:21,800
+diye ayrı nosyon var.
+
+669
+00:32:21,920 --> 00:32:25,880
+Hani ekran okuyucular uygulama listelerini vermek için ayrı kısa bir kullanıyorlar ya
+
+670
+00:32:25,880 --> 00:32:27,900
+görev çubuğu dışında normalde.
+
+671
+00:32:27,980 --> 00:32:31,400
+Mesela galiba Linux'te de var bu uygulama listesi mantığı.
+
+672
+00:32:31,520 --> 00:32:32,760
+Bilmiyorum nasıl çalışıyor da.
+
+673
+00:32:33,140 --> 00:32:35,660
+Uygulama listesi mantığı görev çubuğundakileri kast ediyor.
+
+674
+00:32:35,660 --> 00:32:38,440
+Eski tip başlat menüsü mantığına benziyor biraz.
+
+675
+00:32:38,560 --> 00:32:38,920
+Öyle mi?
+
+676
+00:32:38,920 --> 00:32:45,260
+Evet evet yani orada açık uygulama listesini görev çubuğu gibi ayrı bir panelde veriyor ama
+
+677
+00:32:45,260 --> 00:32:48,740
+orası biraz daha böyle XP'deki başlat menüsü tadı veriyor.
+
+678
+00:32:48,840 --> 00:32:49,240
+Öyle mi?
+
+679
+00:32:49,320 --> 00:32:49,660
+Tamam.
+
+680
+00:32:49,940 --> 00:32:54,260
+Windows list diye bir şey var yani çünkü Windows'da biliyorum ama nasıl çalıştığını bilmiyorum.
+
+681
+00:32:54,560 --> 00:32:59,380
+Abi o daha çok senin çalışma alanlarına yerleştirdiğin Windows list ile alakalı.
+
+682
+00:32:59,380 --> 00:33:00,840
+Mesela Linux'te şey yapabiliyorsun.
+
+683
+00:33:01,160 --> 00:33:06,720
+Benim Ripper sadece ikinci çalışma alanımda sağ altta açılsın kardeşim diye ayarlayabiliyorsun.
+
+684
+00:33:07,380 --> 00:33:09,160
+Orada birazcık şey var abi.
+
+685
+00:33:09,240 --> 00:33:14,180
+Hani pencere yönetimi Linux'te çok güçlü olduğu için sen tek bir klavye kısa yoluyla
+
+686
+00:33:14,180 --> 00:33:17,420
+mesela diyelim iki tane masaüstü yaptın tamam mı?
+
+687
+00:33:17,700 --> 00:33:21,640
+Bir masaüstünde solda Ripper sağ tarafta bir tane not defteri açık diyelim.
+
+688
+00:33:21,760 --> 00:33:23,400
+Yani yaptığın projenle ilgili not alıyorsun.
+
+689
+00:33:23,920 --> 00:33:28,080
+İkinci masaüstünde atıyorum sol tarafta bir tane Chrome sekmesi açık.
+
+690
+00:33:28,080 --> 00:33:33,380
+Sağ tarafta da başka bir not defteri açık diyelim ki Chrome'dan yaptığın müzikal araştırmalarını da oradan not alıyorsun.
+
+691
+00:33:33,580 --> 00:33:36,200
+Sen bu masaüstlerini çalışma ortamı olarak kaydediyorsun.
+
+692
+00:33:36,500 --> 00:33:43,020
+Tek bir hareketle çalışma ortamlarının ilgili ekran bölmelerindeki uygulamaları ilgili yerlerinde açabiliyorsun.
+
+693
+00:33:43,640 --> 00:33:45,700
+Orada biraz böyle bir güzellik var.
+
+694
+00:33:45,960 --> 00:33:50,480
+Yani uygulamalar senin için istediğin yerlere yerleşmiş olarak başlatılabiliyor orada.
+
+695
+00:33:51,450 --> 00:33:52,750
+Orada biraz daha işler...
+
+696
+00:33:52,750 --> 00:33:56,450
+Ekran konucu eğer onu orka güzel duyuruyorsa aşağıda yukarıda...
+
+697
+00:33:56,450 --> 00:33:57,170
+Duyuruyor evet.
+
+698
+00:33:57,170 --> 00:33:57,770
+O önemli.
+
+699
+00:33:57,770 --> 00:34:00,530
+En azından betimlemesi oluyordur yani güzel.
+
+700
+00:34:00,550 --> 00:34:01,610
+O konuda güçlü gerçekten.
+
+701
+00:34:02,370 --> 00:34:03,570
+Soyutlayabiliyorsun en azından.
+
+702
+00:34:03,770 --> 00:34:04,550
+Tamam hoşuma gitti.
+
+703
+00:34:04,870 --> 00:34:05,330
+Şimdi Mekte...
+
+704
+00:34:05,330 --> 00:34:06,650
+O taraf bizi mutlu edecek.
+
+705
+00:34:06,950 --> 00:34:12,490
+Mekte dediğim gibi o şey var yani o kapat onlarının, Bora'nın söylediği bu tonların karşılığı o.
+
+706
+00:34:12,630 --> 00:34:13,870
+Bir de önemli bir şey.
+
+707
+00:34:14,030 --> 00:34:17,150
+Şimdi Bora mesela pencerenin odak meselesinden bahsediyor.
+
+708
+00:34:17,250 --> 00:34:18,970
+Bu Mekte de önemli bir şeydir.
+
+709
+00:34:19,050 --> 00:34:21,770
+Yani bir pencere odak almadığı sürece kontroller ona uygulanmaz.
+
+710
+00:34:21,770 --> 00:34:23,490
+Sen de onu alt...
+
+711
+00:34:23,490 --> 00:34:32,970
+Hatta bazen odaktan düşersin ve alt tapla gitmek yerine bunu özellikle böyle pop-up gibi açılan sistem sorgu kutuları denir buna Mekte.
+
+712
+00:34:33,110 --> 00:34:36,610
+Yani iletişim penceresi ama sistem sorgu kutusu normal pencereden farklıdır.
+
+713
+00:34:36,610 --> 00:34:39,970
+Yani rol olarak hani geçen şeyde konuşmuştum.
+
+714
+00:34:40,090 --> 00:34:41,190
+Arama alındı falan mı?
+
+715
+00:34:41,190 --> 00:34:43,570
+Evet aynen yani onun alt roldür o yani.
+
+716
+00:34:43,770 --> 00:34:45,610
+Sistem sorgu kutusu diye alt rol var.
+
+717
+00:34:45,690 --> 00:34:47,730
+Bir denetim tipi olarak farklıdır Mekte.
+
+718
+00:34:48,230 --> 00:34:51,510
+Makyajdan bir şey iletişim kutusu anam neyin havasını yapıyoruz ya?
+
+719
+00:34:51,750 --> 00:34:55,890
+Evet o iletişim kutularına gitmek için pencereleri listelemen de gerekir.
+
+720
+00:34:55,990 --> 00:34:57,270
+Bazen odaktan düşersin.
+
+721
+00:34:57,370 --> 00:35:02,470
+Bahsettiğim Bora'nın oyunlarda oyun açılır ama alt tapla oraya düşmediğin zaman,
+
+722
+00:35:02,470 --> 00:35:06,430
+7 şey yapamadığın senaryoya benzer şeyler Mekte'de oluyor.
+
+723
+00:35:06,730 --> 00:35:08,710
+O şekilde hareket edilir.
+
+724
+00:35:08,810 --> 00:35:09,790
+Bir şey çok önemli.
+
+725
+00:35:10,750 --> 00:35:12,550
+Tekrarlayacağım aslında bunu söyledik de.
+
+726
+00:35:12,690 --> 00:35:15,390
+Hem Mekte hem de Windows'ta Linux'takini bilmiyorum.
+
+727
+00:35:16,550 --> 00:35:20,230
+Bu kontroller yani o pencerenin tepesindeki o kontroller arkadaşlar.
+
+728
+00:35:20,470 --> 00:35:22,010
+Biz buton diye okuruz onları.
+
+729
+00:35:22,110 --> 00:35:23,130
+Buton diye duyarız.
+
+730
+00:35:23,830 --> 00:35:26,770
+Ne bileyim sanki bir metinmiş gibi başlık çubuğunu kastediyorum.
+
+731
+00:35:26,830 --> 00:35:28,390
+Bizi bir metin okunuyor gibi diyoruz.
+
+732
+00:35:28,390 --> 00:35:35,170
+Ama bunlar ekran okuyucular için farklı kontrol tipi Mekte ise farklı rol veya alt rollerdir.
+
+733
+00:35:35,270 --> 00:35:38,410
+Bu çok önemli bir şey bence ekran okuyucusu kullanıcısı için.
+
+734
+00:35:38,470 --> 00:35:40,410
+Örnek üzerinden gitsene anlamadım abi.
+
+735
+00:35:40,510 --> 00:35:45,710
+Şöyle mesela şeyde var ya o Mekte özür dilerim.
+
+736
+00:35:46,890 --> 00:35:53,110
+Vo sağ sol okla bir uygulamanın en solunda kapat işte tam ekrandan çık butonları var Bora.
+
+737
+00:35:53,410 --> 00:35:56,530
+Bizdeki şey simge durumları küçük tam ekran butonları var.
+
+738
+00:35:56,530 --> 00:35:57,810
+Sol üsttekinin karşısında aynısı.
+
+739
+00:35:58,070 --> 00:35:59,130
+Bizde sağ üstte onlar.
+
+740
+00:35:59,230 --> 00:36:01,030
+Şey sağ üstte mi o şey menü sol üstte değil mi?
+
+741
+00:36:01,030 --> 00:36:02,370
+Windows tarafında sağ üstte.
+
+742
+00:36:02,390 --> 00:36:03,010
+Ha sağ üstte.
+
+743
+00:36:03,070 --> 00:36:04,670
+Sistem menüsü sol tarafta.
+
+744
+00:36:04,690 --> 00:36:05,190
+Sol tarafta.
+
+745
+00:36:05,270 --> 00:36:06,690
+O butonlar kendilerine de sağ üstte var.
+
+746
+00:36:07,070 --> 00:36:08,070
+O butonlar.
+
+747
+00:36:08,070 --> 00:36:09,150
+Bu üç buton sağ üsttekiler.
+
+748
+00:36:09,150 --> 00:36:11,570
+Sağ üsttekiler evet bunlar sağ üsttekilerin karşılıkları.
+
+749
+00:36:11,670 --> 00:36:16,690
+Bu butonlar hem Mekte hem de Windows'ta öyle zannediyorum ki.
+
+750
+00:36:16,810 --> 00:36:18,610
+Windows'ta da öyle olduğunu hatırlıyorum.
+
+751
+00:36:18,750 --> 00:36:19,970
+Ben Mektekinden eminim.
+
+752
+00:36:19,970 --> 00:36:23,950
+Bu butonlar buton gibi okunur ama ayrı denetimlerdir.
+
+753
+00:36:24,070 --> 00:36:30,810
+Yani ayrı erişilebilirlik ağacında yani UI'de ya da X'de AX'da şeydir.
+
+754
+00:36:30,930 --> 00:36:32,830
+Ayrı denetimler olarak tanımlanırlar.
+
+755
+00:36:32,910 --> 00:36:34,650
+Normal buton gibi duyurulsalar da.
+
+756
+00:36:34,730 --> 00:36:36,090
+Pencere başlığı mesela.
+
+757
+00:36:36,750 --> 00:36:41,830
+Insert artı T ile Capsack artı T ile gittiğiniz duyurduğunuz pencere başlıkları.
+
+758
+00:36:41,950 --> 00:36:43,450
+Bunlar ayrı denetimlerdir.
+
+759
+00:36:43,570 --> 00:36:45,250
+Yani normal metin alanı değildir.
+
+760
+00:36:45,350 --> 00:36:48,070
+Saltokulur metin alanını ekran okuyucu okumaz yani.
+
+761
+00:36:48,070 --> 00:36:49,810
+Pencere başlığı değildir.
+
+762
+00:36:49,910 --> 00:36:50,910
+Yani bunlar label da değil.
+
+763
+00:36:50,950 --> 00:36:51,630
+Label da değildir.
+
+764
+00:36:51,670 --> 00:36:52,650
+Bunlar label değildir.
+
+765
+00:36:52,710 --> 00:36:56,950
+Ekran okuyucu okusa yollarla pencere başlığı denetimini okurlar o uygulamanın.
+
+766
+00:36:57,050 --> 00:36:58,310
+Yani bazı hocam Boros öldü ya.
+
+767
+00:36:58,450 --> 00:37:01,130
+Mesela nasıl duyuruluyorsa bazen bazen.
+
+768
+00:37:01,250 --> 00:37:02,890
+Hiçbir zaman şeyi duymazsınız.
+
+769
+00:37:03,090 --> 00:37:07,710
+Neyvedat yaptığınızda o aç kapat tam ekran yap butonlarını duymazsınız.
+
+770
+00:37:07,950 --> 00:37:09,310
+Çünkü onlar ayrı bir denetim.
+
+771
+00:37:09,390 --> 00:37:14,670
+Neyvedat ile duyduğunuz pencerenin başlık çubuğundaki başlık bilgi etiketidir aslında.
+
+772
+00:37:14,830 --> 00:37:15,550
+Onu söylersiniz.
+
+773
+00:37:15,550 --> 00:37:17,830
+Bunlar ayrı bir denetim olarak yakınlar.
+
+774
+00:37:17,830 --> 00:37:19,530
+Şöyle bir sıkıntı var abi.
+
+775
+00:37:19,810 --> 00:37:22,090
+Mesela bize bunlar buton deniyor ya.
+
+776
+00:37:22,190 --> 00:37:23,770
+Abacım bunlar madem denetim.
+
+777
+00:37:23,870 --> 00:37:26,590
+Bunlar madem bir konteynderin içerisinde yer alan bir komponent.
+
+778
+00:37:26,710 --> 00:37:27,630
+Bir eleman.
+
+779
+00:37:27,730 --> 00:37:28,630
+Bir pencere bileşeni.
+
+780
+00:37:28,710 --> 00:37:29,630
+Hadi sana sorayım.
+
+781
+00:37:29,770 --> 00:37:33,310
+Biz neden bunları tablarda ya da uygulama ilk açtığımızda atıyorum.
+
+782
+00:37:33,410 --> 00:37:35,710
+Küçük düğmesine odaklanmış bir şekilde açılmıyoruz.
+
+783
+00:37:35,770 --> 00:37:39,170
+Pencerede ulaşılabilecek ilk eleman normalde sistem menüsü Windows'da.
+
+784
+00:37:39,230 --> 00:37:42,370
+Biz neden her uygulamaya girdiğimizde sistem menüsünü duymuyoruz.
+
+785
+00:37:42,370 --> 00:37:44,050
+Tapa bastığımızda işte kapat.
+
+786
+00:37:44,050 --> 00:37:49,450
+Tapa bastığımızda ne bileyim simge duruma küçüklerden sonra uygulamanın kendi elemanlarını görmüyoruz.
+
+787
+00:37:49,510 --> 00:37:51,650
+Niye bunları biz tab ağacında hiç görmüyoruz?
+
+788
+00:37:51,970 --> 00:37:56,950
+Çünkü bunlar uygulamaların Windows'un kendi pencere yönetimi öyledir.
+
+789
+00:37:57,030 --> 00:37:59,750
+Bir de bunlar sistem yani o tab odağına girmezler.
+
+790
+00:37:59,750 --> 00:38:02,190
+Çünkü odaklanmaları gerekmez.
+
+791
+00:38:02,390 --> 00:38:03,670
+Yani prensip olarak.
+
+792
+00:38:05,090 --> 00:38:13,210
+Gören kullanıcı için zaten hızlı bir şekilde erişilecek çok pratik erişilebilecek şekilde fareyle tasarlanırlar.
+
+793
+00:38:13,270 --> 00:38:16,770
+Törk kullanıcı ya da ekran okuyucu kullanıcısı ya da klavye kullanıcısı içinde.
+
+794
+00:38:16,890 --> 00:38:20,010
+Bu kısa yolları sabittir işletim sisteminde.
+
+795
+00:38:20,090 --> 00:38:22,610
+Yani x uygulamadan y uygulamaya değişmez.
+
+796
+00:38:22,730 --> 00:38:25,470
+Dolayısıyla bunlar uygulama bağımsız kontrollerdir.
+
+797
+00:38:25,470 --> 00:38:29,070
+Uygulamanın erişilebilirlik ağacına dahil olmazlar.
+
+798
+00:38:29,510 --> 00:38:31,150
+Öyle de tasarlanmamışlardır.
+
+799
+00:38:31,250 --> 00:38:32,710
+Mac'te de böyledir aslında.
+
+800
+00:38:33,050 --> 00:38:38,750
+Fakat Mac biliyorsunuz sistem navigasyonuyla voiceover navigasyonunu tamamen ayırdığı için
+
+801
+00:38:38,750 --> 00:38:43,890
+Vo navigasyonunda yani voiceover navigasyonunda voiceover imlecinde diyeyim aslında.
+
+802
+00:38:44,150 --> 00:38:48,690
+Voiceover imlecinde kapat tam ekrana geç falan butonlarını en başta duyuyorsun.
+
+803
+00:38:48,690 --> 00:38:55,350
+Ama orada da sezgisel olarak bu butonların uygulamadan ayrı denetimler olduğunu sezdiriyor.
+
+804
+00:38:55,470 --> 00:38:57,370
+Çünkü nasıl sezdirdiğini de söyleyeyim.
+
+805
+00:38:57,590 --> 00:38:58,250
+Sebebi de şu.
+
+806
+00:38:58,390 --> 00:39:00,690
+Her uygulamada görüyorsun ya bu butonları.
+
+807
+00:39:00,810 --> 00:39:04,170
+Diyorsun ki bu butonlar artık demek ki her uygulamada ortak buton.
+
+808
+00:39:04,250 --> 00:39:05,710
+Tıpkı Apple menüsü gibi düşün.
+
+809
+00:39:05,830 --> 00:39:08,910
+Peki onları ayrı bir şeyin içine almıyor mu?
+
+810
+00:39:09,010 --> 00:39:09,250
+Efendim?
+
+811
+00:39:09,690 --> 00:39:12,250
+Atıyorum pencere denetimi tablo deyip mesela içine girip.
+
+812
+00:39:12,250 --> 00:39:13,770
+Yok hayır onu öyle yapmamışlar böyle.
+
+813
+00:39:13,950 --> 00:39:15,270
+Sizinle onu soracağını tahmin ettim.
+
+814
+00:39:15,310 --> 00:39:16,150
+Hayır öyle yapmamışlar.
+
+815
+00:39:16,150 --> 00:39:19,630
+Ayrı buton olarak genelde hani o kenar çubuğu şeyi başlıktan.
+
+816
+00:39:19,670 --> 00:39:21,650
+Ben Windows'da da onu isterdim biliyor musun?
+
+817
+00:39:21,650 --> 00:39:35,290
+Mesela bir uygulamaya Nevedashiftashok'la ilk o penceresine odaklandığımda pencere kontrolleri diye bir şey duyup mesela onun içine girdiğimde ben o simge durumuna küçültme, tam ekran yapma küçültme bağlantılarında o düğmeleri görmek isterdim aslında.
+
+818
+00:39:35,290 --> 00:39:39,730
+Yani bunun benden tek bir kalemde ayrılmasını beklerdim aslında.
+
+819
+00:39:39,830 --> 00:39:40,910
+Ya şey bu.
+
+820
+00:39:41,110 --> 00:39:43,250
+Ben olması gerekenin bu olduğunu düşünüyorum.
+
+821
+00:39:43,270 --> 00:39:46,270
+Şey olması lazım tabii sistem menüsü yerine.
+
+822
+00:39:46,430 --> 00:39:52,590
+Mesela pencere başlık çubuğu, menü çubuğu, araç çubuğu, durum çubuğu gibi hani yiyerarşiklendirilmesi gerekirdi bence.
+
+823
+00:39:52,990 --> 00:39:55,090
+Pencere başlık çubuğunun içine giden sistem menü.
+
+824
+00:39:55,190 --> 00:39:57,230
+Bir daha sağa gittim pencerenin adını duydum.
+
+825
+00:39:57,370 --> 00:39:59,030
+Bir daha sağa gittim simge durumuna küçült.
+
+826
+00:39:59,090 --> 00:40:00,210
+Bir daha sağa gittim tam ekran.
+
+827
+00:40:00,270 --> 00:40:01,350
+Bir daha sağa gittim kapat bitti.
+
+828
+00:40:01,350 --> 00:40:05,030
+Yani ayrı bir bölmede görmesini ben isterdim.
+
+829
+00:40:05,370 --> 00:40:10,250
+Çünkü normalde pratikte mesela o sistem menüsü stack sadece butonları çeriyor şu anda.
+
+830
+00:40:10,250 --> 00:40:13,210
+Pratikte o sistem başlık çubuğu aslında bir komponent ya.
+
+831
+00:40:13,310 --> 00:40:14,470
+Evet bu tabii onunla komponent.
+
+832
+00:40:14,470 --> 00:40:17,610
+Yani o kendi içinde butonları ve bilgileri olan bir komponent aslında.
+
+833
+00:40:17,750 --> 00:40:18,290
+Tıpkı şey gibi.
+
+834
+00:40:18,430 --> 00:40:20,590
+Yukarı aşağı spin button gibi.
+
+835
+00:40:20,710 --> 00:40:24,810
+Yani o hani numaratör düğmesi var ya artı ve eksi butonla olan bir numara yazma yerleri oluyor.
+
+836
+00:40:24,930 --> 00:40:31,390
+Nasıl mesela nevede aşağı okla, nevede aşağı okla o numara yazma, numaratör girişinin içine odaklanmadan o artı eksi düğmesi var.
+
+837
+00:40:31,410 --> 00:40:32,410
+Düğmelerini göremiyorsun.
+
+838
+00:40:32,410 --> 00:40:32,570
+Göremiyorsun.
+
+839
+00:40:32,570 --> 00:40:34,090
+Bunda dövdü olması lazımdı bence.
+
+840
+00:40:34,210 --> 00:40:42,650
+Bir de pencerelerin bu kapatma, tam ekran yapma butonlarını, klavye imlecinde, sistem imlecinde göremeyişimizin bence en önemli sebebi abi şu.
+
+841
+00:40:42,950 --> 00:40:45,750
+Zaten klavye imleci gereğinden fazla kalabalık.
+
+842
+00:40:45,870 --> 00:40:50,050
+Yani Windows tarafında özellikle tab order çok fazla işgal edilen bir şey.
+
+843
+00:40:50,050 --> 00:40:51,890
+Ya bunu konuştuk ya Bora mesela.
+
+844
+00:40:52,210 --> 00:40:52,710
+Normal değil.
+
+845
+00:40:52,710 --> 00:40:53,610
+İşte her şey böyle.
+
+846
+00:40:53,750 --> 00:40:54,890
+Hani şeye inik ya.
+
+847
+00:40:55,210 --> 00:40:57,690
+Sistem imleciyle gezmeye çok müsait ya.
+
+848
+00:40:57,830 --> 00:40:58,950
+Birinci sebebi bu bence.
+
+849
+00:40:59,150 --> 00:41:00,150
+İkinci sebebi de şu.
+
+850
+00:41:00,290 --> 00:41:02,790
+Mesela tam ekran yapma düğmesi var değil mi orada?
+
+851
+00:41:02,930 --> 00:41:05,350
+Abi Windows yukarı okla uygulamayı ekranı kaplatıyor.
+
+852
+00:41:05,510 --> 00:41:08,050
+Sistem simge durumuna küçült Windows D bunun karşılığı.
+
+853
+00:41:08,810 --> 00:41:10,790
+Uygulamayı kapat Alt F4 bunun karşılığı.
+
+854
+00:41:10,870 --> 00:41:13,510
+Hani bunun tablarla çok fazla gidilmesine de gerekir.
+
+855
+00:41:13,510 --> 00:41:20,370
+Görenler mesela mouse'u mesela başlık çubuğuna götürdüklerinde abi pencereleri taşımaları için oklar beliriyor.
+
+856
+00:41:20,370 --> 00:41:20,810
+Beliriyor.
+
+857
+00:41:21,010 --> 00:41:27,770
+Biz de bunu Windows sol okla, Windows sağ okla, Windows yukarı okla, Windows aşağı okla falan pencereleri ekranı dilediğimiz yerlerine sürükleyebiliyoruz.
+
+858
+00:41:27,850 --> 00:41:28,150
+Ben onu da size yapıyorum yani.
+
+859
+00:41:28,150 --> 00:41:30,390
+Bu bir kere olarak bizim ne işimize yarıyor?
+
+860
+00:41:30,510 --> 00:41:30,790
+Yani.
+
+861
+00:41:31,110 --> 00:41:31,490
+Hiçbir işimize yarıyor.
+
+862
+00:41:31,490 --> 00:41:38,650
+Yani video çekimiyorsan ya da birine bir şey göstermiyorsan, iki uygulamayla bir görenle birlikte çalışmıyorsan hiçbir işine yarayan bir şey değil maalesef.
+
+863
+00:41:38,770 --> 00:41:40,350
+Yani ama pencereler sözünün özü.
+
+864
+00:41:40,350 --> 00:41:42,910
+Ama bilsek iyi olurdu bu arada değil mi ekran koyucu eğitimlerine?
+
+865
+00:41:42,910 --> 00:41:44,150
+Yani şimdi bak sonuçta pencere.
+
+866
+00:41:44,150 --> 00:41:44,950
+Hadi bilsek mükemmel.
+
+867
+00:41:44,970 --> 00:41:48,230
+Ben mesela bunu öğrendiğimden beri şeyi çok güzel yapıyorum.
+
+868
+00:41:48,390 --> 00:41:52,110
+Mesela pencerenin sol tarafına bir tane alıyorum sekme, bir tane tarayıcı.
+
+869
+00:41:52,270 --> 00:41:54,530
+Sen tarafa da alıyorum not defterini tamam mı?
+
+870
+00:41:54,590 --> 00:41:59,570
+Ben evet yine inceleme imleciyle tarayıcılık sayfayı okuyup normal imleciyle not defterinde yazıyorum ama
+
+871
+00:41:59,570 --> 00:42:02,910
+yanıma bir gören geldiğinde ya da birlikte bir partnerle çalışmam gerektiğinde,
+
+872
+00:42:03,030 --> 00:42:07,030
+onunla bir şey göstermem gerektiğinde alttapla o sekmeye gidip şuna bakar mısın?
+
+873
+00:42:07,130 --> 00:42:09,050
+Alttapla gidip oraya yazmakla uğraşmıyorum.
+
+874
+00:42:09,170 --> 00:42:10,570
+Mesela adam ikisini birden görüyor.
+
+875
+00:42:10,570 --> 00:42:14,450
+Hatta Windows'da abi Windows Z diye bir klavye kısayolu var.
+
+876
+00:42:14,510 --> 00:42:16,530
+Bu yeni geldi tutturma düzenleri diye.
+
+877
+00:42:16,850 --> 00:42:22,570
+Windows Z'ye bastığın zaman bak burada mesela söyleyeyim sana tutturma düzenleri menüsü diye bir şey açılıyor.
+
+878
+00:42:22,650 --> 00:42:23,010
+Tamam mı?
+
+879
+00:42:23,110 --> 00:42:23,350
+Evet.
+
+880
+00:42:23,510 --> 00:42:26,150
+Burada iki pencereye bölünmüş düzen var mesela.
+
+881
+00:42:26,310 --> 00:42:27,150
+Burada sana söylüyor.
+
+882
+00:42:27,270 --> 00:42:30,850
+Sol yarım işte video inince sağ yarım Bora Fırlangıç klasör gezginde.
+
+883
+00:42:30,930 --> 00:42:31,830
+Mesela bir sağ ok yapıyorsun.
+
+884
+00:42:32,110 --> 00:42:33,690
+Sol üstte iki sekme düzen diyor.
+
+885
+00:42:33,810 --> 00:42:36,690
+Sol üstte mesela pencere benim Bora Fırlangıç'i koymuş.
+
+886
+00:42:36,890 --> 00:42:38,630
+Sol altta da Chrome sekmesini koymuş.
+
+887
+00:42:38,630 --> 00:42:39,850
+Sağ taraf boş mesela.
+
+888
+00:42:40,010 --> 00:42:46,630
+Ama hani bunu bu şekilde böyle birden çok pencere açıkken Windows Z yaptığında hangi pencerenin ekranı nereye yerleştiğini seçebiliyorsun.
+
+889
+00:42:46,890 --> 00:42:49,050
+Bu da çok aslında güzel bir özellik.
+
+890
+00:42:49,150 --> 00:42:56,710
+Çünkü Windows sağ sol altlarla pencereleri bir yerlere taşımakla uğraşmadan Windows Z menüsünden direk sen hangi pencere nereye yerlesin bunu seçebiliyorsun.
+
+891
+00:42:56,710 --> 00:42:58,570
+Mesela bu da bilinmesi gereken bir şey.
+
+892
+00:42:58,930 --> 00:43:03,830
+Yani bunu aslında biliyorum cevabını da yine de yani bir tartışmayı derinleştirmek için söylüyorum.
+
+893
+00:43:03,930 --> 00:43:08,710
+Yani ekranı mesela şeyde bu yerde bu çoklu görünüm çoklu pencere etkileşimidir.
+
+894
+00:43:08,710 --> 00:43:16,670
+Eskiden iPadOS 26 öncesi yani iPadOS'i Mac'e benzetmeden önce çok iyi çalışıyordu VoiceOver'la Bora.
+
+895
+00:43:16,750 --> 00:43:18,010
+Şimdi Android'de de iyi çalışıyordu.
+
+896
+00:43:18,510 --> 00:43:18,870
+Böyle hani...
+
+897
+00:43:18,870 --> 00:43:20,690
+Ben de Samsung tablet var abi çok güzel çalışıyor.
+
+898
+00:43:20,690 --> 00:43:22,490
+Ya böyle çok çılgın bir şey böyle.
+
+899
+00:43:22,570 --> 00:43:26,270
+Şöyle yukarıdan sağ üstte onu tam bir konum var tamam mı?
+
+900
+00:43:26,370 --> 00:43:28,230
+Sağ tarafına dokunursan öbür uygulama soluna.
+
+901
+00:43:28,330 --> 00:43:29,710
+Muhteşem bir duygu böyle falan.
+
+902
+00:43:29,950 --> 00:43:31,830
+Sonra onu bozdular yani VoiceOver'la da.
+
+903
+00:43:31,950 --> 00:43:34,150
+Abi Samsung tarafında şöyle bir güzellik var.
+
+904
+00:43:34,230 --> 00:43:35,310
+Bir uygulama var tamam mı?
+
+905
+00:43:35,350 --> 00:43:36,410
+Tam ekran çalışıyorsun.
+
+906
+00:43:36,530 --> 00:43:37,550
+Tableti yatay tutun.
+
+907
+00:43:37,630 --> 00:43:41,610
+İki parmağınla sağ tarafından sola doğru ittiğin zaman uygulama sol tarafa düşüyor.
+
+908
+00:43:41,710 --> 00:43:42,790
+Sağ taraf ana ekran oluyor.
+
+909
+00:43:42,930 --> 00:43:45,870
+Sen oradan bir uygulamayı açtığın zaman oraya yerleşiyor falan.
+
+910
+00:43:46,010 --> 00:43:49,450
+Adam da mesela alttan ittiğim bir uygulamayı üst yarıya yerleşiyor o.
+
+911
+00:43:49,450 --> 00:43:51,530
+Sağ altta mesela bir uygulama daha koyuyorsun.
+
+912
+00:43:51,690 --> 00:43:53,430
+Solda dikey de güzel bir uygulama.
+
+913
+00:43:53,730 --> 00:43:55,990
+Sağda da iki tane üst üste uygulama duruyor falan.
+
+914
+00:43:55,990 --> 00:43:56,570
+Ay yürüyor tamam anladım.
+
+915
+00:43:57,370 --> 00:44:00,050
+Onların yer tutucuları falan oluyor bir de.
+
+916
+00:44:00,190 --> 00:44:02,830
+Yer tutucularından çift dokunup mesela sola doğru ittiriyorsun.
+
+917
+00:44:03,010 --> 00:44:05,870
+O sağdaki uygulamayı büyütüp soldakini biraz daha küçültüyor mesela.
+
+918
+00:44:06,050 --> 00:44:06,470
+Anladım.
+
+919
+00:44:06,650 --> 00:44:08,930
+Bu mesela çok iyi çalışıyordu Mac'de.
+
+920
+00:44:09,170 --> 00:44:10,690
+Sağ tarafında bu çok iyi çalışıyor.
+
+921
+00:44:10,750 --> 00:44:12,190
+Şimdi biraz bozulduğunu düşünüyorum.
+
+922
+00:44:12,190 --> 00:44:13,510
+Paranızı reziliyorsunuz kardeşim.
+
+923
+00:44:13,530 --> 00:44:17,070
+Bana göre şimdi Sezgisel değil mesela yani artık çok kullanmıyorum.
+
+924
+00:44:17,070 --> 00:44:19,430
+Ama mesela Mac'de hiç kullanmıyorsun mesela.
+
+925
+00:44:19,450 --> 00:44:23,310
+Çünkü hakikaten de mesela böyle bir pencere düzeninin şu anda düşünüyorum.
+
+926
+00:44:23,490 --> 00:44:27,990
+Şeyden yani alttaptan ya da ne bileyim Windows 1, 2, 3 işte de gittiğimiz şey var ya.
+
+927
+00:44:28,050 --> 00:44:31,330
+Ya da uygulamanın aynı pencerelerini listelediği listeliyor biliyorsun.
+
+928
+00:44:31,590 --> 00:44:33,710
+Ondan ne farkı var yani daha doğrusu şöyle.
+
+929
+00:44:33,870 --> 00:44:38,630
+Bu ekran okuyucu kullanıcısı pencere düzenine göre uygulamalar arasında geçiş yapmak ister miydi?
+
+930
+00:44:38,730 --> 00:44:39,710
+Bunu düşündüm şu anda.
+
+931
+00:44:39,870 --> 00:44:42,270
+Hani sen bu snap tutturma yöneticisini anlattın ya.
+
+932
+00:44:42,270 --> 00:44:44,150
+Abi ben bunu düşünüyorum.
+
+933
+00:44:44,230 --> 00:44:45,750
+Pratikte hiçbir fark yok.
+
+934
+00:44:45,930 --> 00:44:47,550
+Sen yine alt tapa muhtaçsın.
+
+935
+00:44:47,670 --> 00:44:50,810
+Yani evet o pencerelerin tamamı ekranda gözüküyor.
+
+936
+00:44:51,150 --> 00:44:54,170
+Ama senin odağının hangi pencerede olduğu önemli.
+
+937
+00:44:54,270 --> 00:44:57,310
+Bu bir tek laptop'un ekranı dokunmatikse işine yarayacak bir şey.
+
+938
+00:44:57,430 --> 00:44:59,890
+Benim ekranım dokunmatik olduğu için benim çok işim yarıyor bu arada.
+
+939
+00:44:59,890 --> 00:45:09,570
+Yani ben mesela iki pencereli düzende elimi sol taraftaki kroma götürüp orada okuyup sağ taraftan iki pencereden klavyemi uzaklaştırmadığım için notumu alabiliyorum.
+
+940
+00:45:09,690 --> 00:45:12,130
+Ama dokunmatik ekranım olduğu için bu benim için önemli.
+
+941
+00:45:12,230 --> 00:45:14,690
+Atıyorum sol üstte YouTube'u sağ altta not defterini.
+
+942
+00:45:14,830 --> 00:45:16,270
+Sol üstte YouTube'u aldım.
+
+943
+00:45:16,450 --> 00:45:18,050
+Sol altta not defterini aldım.
+
+944
+00:45:18,250 --> 00:45:21,150
+Sağda da yukarıdan sonra komple diyelim ki bir sayfası açık.
+
+945
+00:45:21,410 --> 00:45:25,290
+YouTube'dan izlediğim, dinlediğim bir şarkıyı değiştirip dokunmatik ekranla.
+
+946
+00:45:25,390 --> 00:45:27,950
+Sağ taraftaki kroma okumaya devam edebilmek güzel bir şey.
+
+947
+00:45:27,950 --> 00:45:30,310
+Ama dokunmatik ekranı kullanıyorsan bu güzel bir şey.
+
+948
+00:45:30,370 --> 00:45:36,130
+Eğer sen klavyeyle kullanıyorsan, pencere yerleşiminin yanında bir gören olmadığı sürece senin için hiçbir farkı, hiçbir avantajı yok.
+
+949
+00:45:36,190 --> 00:45:36,650
+Onu söyleyeyim.
+
+950
+00:45:37,070 --> 00:45:38,470
+Estetik sadece bu yani.
+
+951
+00:45:38,830 --> 00:45:41,530
+Çünkü sen yine diğer pencereyi alttapla geçeceksin ki.
+
+952
+00:45:41,610 --> 00:45:44,990
+Ekranda görünmemesinin hiçbir önemi bu çünkü sen sistem imlecine bağlısın önde sonunda.
+
+953
+00:45:45,070 --> 00:45:47,310
+Bu uygulamanın fokus almasına ihtiyacın var senin.
+
+954
+00:45:47,530 --> 00:45:49,530
+Tamam biraz anladım ama güzelmiş bu arada bu.
+
+955
+00:45:49,710 --> 00:45:57,510
+Mesela Mac'de şey yapıyorsun, aynı uygulamada hani Vo imlecini, nasıl nesli imlecini ayırabiliyorsun ya sistem imlecinde.
+
+956
+00:45:57,510 --> 00:46:03,430
+Ayrı yani sen terminalde yazdığını düşün ya imlecin başka yerde, imlecini mi imlecini okuyorsun yukarıdan.
+
+957
+00:46:03,630 --> 00:46:06,510
+Aynı şey ama bunu sen uygulamalar bazlı yapıyorsun.
+
+958
+00:46:06,770 --> 00:46:07,610
+Aslında hoşuma gitti.
+
+959
+00:46:07,690 --> 00:46:10,330
+Bunu bir laptopla denemek isterim yani açıkçası.
+
+960
+00:46:10,450 --> 00:46:11,570
+İşte ben deneyimliyorum.
+
+961
+00:46:11,690 --> 00:46:15,110
+Benim laptopum dokunmatik olduğu için bir de benim ekranım 16'ya 10 orana sahip.
+
+962
+00:46:15,170 --> 00:46:16,710
+Yani 1920-1200.
+
+963
+00:46:16,830 --> 00:46:18,550
+Hani tablet gibi de bir ekranım var benim.
+
+964
+00:46:18,550 --> 00:46:20,730
+O yüzden ben çok memnunum o özellikle.
+
+965
+00:46:20,730 --> 00:46:21,670
+Bunu ben yorum isterim.
+
+966
+00:46:21,670 --> 00:46:23,950
+Yani yerleşimini dokunmatik kullanma açısından.
+
+967
+00:46:24,130 --> 00:46:26,670
+Nevedan da ben çünkü dokunmatik etkilerini çok severim.
+
+968
+00:46:26,870 --> 00:46:30,390
+O yüzden şeyi seviyorum yani bu pencere yerleşimi benim işime yarıyor.
+
+969
+00:46:30,490 --> 00:46:34,390
+Özellikle tableti yani bilgisayar elimi alıp tablet gibi kullandığım zaman gerçekten çok pratik oluyor.
+
+970
+00:46:34,390 --> 00:46:38,090
+Evet Macbook tarafında da artık okumatik geldi mesela.
+
+971
+00:46:38,210 --> 00:46:40,110
+Onun voiceover etkisini merak ediyoruz.
+
+972
+00:46:40,210 --> 00:46:44,250
+Belki elimize geçerse ya da elimize kolay kolay geçmez de kısa vadede.
+
+973
+00:46:44,890 --> 00:46:45,610
+Mümcün değil.
+
+974
+00:46:46,030 --> 00:46:48,630
+Yani en azından bir yerlerde izleriz.
+
+975
+00:46:48,690 --> 00:46:50,750
+Apple Viz'de orada burada falan nasıl oluyor falan.
+
+976
+00:46:50,750 --> 00:46:53,650
+Aynen yani forumlarda göreceğiz artık milletin yorumlarına bakacağız.
+
+977
+00:46:53,670 --> 00:46:54,490
+Bunu merak ediyorum.
+
+978
+00:46:54,970 --> 00:46:56,810
+Bunu ben de merak ediyorum.
+
+979
+00:46:56,990 --> 00:47:00,370
+Çünkü güzel bir deneyim olmasını bekliyorum Apple'dan.
+
+980
+00:47:00,730 --> 00:47:03,450
+Bu mesela o pencereyi iki yöne.
+
+981
+00:47:03,450 --> 00:47:05,850
+Yani bu çünkü bir ara onu Apple çok iyi yapıştı.
+
+982
+00:47:05,930 --> 00:47:10,870
+Voiceover için yani iki bir pencereyi bölme, split view deneyimini çok iyi yapıştı.
+
+983
+00:47:11,010 --> 00:47:11,770
+Fakat şu an kötü.
+
+984
+00:47:11,890 --> 00:47:16,750
+Bir de kötü tarafı şu globalde de biz hep Türk körünü eleştiriyoruz ama globalde de
+
+985
+00:47:16,750 --> 00:47:21,490
+çok talep edilen bir şey olmadığı için çok da peşinde koşmıyorlar yani genelde.
+
+986
+00:47:21,590 --> 00:47:23,490
+O yüzden de Apple'da çok şey yapmıyor tamam mı?
+
+987
+00:47:23,530 --> 00:47:26,450
+Yani bunu biz çok iyi çalışıyordu da bozulduk da şimdi düzeltelim.
+
+988
+00:47:26,830 --> 00:47:27,710
+Çok umurlarında değil.
+
+989
+00:47:27,790 --> 00:47:28,490
+Çok umurlarında değil.
+
+990
+00:47:28,570 --> 00:47:33,030
+Başka çünkü daha büyük sorunlar var şu anda iOS IPTOS tarafından.
+
+991
+00:47:33,030 --> 00:47:34,590
+Arkadaşlar dikkat ediniz mi ya?
+
+992
+00:47:34,650 --> 00:47:36,450
+Bakın biz pencereden konuşuyoruz.
+
+993
+00:47:36,530 --> 00:47:41,910
+Yani şu kadar zamandır, neredeyse bir saattir biz sadece pencereyi konuşuyoruz.
+
+994
+00:47:42,130 --> 00:47:47,550
+Çünkü pencere kavramı bir uygulamayla etkileşime girdiğimiz ilk yer arkadaşlar.
+
+995
+00:47:47,810 --> 00:47:52,530
+Alt taplarla gittiğimizde, alt tuşunu bıraktığımızda duyduğumuz ilk şey bizim pencere.
+
+996
+00:47:52,530 --> 00:47:59,530
+Ve pencerenin nasıl çalıştığını bilmek özünde bir kör için uygulamayı tanımanın belki de %10'u ha tek başına.
+
+997
+00:47:59,650 --> 00:48:02,550
+Çünkü pencerenin türlerine geleceğim Mustafa abi şimdi.
+
+998
+00:48:03,090 --> 00:48:06,530
+Pencereler amaçlarına göre bir iki grupta aslında inceleniyor.
+
+999
+00:48:07,330 --> 00:48:08,530
+Birinci grup kalıcı pencereler.
+
+1000
+00:48:09,190 --> 00:48:14,130
+Bizim normal kullandığımız Chrome'dan tutak, klasör gezginine, ne bileyim Reaper'dan tutak,
+
+1001
+00:48:14,130 --> 00:48:17,630
+Odacity'ye, OBS'den tutak, ne bileyim PodPlayer'ine kadar.
+
+1002
+00:48:17,870 --> 00:48:20,270
+Bunlar kalıcı pencereler sınıfına geliyor.
+
+1003
+00:48:20,350 --> 00:48:21,390
+Kalıcı pencere ne demek?
+
+1004
+00:48:21,690 --> 00:48:25,710
+Uygulamanın devamlı açık olması icap eden penceresi demek.
+
+1005
+00:48:26,170 --> 00:48:32,750
+Bir de duruma göre kalıcı, duruma göre ittirilebilen, kapatılabilen veya görmezden gelinebilecek pencereler var.
+
+1006
+00:48:32,870 --> 00:48:34,850
+Bunlara da açılır pencere deniyor.
+
+1007
+00:48:34,850 --> 00:48:40,630
+Bu açılır pencereler ya bir şey göstermek için uygulamanın odağını kendisinden alıyor.
+
+1008
+00:48:40,810 --> 00:48:43,810
+Ne demek bu açılır pencere uygulamanın kendisinden alıyor?
+
+1009
+00:48:44,230 --> 00:48:47,510
+Mesela diyelim ki bir Chrome üzerinden örnek vereyim.
+
+1010
+00:48:47,590 --> 00:48:48,850
+Chrome'da sayfasında geziyorsunuz.
+
+1011
+00:48:49,630 --> 00:48:51,970
+Chrome'da diyelim ki bir bilgi gelmesi gerekiyor.
+
+1012
+00:48:52,090 --> 00:48:54,190
+İndirme işlemi gelmesi gerekiyor.
+
+1013
+00:48:54,490 --> 00:48:58,710
+Normalde ekran okuyucular ilk zamanlarda Chrome'da bunu açılır pencere gibi görüyordu.
+
+1014
+00:48:58,970 --> 00:49:01,810
+Yani mesela sanırım Firefox'da hala öyle.
+
+1015
+00:49:02,150 --> 00:49:04,010
+Açılır pencere olarak geliyor.
+
+1016
+00:49:04,010 --> 00:49:06,390
+Bu pencereler de escape ile kapatılamıyorlar.
+
+1017
+00:49:06,550 --> 00:49:08,190
+İlla bir cevap verilmesi gerekiyor.
+
+1018
+00:49:08,330 --> 00:49:10,510
+Ama iletişim kutusundan bağımsızlar bunlar.
+
+1019
+00:49:10,690 --> 00:49:15,130
+Yani bir cevap bekliyorlar ama bu cevabın evet ya da hayır gibi bir şey olması gerekmiyor.
+
+1020
+00:49:15,230 --> 00:49:16,010
+Çünkü orada şey yapabiliyorsun.
+
+1021
+00:49:16,870 --> 00:49:21,370
+Nereye kaydedeceğini seçmek gibi bir sürü ekstra işlem kullanabiliyorsun orada.
+
+1022
+00:49:21,690 --> 00:49:25,690
+Dolayısıyla bazı pencerelerde dediğim gibi açılır pencere sınıfına giriyor.
+
+1023
+00:49:25,950 --> 00:49:27,670
+Küçük bir işlemi temsil ediyor.
+
+1024
+00:49:27,890 --> 00:49:30,290
+Ama işlem birden çok adımlı olabiliyor.
+
+1025
+00:49:30,410 --> 00:49:31,990
+Bak pencere amaçlarına geldik.
+
+1026
+00:49:31,990 --> 00:49:32,650
+Farkında mısın?
+
+1027
+00:49:32,650 --> 00:49:36,150
+Bu erişilmeyebilir.
+
+1028
+00:49:36,430 --> 00:49:40,470
+Bu açılıp bütün uygulamanın odağını kendisine alabilir bu pencereler.
+
+1029
+00:49:40,530 --> 00:49:41,550
+Focus Trap yapabilir.
+
+1030
+00:49:41,910 --> 00:49:45,530
+Bütün odağı kendisine alıp uygulamanın işlevlerine geri dönemezsin.
+
+1031
+00:49:45,570 --> 00:49:47,610
+Bu penceredeki işlemi tamamlamadığın zaman.
+
+1032
+00:49:47,790 --> 00:49:51,970
+Bir de Dialog Box, iletişim kutuları dediğimiz türde pencereler var.
+
+1033
+00:49:52,250 --> 00:49:56,590
+Bu pencereler aslında normal pencerelerden farklı davranışlar sergileniyor.
+
+1034
+00:49:56,590 --> 00:50:03,730
+Evet bunların da hani kapatma düğmeleri vardır ama mesela bunların tam ekran gibi düğmeleri yoktur ya da küçültme düğmeleri yoktur.
+
+1035
+00:50:03,810 --> 00:50:10,290
+Çünkü bu iletişim kutuları senden bir şey konusunda onay vermeni ya da reddetmeni bekleyen pencerelerdir.
+
+1036
+00:50:10,390 --> 00:50:15,290
+Bu pencerelerde odağı uygulamadan tamamen alır ama bu pencerelerin bir özelliği vardır.
+
+1037
+00:50:15,290 --> 00:50:19,710
+Bu pencereler escape ile hayır cevabı verilebilir pencerelerdir.
+
+1038
+00:50:19,770 --> 00:50:28,690
+Yani uygulamayı 6-4 ile kapattığınızda evet mi hayır mı diye soru sorduğunda size escape o soruya hayır cevabını verebilir ve o pencereyi kapatabilir.
+
+1039
+00:50:28,730 --> 00:50:29,950
+O iletişim kutusunu kapatabilir.
+
+1040
+00:50:30,250 --> 00:50:34,490
+Ya da sadece bir şey görüntülemek için o iletişim kutusu penceresi açılabilir.
+
+1041
+00:50:34,830 --> 00:50:39,570
+O pencereye escape yapmakla penceredeki tamam düğmesine basmak aynı anlama gelebilir.
+
+1042
+00:50:39,570 --> 00:50:45,010
+O uygulamanın size ne sorduğuna ya da ikili bir cevap isteyip istemediğine göre değişir.
+
+1043
+00:50:45,290 --> 00:50:48,390
+Ama escape genelde olumsuz cevabı vermek için kullanılır.
+
+1044
+00:50:48,490 --> 00:50:51,410
+Enter geleneksel olarak olumlu cevabı vermek için kullanılır.
+
+1045
+00:50:51,490 --> 00:50:52,690
+Burada da ki bir fark ne?
+
+1046
+00:50:52,810 --> 00:50:57,330
+Eğer varsayal olarak hayır düğmesinin üzerindeyseniz enter tabii ki de hayır düğmesine basar.
+
+1047
+00:50:57,410 --> 00:50:59,990
+Bunu da pencereyi iyi tanıyarak çözebileceğiniz bir şey.
+
+1048
+00:51:00,070 --> 00:51:01,330
+Bak Mustafa abi fark ettin mi?
+
+1049
+00:51:01,770 --> 00:51:09,090
+Pencereler bile kendi içerisinde farklı ihtiyaçlara cevap vermesine binayan farklı özellikler de karşımıza çıkıyor.
+
+1050
+00:51:09,090 --> 00:51:11,970
+Aslında ekran okuyucular bunları okuyorlar arkadaşlar.
+
+1051
+00:51:11,970 --> 00:51:16,070
+Fakat yani iletişim penceresi diyor açılır pencere diyor.
+
+1052
+00:51:16,230 --> 00:51:18,290
+Mesela VoiceOver'da da bunlar söyleniyor.
+
+1053
+00:51:18,370 --> 00:51:23,410
+Üstelik ek olarak VoiceOver'da mesela açılır pencere o pop-up olarak açılıyor gelçi onlar.
+
+1054
+00:51:23,670 --> 00:51:28,750
+Onlar genelde ekranı kaplarlar ve o açılır pencere olduğunu duyma Android'de de herhalde ona benzer bir şey.
+
+1055
+00:51:28,830 --> 00:51:29,770
+E-Con var mesela.
+
+1056
+00:51:29,930 --> 00:51:31,690
+Ayrı bir siktir diye şey var.
+
+1057
+00:51:31,810 --> 00:51:32,590
+Orada ben anlıyorsunuz.
+
+1058
+00:51:32,590 --> 00:51:35,490
+Dütün diye bir ses çıkarıyor mesela VoiceOver öyle bir pencere çıktığı zaman.
+
+1059
+00:51:35,490 --> 00:51:45,230
+Ben uygulamanın önemini yitirdiğini o penceredeki işlemin şu anda benim için önemli olan tek şey olduğunu anlıyorum.
+
+1060
+00:51:45,370 --> 00:51:51,270
+Onu orada oraya dönmek için seni hatırlıyorum şey yapan uyaran dürten bir iş.
+
+1061
+00:51:51,270 --> 00:51:55,050
+Yani halk arasında eşek gibi buradaki işlemi yapacaksın diyen bir pencere diyor bu.
+
+1062
+00:51:55,050 --> 00:52:05,490
+Şimdi biz ekran kuyucular bunları okuyorlar yani ne bileyim mesela uygulamanın seçeneklerini açtırdım ondan yapıyor işte ne bileyim inceleme inleci programı seçenekleri iletişim kutusu.
+
+1063
+00:52:06,930 --> 00:52:08,110
+Ekran kuyucu okuyor değil mi?
+
+1064
+00:52:08,110 --> 00:52:09,450
+Her hafta bana duyur falan.
+
+1065
+00:52:11,050 --> 00:52:12,170
+Çok iyi bana.
+
+1066
+00:52:12,690 --> 00:52:14,510
+Nevede eklentisi yapalım bir tane.
+
+1067
+00:52:14,870 --> 00:52:15,330
+Güzel.
+
+1068
+00:52:15,510 --> 00:52:18,510
+Bak ekran kuyucular bunları okuyorlar normalde.
+
+1069
+00:52:18,750 --> 00:52:19,830
+Yani burada bir sorun yok.
+
+1070
+00:52:19,930 --> 00:52:24,990
+Ama biz bunları çok yani mesela burada sorsak şimdi durdursak yani arkadaşlar yani hakikaten siz
+
+1071
+00:52:24,990 --> 00:52:27,810
+bu isimlerin pencerelerin dikkat ediyor muydunuz?
+
+1072
+00:52:27,970 --> 00:52:31,750
+Daha önce diye sorsak mesela yorumlarda da arkadaşlar yazsalar ne hoş olur.
+
+1073
+00:52:31,870 --> 00:52:33,090
+Genelde dikkat etmeyiz diyor.
+
+1074
+00:52:33,090 --> 00:52:34,930
+Ama yazmıyorlar işte yazmıyorlar.
+
+1075
+00:52:34,930 --> 00:52:34,990
+Evet yazmıyorlar.
+
+1076
+00:52:35,770 --> 00:52:38,050
+Yani neden yazmıyorsunuz arkadaşlar?
+
+1077
+00:52:38,350 --> 00:52:39,690
+Bakın çocuk üzüldü şu anda.
+
+1078
+00:52:39,790 --> 00:52:40,970
+Ya bir kere de yazın be.
+
+1079
+00:52:41,430 --> 00:52:46,430
+Yani o kadar üzüldü ki ben onun üzüldüğünü görerek daha çok üzüldüm.
+
+1080
+00:52:46,530 --> 00:52:54,670
+Arkadaşlar gerçekten yazın mesela bunun benim şimdi tahminimi söyleyeceğim ama hakikaten doğru mu tahmin ettim ya da doğru mu düşünüyorum diye bilemem açıkçası siz yazmazsınız.
+
+1081
+00:52:54,670 --> 00:52:56,350
+Şunu söyleyecektim Bora.
+
+1082
+00:52:56,490 --> 00:52:58,650
+Oğlum yazmayanın büyük harf tuşu ağrız anasından.
+
+1083
+00:53:01,390 --> 00:53:04,580
+Bir köre edilebilecek en büyük sevdi.
+
+1084
+00:53:06,020 --> 00:53:12,230
+Bir köre yapılabilecek en büyük bir duayı yaptım şu anda.
+
+1085
+00:53:12,370 --> 00:53:14,250
+Benden daha kötüsü olamazsın.
+
+1086
+00:53:14,250 --> 00:53:18,560
+Şimdi ben ne diyordum ha?
+
+1087
+00:53:18,660 --> 00:53:25,380
+Bakın dikkat ederseniz iletişim pencerelerini açtığınız zaman onlar ekonok ucuları duyulmasına rağmen biz hızlı hızlı hemen tanımalım.
+
+1088
+00:53:25,460 --> 00:53:27,240
+Hemen işte voice over, social, social, social, social.
+
+1089
+00:53:27,380 --> 00:53:30,440
+Hemen işimizi gücümüzü yapmak için kontrollere odaklanırız.
+
+1090
+00:53:30,520 --> 00:53:33,160
+Ama o pencerenin niye iletişim kutusu olur?
+
+1091
+00:53:33,240 --> 00:53:35,080
+Niye açılır pencere diye duyurulduğunu?
+
+1092
+00:53:35,140 --> 00:53:36,260
+Fakat düşünmeyiz çok fazla.
+
+1093
+00:53:36,380 --> 00:53:39,180
+Ama ekonok ucular onu bize duyuruyorlar arkadaşlar.
+
+1094
+00:53:39,180 --> 00:53:41,280
+Yani o farkındalığı kutucular da var.
+
+1095
+00:53:41,440 --> 00:53:43,160
+Fakat hani az önce konuştuk ya Bora.
+
+1096
+00:53:43,320 --> 00:53:49,040
+Yani pencere konsepti ekonok ucucu kullanıcısı için böyle çok kolay somutlanabilecek bir şey değildi ya.
+
+1097
+00:53:49,140 --> 00:53:50,800
+Muhtemelen globalde de böyledir.
+
+1098
+00:53:51,540 --> 00:53:57,680
+Yani ekonok ucucu kullanıcısı onun böyle bir dekoratif duyuru olarak ele alıp hemen tapla içine yoluna devam etmek istiyor.
+
+1099
+00:53:57,680 --> 00:54:01,000
+Bunun tasarımı sağlı bir desen olduğunu da düşünebilir biliyor musun?
+
+1100
+00:54:01,000 --> 00:54:01,220
+Evet.
+
+1101
+00:54:01,260 --> 00:54:03,160
+Yani anlamını bilmemek böyle bir şey.
+
+1102
+00:54:03,480 --> 00:54:05,800
+Ama bak anlamını bilmek neler kazandırıyor?
+
+1103
+00:54:05,800 --> 00:54:06,140
+Tabii ki.
+
+1104
+00:54:06,140 --> 00:54:09,360
+Hangi tuşları nerede kullanabileceğini otomatik olarak bilmeni sağlayabiliyor.
+
+1105
+00:54:09,400 --> 00:54:11,260
+Bilmediğim o zaman bas SKB kapat hani.
+
+1106
+00:54:11,500 --> 00:54:13,380
+Hani bak bu çok önemli bir bilgi.
+
+1107
+00:54:13,480 --> 00:54:19,180
+Hani SKB bastığında, doğru olmayan yerde SKB bastığın zaman mesela hata alırsın.
+
+1108
+00:54:19,260 --> 00:54:20,340
+Uygulama işe yaramaz.
+
+1109
+00:54:20,660 --> 00:54:26,100
+Mesela pencere kültürünü bilmiyorsan normal bir kromda SKB bastığında niye bu kapanmadı ya falan diye.
+
+1110
+00:54:26,100 --> 00:54:30,000
+Hani iletişim kutusundan kazandığın alışkanlıkla tribe de girebilirsin.
+
+1111
+00:54:30,420 --> 00:54:33,660
+Bak öğe farkındalığı öğe farkındalığı diye konuşuyoruz ya biz.
+
+1112
+00:54:33,660 --> 00:54:36,460
+Bu serinin başından beri aslında konuştuğumuz şey bu.
+
+1113
+00:54:36,840 --> 00:54:38,880
+Ö öğe farkındalığı bak pencerede bir öğe.
+
+1114
+00:54:38,960 --> 00:54:40,460
+Sonuçta bu da bir aslında komponent.
+
+1115
+00:54:40,580 --> 00:54:41,820
+Bu da bir ekran bileşeni.
+
+1116
+00:54:41,900 --> 00:54:44,160
+Ve bu bileşenin bak ne kadar çok özelliği var.
+
+1117
+00:54:44,240 --> 00:54:45,280
+Hele ekran okuyucu için.
+
+1118
+00:54:45,440 --> 00:54:49,840
+Çok büyük aslında kullanım mantığını beraberinde getiren bir şey bu.
+
+1119
+00:54:49,920 --> 00:54:50,900
+İletişim kutusu ne?
+
+1120
+00:54:51,020 --> 00:54:52,560
+Kapap işte açılır pencere ne?
+
+1121
+00:54:52,560 --> 00:54:57,580
+İşte ne bileyim bir uygulamanın kapat tuşuna bastığında kapanmamasının sebebi ne?
+
+1122
+00:54:57,740 --> 00:54:58,800
+Ne oluyor burada?
+
+1123
+00:54:58,880 --> 00:55:00,580
+Bu pencere niye gitmedi falan.
+
+1124
+00:55:00,800 --> 00:55:02,060
+Ben alt f4 yaptım.
+
+1125
+00:55:02,160 --> 00:55:03,480
+Aslında gitti gibi gözüküyor.
+
+1126
+00:55:03,620 --> 00:55:06,580
+Ama hala niye alt taplarda ben bu pencereyi görüyorum?
+
+1127
+00:55:06,700 --> 00:55:08,040
+Öyle durumlar da oluyor çünkü.
+
+1128
+00:55:08,540 --> 00:55:11,880
+Bu uygulama görev çubuğuna kendini sabitlemiş oluyor.
+
+1129
+00:55:12,040 --> 00:55:13,480
+Niye bu sabitleme var?
+
+1130
+00:55:13,740 --> 00:55:18,480
+Ben bu sabitlemeyi uygulamanın yerlerinden kaldırdığımda alt f4 yaptığında bir daha alt taplarda gözükmeyecek mi?
+
+1131
+00:55:18,480 --> 00:55:19,460
+Evet gözükmeyecek.
+
+1132
+00:55:19,600 --> 00:55:27,080
+Bak birçok mikro bilgiyi aslında senin günlük hayatta bilgisayar kullanımını hızlandıracak birçok bilgiyi sana sunuyor işte pencere bilgisi.
+
+1133
+00:55:27,220 --> 00:55:31,040
+Pencere türlerini bilmek bak bu bilgilerin hepsini sana paket halinde sunuyor.
+
+1134
+00:55:31,140 --> 00:55:32,860
+O kadar önemli bir şey ki aslında bak.
+
+1135
+00:55:33,060 --> 00:55:34,960
+Ve biz bunu kaçırıyoruz maalesef işte.
+
+1136
+00:55:35,320 --> 00:55:38,800
+Ve bunu tecrübeyle deneyimlediğin zaman öğrendiğin zaman bu yıllar sürüyor.
+
+1137
+00:55:39,040 --> 00:55:42,320
+Çünkü bu sınıflandırmaları zihninde oturmak şimşek çakıyor.
+
+1138
+00:55:42,560 --> 00:55:46,700
+Aa pencereler böyle de olabiliyor muyumuş lan diyorsun bir yerden sonra.
+
+1139
+00:55:46,700 --> 00:55:49,820
+Ama bu farkındalık için niye yıllarını harcayasın ki?
+
+1140
+00:55:49,980 --> 00:55:52,180
+Niye bedelen değilsin ki bunun için yani?
+
+1141
+00:55:52,340 --> 00:56:00,100
+Sen bu makineyi öğrenmeye başladığın zaman bu bilginin sana seviyene göre sezdirilmesi o eğitime yedirilmesi lazım ama mümkün olmuyor.
+
+1142
+00:56:00,220 --> 00:56:04,400
+Tabi burada şey de önemli yani mesela varsayılan buton dedi değil mi Mara?
+
+1143
+00:56:04,480 --> 00:56:04,720
+Hı hı.
+
+1144
+00:56:04,960 --> 00:56:05,520
+Normalde.
+
+1145
+00:56:05,520 --> 00:56:07,700
+Jaws'un Jaws'un Jaws'e ile mi söylediği bir şeydi o?
+
+1146
+00:56:07,700 --> 00:56:08,620
+Jaws'un şeyle.
+
+1147
+00:56:08,860 --> 00:56:10,900
+Nevada'da bu arada onu söyleyen bir kısa yol yok ha.
+
+1148
+00:56:10,980 --> 00:56:13,480
+Jaws'e ya da bir şey 5 Shift 5 de olabilir.
+
+1149
+00:56:13,620 --> 00:56:14,980
+Shift 5 kısa yolu mu okuyordu?
+
+1150
+00:56:15,140 --> 00:56:15,860
+İkisinden biri.
+
+1151
+00:56:15,860 --> 00:56:19,920
+O Shift 5 har o hani alt t alt d var ya tamam düğmesi alt d onu okuyor.
+
+1152
+00:56:20,060 --> 00:56:21,480
+Aktif butonu mu okuyor Shift 5?
+
+1153
+00:56:21,580 --> 00:56:22,720
+Yani odaktakini mi okuyor?
+
+1154
+00:56:22,780 --> 00:56:23,920
+Hot keysini okuyor evet.
+
+1155
+00:56:23,980 --> 00:56:24,860
+Odaktakini hot keysini okuyor.
+
+1156
+00:56:24,860 --> 00:56:29,180
+Jaws'e bir iletişim kutusunda enter'a basıldığında tıklanacak düğmeyi söylüyor.
+
+1157
+00:56:29,300 --> 00:56:31,260
+Şimdi bir şeye dikkatinizi çekmeli.
+
+1158
+00:56:31,440 --> 00:56:32,500
+Mesela bu çok önemli.
+
+1159
+00:56:32,780 --> 00:56:37,360
+O varsayılan buton yani bir şey hatırlatalım orada.
+
+1160
+00:56:37,560 --> 00:56:39,140
+Varsayılan buton ne dedik biz?
+
+1161
+00:56:39,240 --> 00:56:41,720
+Ya bu pratik bir bilgi olduğu için burada söyleyelim.
+
+1162
+00:56:41,820 --> 00:56:43,620
+Mesela pencere mantığıyla ilişkili olduğu için.
+
+1163
+00:56:43,620 --> 00:56:45,920
+Şimdi bir pencereyi nasıl kapatırsınız arkadaşlar?
+
+1164
+00:56:46,180 --> 00:56:49,080
+Yani mesela bir pencere bir kısa yolu olduğunu düşün varsayın.
+
+1165
+00:56:49,140 --> 00:56:51,820
+O pencereyi açan bir iletişim penceresi varsayıyorum.
+
+1166
+00:56:52,060 --> 00:56:54,440
+O iletişim penceresini şeyle açtınız.
+
+1167
+00:56:54,700 --> 00:56:56,320
+Bir kısa yolu var biliyorsunuz onu.
+
+1168
+00:56:56,460 --> 00:56:59,820
+Ya da işte ne bileyim uygulamanın ana gezinmesinde var ya da menüsünde var.
+
+1169
+00:56:59,920 --> 00:57:01,320
+Açtınız işinizi bitirdiniz.
+
+1170
+00:57:01,420 --> 00:57:02,420
+Şimdi gideceksiniz ya.
+
+1171
+00:57:02,480 --> 00:57:05,420
+Evet böyle tapla tapla gidip tamama mı basacaksınız yani?
+
+1172
+00:57:05,480 --> 00:57:06,520
+Tabii ki basmayacaksınız.
+
+1173
+00:57:06,520 --> 00:57:13,300
+Şimdi bu ekran okuyucuların işte varsayılan düğmeyi duyurma kısa yollarıyla birlikte onu da teyit etmeniz gerekebilir.
+
+1174
+00:57:13,400 --> 00:57:14,680
+Çünkü bazı iptal olabiliyor.
+
+1175
+00:57:14,820 --> 00:57:15,600
+Genelde tamamdır.
+
+1176
+00:57:15,740 --> 00:57:22,820
+Buton olan bir denetimin üzerindeyken return yaptığınızda doğrudan o pencerenin kapandığını varsayılan butonla kapandığını görürsünüz.
+
+1177
+00:57:23,100 --> 00:57:28,380
+O iletişim penceresini escape yaparsanız iptal butonunun işlevinin yerine getirildiğini görürsünüz.
+
+1178
+00:57:28,380 --> 00:57:33,540
+Ama burada önemli olan şey o en return tuşuna ne zaman basacağınızı bilmektir.
+
+1179
+00:57:33,720 --> 00:57:36,840
+Yani çünkü ne bileyim bir listenin üzerindeyken basarsanız.
+
+1180
+00:57:37,080 --> 00:57:38,620
+Mesela önünüze bir pencere çıktı.
+
+1181
+00:57:38,720 --> 00:57:40,500
+Bak bunu çok güzel bir örnekle anlatayım.
+
+1182
+00:57:40,640 --> 00:57:42,880
+Diyelim ki bir uygulama kullanıyorsunuz.
+
+1183
+00:57:43,320 --> 00:57:46,020
+Uygulamanın topluca not ekleme özelliği var tamam mı?
+
+1184
+00:57:46,180 --> 00:57:50,540
+Topluca not ekle, Ctrl-Shift-N, menüsü bundan seçtiniz ya da Ctrl-Shift-N'ye bastınız.
+
+1185
+00:57:50,680 --> 00:57:52,380
+Atıyorum notlar liste geldi.
+
+1186
+00:57:52,700 --> 00:57:54,720
+Tablarla ekle düğmesi var.
+
+1187
+00:57:55,220 --> 00:57:57,000
+Tab'a basıyorsunuz sil düğmesi var.
+
+1188
+00:57:57,000 --> 00:57:58,000
+Tab'a basıyorsunuz tamam.
+
+1189
+00:57:58,000 --> 00:57:59,940
+Tab'a basıyorsun iptal düğmesi var tamam mı?
+
+1190
+00:57:59,980 --> 00:58:01,700
+Sen ekle düğmesine bastın.
+
+1191
+00:58:02,120 --> 00:58:03,920
+Bir tane metin alanına geldi.
+
+1192
+00:58:04,100 --> 00:58:04,920
+Notunu yazdın.
+
+1193
+00:58:05,000 --> 00:58:05,720
+Enter'a bastın.
+
+1194
+00:58:05,800 --> 00:58:07,120
+Şimdi şöyle bir şey yapabilirsin.
+
+1195
+00:58:07,340 --> 00:58:12,980
+Liste kutusundayken o notların üzerindeyken Enter'a basman seni tamam düğmesine bastırır.
+
+1196
+00:58:13,020 --> 00:58:16,860
+Çünkü o pencerenin o iletişim kutusunun varsayan düğmesi tamam olarak ayarlanmıştır.
+
+1197
+00:58:16,980 --> 00:58:20,180
+Sen o listedeyken Enter'a bastığında tamam düğmesine basmış olursun.
+
+1198
+00:58:20,360 --> 00:58:23,060
+Escape'e bastığın zaman iptal düğmesine basmış olursun.
+
+1199
+00:58:23,060 --> 00:58:27,760
+Ama tab'larla gittiğinde sil düğmesinin üzerindeyken Enter'a basarsan ne olur?
+
+1200
+00:58:27,760 --> 00:58:29,620
+Sil düğmesine basmış olursun.
+
+1201
+00:58:29,680 --> 00:58:35,740
+Çünkü bu varsayılan buton olayı İmlec'in herhangi bir butonun üzerinde değilken çalışır.
+
+1202
+00:58:35,840 --> 00:58:36,740
+Adı üzerinde varsayılan buton.
+
+1203
+00:58:36,740 --> 00:58:37,680
+Metin alanındayken çalışır.
+
+1204
+00:58:37,760 --> 00:58:38,820
+Bir listedeyken çalışır.
+
+1205
+00:58:38,880 --> 00:58:40,740
+Ama bir butonun üzerindeyken çalışmaz.
+
+1206
+00:58:40,800 --> 00:58:42,560
+Çünkü buton odak üzerine geldi mi?
+
+1207
+00:58:42,660 --> 00:58:45,540
+He he kardeş Enter'a basarsan beni etkinleştirirsin ha der.
+
+1208
+00:58:45,900 --> 00:58:47,160
+Böyle bir tribe girer o buton.
+
+1209
+00:58:47,220 --> 00:58:48,720
+Bunu anlamak çok önemli.
+
+1210
+00:58:48,720 --> 00:58:54,700
+İşte pencerelerde, iletişim kutu türündeki pencerelerde aslında bu bilgilerin de taşıyıcısı.
+
+1211
+00:58:54,920 --> 00:58:57,620
+Escape'e basıldığında hangi butona basılmış gibi yapayım?
+
+1212
+00:58:57,700 --> 00:59:00,280
+Enter'a basıldığında hangi butona basılmış gibi yapayım?
+
+1213
+00:59:00,400 --> 00:59:03,740
+Bu bilgileri de barındıran taşıyıcılardır aslında bu pencereler.
+
+1214
+00:59:03,820 --> 00:59:05,980
+İletişim kutuları açılır, pencereler vesaire.
+
+1215
+00:59:06,120 --> 00:59:09,900
+Bunlar hep aslında bu bilgileri içerisinde barındıran pencerelerdir.
+
+1216
+00:59:09,900 --> 00:59:16,580
+O yüzden standart pencerelerin Escape tuşuna atanmış herhangi bir varsayılan butonun mantıken olamaz.
+
+1217
+00:59:16,700 --> 00:59:20,900
+Şimdi Chrome tarayıcısında Escape'e basınca ne olmasını bekleyebilirsin ki?
+
+1218
+00:59:21,000 --> 00:59:24,380
+Orada tamam iptal penceresi açıkta iptal düğmesine mi bassın?
+
+1219
+00:59:24,580 --> 00:59:30,520
+Ya da web sayfasına tablarla gezerken herhangi bir form alanı yoksa Enter'a basılığında ne olmasını bekleyeceksin ki?
+
+1220
+00:59:30,640 --> 00:59:33,560
+Yani oradaki bir tamam düğmesi yok, bir kabul etme bir şey yok.
+
+1221
+00:59:33,560 --> 00:59:38,400
+Ama atıyorum bir form dolduruyorsan, o formun Submit türünde bir tane butonu varsa,
+
+1222
+00:59:38,580 --> 00:59:42,240
+metin alanındayken Enter'a bastığı da o Submit butonuna basmış gibi yapar.
+
+1223
+00:59:42,400 --> 00:59:43,980
+Bu kültürel bir şeydir mesela.
+
+1224
+00:59:44,120 --> 00:59:47,480
+Form alanları içerisine bir tane buton eklersen, türünü de Submit yaparsan,
+
+1225
+00:59:47,580 --> 00:59:50,040
+teknik olarak açıdan varsayılan butonu Submit'tir.
+
+1226
+00:59:50,500 --> 00:59:54,400
+Hatta Reset türünde bir buton koyarsan da, bunu da Escape'e atarsan,
+
+1227
+00:59:54,500 --> 00:59:57,160
+Escape tuşuna bastığında otomatik olarak Reset butonuna basılmış gibi.
+
+1228
+00:59:57,240 --> 00:59:57,800
+İş görür.
+
+1229
+00:59:57,860 --> 00:59:58,520
+Formu temizledir.
+
+1230
+00:59:58,520 --> 01:00:00,460
+Tabii bunlar da yapılabilir.
+
+1231
+01:00:00,460 --> 01:00:04,800
+Ama bunlar pencerelerin işletim sistemi tarafında genel özelliklerinin olabiliyor işte.
+
+1232
+01:00:05,060 --> 01:00:06,700
+Ne pencere konuştuk ya Mustafa abi?
+
+1233
+01:00:06,700 --> 01:00:06,740
+Evet.
+
+1234
+01:00:06,880 --> 01:00:07,220
+Anladılar.
+
+1235
+01:00:07,320 --> 01:00:15,160
+Şimdi burada bu şeyden panel ses hekme, kaydırıcıyı kısmen konuştuğumuzu düşünüyorum pencerede.
+
+1236
+01:00:15,240 --> 01:00:19,720
+Şu neslinin içinde görünen de tapta görünmeyen kaydırıcılar.
+
+1237
+01:00:19,860 --> 01:00:21,640
+Kısmen onu konuştuk boyutlandırmada.
+
+1238
+01:00:22,440 --> 01:00:24,160
+Aslında onu şöyle söyledik abi.
+
+1239
+01:00:24,520 --> 01:00:28,700
+Görenler başlık çuburuna gittiklerinde bu kaydırıcılar ekranda görünüyor.
+
+1240
+01:00:28,700 --> 01:00:32,260
+Sen o neslinin içinde sanki çok öyle bağımsız gibi görüyorsun doğal olarak.
+
+1241
+01:00:32,940 --> 01:00:40,100
+Ve görenler bu kaydırıcıları tutup, bu pencerenin sağında, solunda açısından noktaları tutup çekerek, iterek pencereyi boyutlandırıyorlar.
+
+1242
+01:00:40,440 --> 01:00:40,600
+Evet.
+
+1243
+01:00:40,680 --> 01:00:47,100
+Şimdi şey sorayım bana, sekme grup ve panel mantığını bu yayında mı detaylandıralım?
+
+1244
+01:00:47,160 --> 01:00:53,020
+Yoksa yine 8. yayına bu konuyu bırakalım mı diye şöyle canlı bir şekilde bir karara varalım.
+
+1245
+01:00:53,020 --> 01:00:55,880
+Şimdi ben önce şundan bahsedelim istiyorum.
+
+1246
+01:00:56,020 --> 01:00:57,640
+Şimdi pencereyi bahsettik ya.
+
+1247
+01:00:57,740 --> 01:00:57,960
+Evet.
+
+1248
+01:00:58,180 --> 01:01:07,420
+Pencerenin başlık çubuğundan itibaren geriye kalan bütün kapladığı alan arkadaşlar uygulamaların kendilerine aitir.
+
+1249
+01:01:07,560 --> 01:01:09,900
+Bakın bunu açık açık söyleyelim.
+
+1250
+01:01:09,960 --> 01:01:12,160
+Madem hala pencerelerden devam ediyoruz.
+
+1251
+01:01:12,160 --> 01:01:18,700
+Şimdi pencerenin başlık çubuğu, pencere başlığı her zaman, her uygulamada olan bir şey.
+
+1252
+01:01:18,760 --> 01:01:21,080
+Chrome'da da var, Reaper'da da var.
+
+1253
+01:01:21,200 --> 01:01:22,580
+Niye Reaper deyip deyip duruyorum?
+
+1254
+01:01:22,720 --> 01:01:24,060
+Bugün Reaper'da da hiç uğraşmadım.
+
+1255
+01:01:24,800 --> 01:01:28,560
+OBS'de de var, Podplayer'da da var ki bunların hepsini bugün kullandım.
+
+1256
+01:01:28,680 --> 01:01:30,760
+Niye bu bilgileri veriyorum onu da anlamıyorum ama.
+
+1257
+01:01:30,940 --> 01:01:32,240
+Film mi izledin mi bu akşamı bana?
+
+1258
+01:01:32,360 --> 01:01:32,820
+Hayır.
+
+1259
+01:01:33,660 --> 01:01:33,980
+Podplayer'de.
+
+1260
+01:01:33,980 --> 01:01:34,840
+Hedip çektim.
+
+1261
+01:01:36,200 --> 01:01:37,100
+Onlarla uğraştım.
+
+1262
+01:01:37,100 --> 01:01:43,120
+Şimdi burada standart olarak bütün pencerelerin başlık çubukları vardır.
+
+1263
+01:01:43,440 --> 01:01:49,980
+Ve bu başlık çubuklarının genişliği abi teknik olarak uygulama penceresinin genişliğini belirler biliyor musun?
+
+1264
+01:01:50,200 --> 01:01:51,860
+Yani şunu söylemeye çalışıyorum.
+
+1265
+01:01:52,000 --> 01:01:59,300
+Soldaki sistem menüsüyle sağdaki kapat düğmesinin arasındaki mesafe o pencerenin genişliğidir aslında teknik olarak.
+
+1266
+01:01:59,300 --> 01:02:04,120
+Çünkü her zaman soldaki sistem menüsü pencere başlığının solunda durur.
+
+1267
+01:02:04,120 --> 01:02:07,120
+Çarpı düğmesi, kapat düğmesi en sağında durur ya.
+
+1268
+01:02:07,240 --> 01:02:09,980
+Bu teknik olarak uygulamanın genişliğini verir.
+
+1269
+01:02:10,340 --> 01:02:14,500
+Yüksekliğini de pencerenin sınırları, o borderları belirliyor zaten.
+
+1270
+01:02:14,760 --> 01:02:16,020
+Ve şöyle bir gerçek var.
+
+1271
+01:02:16,080 --> 01:02:17,900
+Bak bunu da pencereler üzerinde konuşalım.
+
+1272
+01:02:18,000 --> 01:02:25,100
+Bir pencere tam ekran olduğunda alttaki o başlat çubuğudur, görev çubuğudur, bildirim bölümüdür.
+
+1273
+01:02:25,200 --> 01:02:27,140
+Bunların hepsini kapatır arkadaşlar.
+
+1274
+01:02:27,420 --> 01:02:28,840
+Bunu da görsel olarak söyleyelim.
+
+1275
+01:02:28,920 --> 01:02:32,760
+Yani bu da bir teorik bilgi olarak kör camiasının aklında bulunsun.
+
+1276
+01:02:32,760 --> 01:02:37,140
+Çünkü bazen şeyi yaşıyordum ben bunu keşfedene kadar.
+
+1277
+01:02:37,300 --> 01:02:38,840
+Mesela bir görenle çalışıyorsunuz.
+
+1278
+01:02:38,940 --> 01:02:39,860
+Saat kaç diyor.
+
+1279
+01:02:40,020 --> 01:02:41,620
+Ben diyorum ya görmüyor musun altta?
+
+1280
+01:02:41,680 --> 01:02:42,980
+İyi dedi uygulama tam ekran.
+
+1281
+01:02:43,060 --> 01:02:43,700
+E bir küçült.
+
+1282
+01:02:43,820 --> 01:02:45,140
+Görelim onu bir diyor mesela.
+
+1283
+01:02:45,360 --> 01:02:46,560
+Ben de hemen ne yapıyorum?
+
+1284
+01:02:46,680 --> 01:02:47,920
+Windows aşağı olarak yapıyorum.
+
+1285
+01:02:48,080 --> 01:02:48,900
+Uygulama bir küçülüyor.
+
+1286
+01:02:49,020 --> 01:02:50,480
+Sonra Windows yukarı olarak da geri dönüyorum.
+
+1287
+01:02:50,560 --> 01:02:52,120
+Uygulamanın o anki ekran durumuna.
+
+1288
+01:02:52,180 --> 01:02:54,940
+Şimdi bu bilgiler kültürel bilgiler.
+
+1289
+01:02:55,100 --> 01:02:58,540
+Ama bir görenle çalışırken trip yememeniz için önemli bilgiler.
+
+1290
+01:02:58,680 --> 01:02:59,680
+Şahsen öyle düşünüyorum.
+
+1291
+01:02:59,740 --> 01:03:00,300
+Ben yedim.
+
+1292
+01:03:00,300 --> 01:03:01,760
+Sizin yedim işliğim var.
+
+1293
+01:03:01,880 --> 01:03:04,480
+Mesela ben bana da şey diyorlardı.
+
+1294
+01:03:04,760 --> 01:03:06,740
+Pencerelerini çok küçültüyorsun.
+
+1295
+01:03:07,620 --> 01:03:09,740
+Çok fazla uygulamayla çalıştık.
+
+1296
+01:03:09,820 --> 01:03:10,980
+Görelim çabuk şey olduğu için.
+
+1297
+01:03:11,140 --> 01:03:12,280
+Pencerelerini küçültüyorsun.
+
+1298
+01:03:12,480 --> 01:03:15,740
+Biz yani o küçücük pencere de o kontrollerle çalışamıyoruz.
+
+1299
+01:03:16,240 --> 01:03:16,800
+Diyorlardı.
+
+1300
+01:03:16,880 --> 01:03:18,540
+Sürekli tam ekran yapıyordum bu arada.
+
+1301
+01:03:18,540 --> 01:03:22,100
+Ben bu arada sürekli tam ekran yapıyorum.
+
+1302
+01:03:22,180 --> 01:03:23,260
+Bu bende artık bir tiko.
+
+1303
+01:03:23,320 --> 01:03:25,960
+Bir uygulama mesela açıldığı zaman bir kere Windows yukarı olarak yaparım.
+
+1304
+01:03:26,180 --> 01:03:28,160
+Çünkü eğer tam ekran değilse tam ekran oluyor.
+
+1305
+01:03:28,320 --> 01:03:30,240
+Arkadaş tam ekransa da şey yapıyor.
+
+1306
+01:03:30,380 --> 01:03:31,740
+Üst yarıya tutturuyor kendini.
+
+1307
+01:03:31,820 --> 01:03:32,880
+O da sinir bozucu bir şey.
+
+1308
+01:03:33,100 --> 01:03:33,640
+Ha evet.
+
+1309
+01:03:33,760 --> 01:03:33,940
+Evet.
+
+1310
+01:03:34,160 --> 01:03:37,180
+Şeyde tam ekran değilse hani ilk Windows şey yukarıya tutturuyor.
+
+1311
+01:03:37,180 --> 01:03:38,640
+Üst yarıya tutturuyor genelde.
+
+1312
+01:03:38,740 --> 01:03:40,920
+Mutlaka bir kere daha Windows yukarıya ok yapıp.
+
+1313
+01:03:40,920 --> 01:03:45,840
+Evet yani Allah'tan ne veda söylüyor onu da hani şey yapmıyorum.
+
+1314
+01:03:46,020 --> 01:03:47,120
+Sıkıntısını yaşamıyorum.
+
+1315
+01:03:47,260 --> 01:03:50,720
+Çünkü bende bu görenlerden yediğim trip yüzünden bir hastalık oldu.
+
+1316
+01:03:50,720 --> 01:03:51,880
+Peki sana bir soru soracağım.
+
+1317
+01:03:52,020 --> 01:03:53,900
+Bunu bilmediğim cevabını bilmediğim bir soru soracağım.
+
+1318
+01:03:54,320 --> 01:03:58,240
+Windows'da yani bu pencere şimdi o mesela normalde boyutlandırma var ya.
+
+1319
+01:03:59,020 --> 01:04:02,240
+Klavyeyle onu efektif yapmanın bir yolu var mı somut olarak?
+
+1320
+01:04:02,320 --> 01:04:03,520
+Daha en azından sezgisel olarak.
+
+1321
+01:04:03,680 --> 01:04:04,520
+Yani bu büyüdü biraz.
+
+1322
+01:04:05,020 --> 01:04:09,100
+Mesela normalde bir metin alan, işte bir metni büyütmenin yolları vardır.
+
+1323
+01:04:09,100 --> 01:04:15,940
+Ama mesela bir pencereyi bir ekran iyi kötü yerleşimini bildiğim bir ekranda slider gibi büyütmenin bir yolu var mı?
+
+1324
+01:04:16,020 --> 01:04:17,580
+Ya da üçüncü parti bu uygulama biliyor musun?
+
+1325
+01:04:17,700 --> 01:04:20,840
+Hayır abi bunlar için alçap boşluğa sistem menüsüne gideceksin.
+
+1326
+01:04:21,020 --> 01:04:22,260
+Taşıya enterlayacaksın.
+
+1327
+01:04:22,460 --> 01:04:25,260
+Yukarı okla pencere yukarı doğru genişleteceksin.
+
+1328
+01:04:25,520 --> 01:04:27,100
+Sağ okla sağa doğru genişleteceksin.
+
+1329
+01:04:27,920 --> 01:04:33,340
+Ya da mesela bu taşı yeniden boyuttan dağıtıkladığınız zaman aşşok yaptığımı pencere aşağı doğru büyüyecek.
+
+1330
+01:04:33,500 --> 01:04:35,180
+Ama bunun ne sınırını anlayabilirsin?
+
+1331
+01:04:35,200 --> 01:04:36,160
+E onu soruyorum zaten.
+
+1332
+01:04:37,000 --> 01:04:37,520
+Anlayamazsın.
+
+1333
+01:04:37,520 --> 01:04:41,040
+Yapabilirsin bunu ama bunu görsel olarak anlayamazsın.
+
+1334
+01:04:41,120 --> 01:04:41,740
+Mümkün değil o.
+
+1335
+01:04:41,900 --> 01:04:45,220
+Ya mesela pencereyi aşağı okla aşağı doğru diyelim sürüklüyorsun.
+
+1336
+01:04:45,380 --> 01:04:46,160
+Taşıya geldin.
+
+1337
+01:04:46,520 --> 01:04:49,580
+Taşıya bastığın zaman yön tuşları pencereyi taşımaya başlıyor.
+
+1338
+01:04:49,660 --> 01:04:50,060
+Tamam mı?
+
+1339
+01:04:50,140 --> 01:04:53,700
+Sen sola doğru ittin ittin itin pencere soldan dışarı da çıkıyor.
+
+1340
+01:04:53,840 --> 01:04:56,580
+Ve sen bu ekran okuyucuyla bundan haberdar olamıyorsun abi.
+
+1341
+01:04:56,700 --> 01:04:59,160
+Pencere görünürde değil uyarısını vermiyor sana.
+
+1342
+01:04:59,320 --> 01:04:59,500
+Evet.
+
+1343
+01:04:59,500 --> 01:05:02,980
+E de pencere ekranının sol kenarına yaslandığı uyarısını duymuyorsun.
+
+1344
+01:05:03,120 --> 01:05:04,760
+Bak bu da çok büyük bir eksik mesela.
+
+1345
+01:05:04,920 --> 01:05:09,400
+Yani burada en güvenli şey Windows sağ sol yukarı yani Windows yön tuşları.
+
+1346
+01:05:09,480 --> 01:05:09,780
+Evet.
+
+1347
+01:05:09,940 --> 01:05:11,800
+Yaptığın işler oluyor bu durumda.
+
+1348
+01:05:11,800 --> 01:05:14,700
+Yani en azından sınırları olan bir şey bu.
+
+1349
+01:05:14,740 --> 01:05:14,940
+Evet.
+
+1350
+01:05:15,020 --> 01:05:15,760
+Ama kötü bir şey.
+
+1351
+01:05:15,880 --> 01:05:19,540
+Düşünsene mesela N ve D, Shift, Alt, Shift boşluk yaptım.
+
+1352
+01:05:19,620 --> 01:05:21,380
+Burada bak ne taşıya dokunabilirim.
+
+1353
+01:05:21,400 --> 01:05:22,680
+Nerede ben taşıya dokunabilirim?
+
+1354
+01:05:22,720 --> 01:05:23,720
+Ha burada dokunabilirim.
+
+1355
+01:05:23,740 --> 01:05:24,040
+Bakayım.
+
+1356
+01:05:24,260 --> 01:05:26,260
+Mesela pencere büyüklüğünü ayarla bastım entera.
+
+1357
+01:05:26,380 --> 01:05:28,420
+Bak yukarı okla mesela ben bastım.
+
+1358
+01:05:28,500 --> 01:05:30,080
+Pencerem mutlaka büyüyor şu an.
+
+1359
+01:05:30,160 --> 01:05:31,600
+Eski yerine basınca normale döndüm.
+
+1360
+01:05:31,680 --> 01:05:33,000
+Yani klavye iblecimi aldım.
+
+1361
+01:05:33,340 --> 01:05:35,340
+Ama ben bu pencereyi neyi ne kadar büyüttüm?
+
+1362
+01:05:35,440 --> 01:05:37,040
+Ekranda öyelerim kayboldu mu?
+
+1363
+01:05:37,240 --> 01:05:38,300
+Hiçbir şey bilmiyor.
+
+1364
+01:05:38,300 --> 01:05:43,660
+O yüzden işte hani konuştuk ya hani ekran okuyucu kullanıcısı o yüzden pencere
+
+1365
+01:05:43,660 --> 01:05:46,080
+nasyonuna çok öyle tutulmamıştır orada.
+
+1366
+01:05:46,220 --> 01:05:51,020
+Ben Mekke'de mesela şey özür dilerim RPTOS'ta de yani bahsettim ya bozulan çoklu
+
+1367
+01:05:51,020 --> 01:05:53,200
+görev deneyimini, düzenmesini aramıyorlar.
+
+1368
+01:05:53,600 --> 01:05:56,280
+Mesela dokunmatik deneyimi çok sevmelerine rağmen.
+
+1369
+01:05:56,480 --> 01:06:01,720
+Çünkü pencere kültürü yani dünya körlerinin o işletim sistemlerinin yani ekran okuyucu
+
+1370
+01:06:01,720 --> 01:06:06,540
+teknolojisinin gelişmesinin yönübünün sebebiyle biz kısmen tartıştık abone oluz bunu
+
+1371
+01:06:06,540 --> 01:06:07,160
+geçen yayında.
+
+1372
+01:06:07,160 --> 01:06:09,920
+Biz aramızda tartışırken bir yerde oraya da dokunduk yani.
+
+1373
+01:06:10,180 --> 01:06:13,660
+İster istemez bizden yalıtık iş yaptığı için pencere fikri.
+
+1374
+01:06:13,740 --> 01:06:15,060
+Aramıyoruz yani çok fazla.
+
+1375
+01:06:15,200 --> 01:06:19,800
+Mesela bak burada sohbetimiz şu 7. yayın oluyor değil mi Bora artık?
+
+1376
+01:06:20,180 --> 01:06:26,980
+Artık yayınların sayısı arttıkça 7 miydi, 8 miydi, 6 miydi diye unutuyor gibi olmak
+
+1377
+01:06:26,980 --> 01:06:28,220
+hoşuma gidiyor bu arada yani çünkü.
+
+1378
+01:06:28,360 --> 01:06:30,240
+Evet evet ben zaten takip etmiyorum abi.
+
+1379
+01:06:30,300 --> 01:06:32,060
+Ben ne yapıyorum biliyor musun videoyu yüklerken?
+
+1380
+01:06:32,180 --> 01:06:33,700
+Önceki bilgileri kullana basıyorum.
+
+1381
+01:06:33,860 --> 01:06:35,200
+Son videonun bilgilerini alıyorum.
+
+1382
+01:06:35,360 --> 01:06:37,500
+O rakamı bir arttırıp başlarına geliyor.
+
+1383
+01:06:37,620 --> 01:06:38,460
+Artık o hale geldi.
+
+1384
+01:06:38,520 --> 01:06:43,560
+Şimdi bunun 7. yayında şu yayınımız mesela diğer yayınlara göre bizim için de daha
+
+1385
+01:06:43,560 --> 01:06:44,760
+böyle nasıl ifade edeyim?
+
+1386
+01:06:44,760 --> 01:06:48,720
+bir sezgisel yürüdüğümüz bir yayın oldu ve daha ilginç bir deneyim olduğunu düşünüyorum
+
+1387
+01:06:48,720 --> 01:06:49,760
+siz izleyenler için.
+
+1388
+01:06:49,940 --> 01:06:52,080
+Sanki daha az yorulacaksınız gibime geliyor.
+
+1389
+01:06:52,400 --> 01:06:56,400
+Çünkü burada biraz sitem de dolu aslında bu yayın biliyor musun abi?
+
+1390
+01:06:56,520 --> 01:07:02,760
+Yani arayüz kültürümüzün olmamasından ve aslında bu basit pencere kavramını bilmenin
+
+1391
+01:07:03,320 --> 01:07:08,480
+bile ne kadar çok bilgiyi beraberinde getirdiğine ilişkin güzel bir ufuk açıcılık
+
+1392
+01:07:08,480 --> 01:07:09,880
+taşıdığını düşünüyorum ben de.
+
+1393
+01:07:09,880 --> 01:07:15,880
+Çünkü kültürel olarak bir pencere kavramı belki bizde yok ama bunlar edinildiğinde
+
+1394
+01:07:16,400 --> 01:07:18,500
+bakın ne kadar çok şey beraberinde getirdik.
+
+1395
+01:07:18,540 --> 01:07:20,400
+Çünkü bu bir deneyim tasarımı zaten.
+
+1396
+01:07:20,560 --> 01:07:24,040
+Yani bu user experience ile beraber gelen bir şey bu.
+
+1397
+01:07:24,100 --> 01:07:26,760
+Bunların önce deneyiminin somut örneği bu.
+
+1398
+01:07:26,860 --> 01:07:29,420
+Adamlar pencereyi bunun için yapıyorlar özünde zaten.
+
+1399
+01:07:30,000 --> 01:07:35,100
+Bunları bilmek mesela bak bu videonun en bence can alıcı noktalarından bir tanesi
+
+1400
+01:07:35,100 --> 01:07:37,100
+pencere boyutlandırma konusuydu.
+
+1401
+01:07:37,100 --> 01:07:40,900
+Bir kör olarak bunları konuşabiliyor olmak bence çok güzel bir şey.
+
+1402
+01:07:40,980 --> 01:07:45,520
+Evet yani mesela aklımdaki bir şey yani bu pencereyi ben de dedim ya ben de
+
+1403
+01:07:45,520 --> 01:07:46,720
+tırpıyorum görenlerden.
+
+1404
+01:07:46,820 --> 01:07:48,120
+Bu pencere niye bu kadar küçük?
+
+1405
+01:07:48,200 --> 01:07:50,000
+Ya al sana ekranı kaplıyorum ben de hani falan.
+
+1406
+01:07:50,380 --> 01:07:55,800
+Ama böyle pencereyi boyutlandırma köşelerinden çekiştirip yani biraz yani yüksekliğini
+
+1407
+01:07:55,800 --> 01:07:57,700
+falan şey yapmak istesem bunu yapamıyorum.
+
+1408
+01:07:57,860 --> 01:08:04,140
+Hani ben bilmiyorum belki bir yolu yordamı var diye ümitle sordum ama yani üzüldük
+
+1409
+01:08:04,140 --> 01:08:05,420
+değil mi bu yani sonuçta?
+
+1410
+01:08:05,420 --> 01:08:10,520
+Abi çok üzülüyorum ben bunu yapamadığım her böyle hani bazen böyle yolum düşüyor
+
+1411
+01:08:10,520 --> 01:08:13,800
+bu tarz işlere çünkü pencereyi şöyle alayım falan muhabbetime.
+
+1412
+01:08:14,000 --> 01:08:15,840
+Ben buna çok üzülüyorum niye biliyor musun?
+
+1413
+01:08:15,840 --> 01:08:21,860
+Çünkü ben normalde OBS kullanırken ekrandaki pencerelerin atıyorum sol üstte kendimi
+
+1414
+01:08:21,860 --> 01:08:25,920
+aldım sağ üstte bir şey koydum sağ altta şu var bunları çatır çatır yapabiliyorum
+
+1415
+01:08:25,920 --> 01:08:26,340
+arkadaş.
+
+1416
+01:08:26,340 --> 01:08:29,280
+Neden işletim sisteminin kendisinde yapabiliyorum ben bunları?
+
+1417
+01:08:29,500 --> 01:08:31,860
+Ki bazı uygulamalar var ya böyle mesela Bora.
+
+1418
+01:08:32,200 --> 01:08:36,140
+Geçen MEC'te de söylediğim görev çubuğu düğmelerinin yerinde işte bazen mesela işte
+
+1419
+01:08:36,140 --> 01:08:39,060
+o kenar çubuğunu sağa ya da sola atma.
+
+1420
+01:08:39,140 --> 01:08:43,120
+Mesela basıyorsun normalde içerik sağa geliyor da kenar çubuğu sola geliyor.
+
+1421
+01:08:43,120 --> 01:08:44,620
+Ya da side menü diyorsun.
+
+1422
+01:08:44,680 --> 01:08:48,780
+Evet side menü ha side menüler için evet bu böyle side menüler mesela bu çok güzel
+
+1423
+01:08:48,780 --> 01:08:52,620
+bir duygu mesela IPTOS de çok hoşuma gidiyor bazı uygulamalar onu güzel yapmış.
+
+1424
+01:08:52,760 --> 01:08:56,120
+Mesela bir şey yapıyorsun sol tarafa gidiyor içerik sağa giriyor başka bir şey yapıyorsun
+
+1425
+01:08:56,120 --> 01:08:58,820
+içerik sola giderken çubuk sağa giriyor.
+
+1426
+01:08:58,900 --> 01:09:02,100
+Ve muhteşem bir şey duygusu da çok güzel yani dokunduğun yerde görüyorsun.
+
+1427
+01:09:02,200 --> 01:09:06,240
+Evet evet yani ben sağ elini menü seçeneklerini görmek istemiyorum sol elini içeriğime
+
+1428
+01:09:06,240 --> 01:09:07,980
+odaklanmak istiyorum diyebiliyorsun böylece.
+
+1429
+01:09:08,080 --> 01:09:11,820
+Bu arada ben de o düzeni severim ha yeri gelmişken söyleyeyim ben side menünün
+
+1430
+01:09:11,820 --> 01:09:14,960
+solda olduğu düzen bana çok standart geliyor ya artık.
+
+1431
+01:09:15,100 --> 01:09:16,140
+Evet sağda şeyde.
+
+1432
+01:09:16,260 --> 01:09:20,520
+Mesela bence gelen kutusu o bu sağda olsun ben maillerimi soldan okuyayım abi yani.
+
+1433
+01:09:20,520 --> 01:09:20,780
+Değil mi?
+
+1434
+01:09:21,000 --> 01:09:24,180
+Bir de ben soldağım ya tabii ondan da böyle bir şey olabilirim.
+
+1435
+01:09:24,660 --> 01:09:27,720
+Yani o yüzden o bende de öyle bir talep var.
+
+1436
+01:09:28,080 --> 01:09:33,140
+Bu arayüz farkındalığının avantajlarından biri işte yani bunları konuşmak.
+
+1437
+01:09:33,140 --> 01:09:37,660
+Bir şey yapacağız bu artık yayın ortasında söylemiştim ya bu görev çubuğu başlatma
+
+1438
+01:09:37,660 --> 01:09:38,240
+bir sürü takmak.
+
+1439
+01:09:38,300 --> 01:09:41,780
+Bunlar için ayrı bir yayın belki yapabiliriz ama galiba artık yapmak zorunda kalacağız.
+
+1440
+01:09:41,920 --> 01:09:43,940
+Bu 25-30 yayınlık seyreden sonra.
+
+1441
+01:09:44,060 --> 01:09:47,540
+Çünkü şu fark ettik arkadaşlar şu anda konuşurken.
+
+1442
+01:09:47,540 --> 01:09:51,380
+İyi de bizde pencere yoktu uygulamalar arasındaki hiyerarşiyi nasıl şey yapabiliriz?
+
+1443
+01:09:51,420 --> 01:09:53,340
+İşte görev çubuğunun kullanımları var.
+
+1444
+01:09:53,440 --> 01:09:56,120
+Atlama listesi, jump list var ya Windows'da o var.
+
+1445
+01:09:56,420 --> 01:09:59,920
+Mac'teki uygulama ve pencere listeleri mantığı var.
+
+1446
+01:10:00,000 --> 01:10:03,020
+Bunların pencere rolününün yerine geçen bazı işleyileri var.
+
+1447
+01:10:03,020 --> 01:10:04,460
+Körler için konuşmak lazım.
+
+1448
+01:10:04,580 --> 01:10:08,400
+Bunu da o nosyonları ayrı ayrı konuştuğumuz yayınlarda ancak yapabiliriz ama
+
+1449
+01:10:08,400 --> 01:10:10,220
+Evet bunların yeri çok başka.
+
+1450
+01:10:10,340 --> 01:10:14,480
+Geldiğimiz noktada pencerenin en azından bak bir geçen yayınlaması üstüne
+
+1451
+01:10:14,480 --> 01:10:18,440
+bu yayında da pencereyi pencere olarak tamamlayabildik galiba diye düşünüyorum.
+
+1452
+01:10:18,880 --> 01:10:20,800
+Bir sonraki yayında artık herhalde.
+
+1453
+01:10:21,260 --> 01:10:26,300
+Şimdi bir sonraki yayında aslında uygulama temellerini oluşturan komponentlere bakmaya
+
+1454
+01:10:26,300 --> 01:10:27,040
+başlayacağız abi.
+
+1455
+01:10:27,140 --> 01:10:31,620
+Mesela menü çubuğu nedir, araç çubuğu nedir ve durum çubuğu nedir bunlara bakacağız.
+
+1456
+01:10:31,680 --> 01:10:35,620
+Bir de o yayında yetiştirebilirsek panel mantığını konuşmak istiyorum.
+
+1457
+01:10:35,700 --> 01:10:36,400
+Evet grup, sekme, panel.
+
+1458
+01:10:36,640 --> 01:10:40,000
+Bu panelin bunların hepsi özünde bir panel ya.
+
+1459
+01:10:40,060 --> 01:10:42,360
+Panel türleri olarak grup sekmeyi işleyeceğiz.
+
+1460
+01:10:42,680 --> 01:10:44,860
+Çünkü sekmelerin listesi de bir panel.
+
+1461
+01:10:45,000 --> 01:10:46,680
+Sekmelerin açıldığı yerler de bir panel.
+
+1462
+01:10:46,680 --> 01:10:51,400
+Bunu çok az kullanıcı farkında, sekmel listesi başka bir şey.
+
+1463
+01:10:51,640 --> 01:10:53,400
+Sekmenin kendisi için başka bir şey.
+
+1464
+01:10:53,400 --> 01:10:58,480
+Sekmenin kendisi, gelişmiş sekmesinin tıkladığında açılan o sekme farklı bir panel.
+
+1465
+01:10:58,860 --> 01:11:00,120
+Bunları konuşacağız.
+
+1466
+01:11:00,220 --> 01:11:03,320
+Çünkü orada şey var, kontrol tap neyi tetikliyor?
+
+1467
+01:11:03,560 --> 01:11:05,400
+Onun üzerinden gideceğiz burada.
+
+1468
+01:11:05,580 --> 01:11:07,640
+Çok ufuk açıcı bir yayın olacak bir sonraki yayın.
+
+1469
+01:11:07,960 --> 01:11:10,660
+Ama şu güzel, pencere konusunu tamamladık abi.
+
+1470
+01:11:10,820 --> 01:11:11,000
+Evet.
+
+1471
+01:11:11,900 --> 01:11:16,360
+Pencereler hakkında söylenmesi gereken, şu ana kadar söylemediğimiz bir şey kalmadı.
+
+1472
+01:11:16,360 --> 01:11:16,720
+Bence.
+
+1473
+01:11:16,860 --> 01:11:21,000
+Bu yayın dediğin gibi özel tarafı bizim için de daha sezgisel bir yayın oldu.
+
+1474
+01:11:21,120 --> 01:11:26,240
+Bu yayından aldığı, mesela ikinci yayında mı, üçüncü yayında mı bir yorum almıştık.
+
+1475
+01:11:26,360 --> 01:11:31,980
+Yani evet güzel bir sohbet oluyor fakat yani bir yandan da yorucu teknik bir...
+
+1476
+01:11:31,980 --> 01:11:33,360
+Bu yayın daha az teknik.
+
+1477
+01:11:33,400 --> 01:11:36,240
+Bu yayın daha şey, daha da yoğun bir sohbet havası oldu.
+
+1478
+01:11:36,320 --> 01:11:38,660
+Yani ne hissettiniz, ne düşündünüz?
+
+1479
+01:11:38,740 --> 01:11:39,920
+Yani çünkü şöyle bir şey var.
+
+1480
+01:11:40,040 --> 01:11:41,340
+Bir izlenme var Bora.
+
+1481
+01:11:41,520 --> 01:11:43,440
+Fakat insanların ne düşündüğünü bilemiyor.
+
+1482
+01:11:43,440 --> 01:11:44,280
+Yüzellikleri de geçen izlenme.
+
+1483
+01:11:44,280 --> 01:11:44,500
+Evet.
+
+1484
+01:11:44,500 --> 01:11:53,420
+Evet, bu videolar izleniyor ama insanların izlediklerinde ne düşündüklerini yani neyileri tartışmak istediklerini biz bilmiyoruz arkadaşlar.
+
+1485
+01:11:53,640 --> 01:11:53,960
+Yani siz...
+
+1486
+01:11:53,960 --> 01:11:56,120
+Senle konuştuk ya abi geçen telefonda.
+
+1487
+01:11:56,220 --> 01:11:57,600
+Bir community kuralım biz.
+
+1488
+01:11:57,800 --> 01:11:58,040
+Evet.
+
+1489
+01:11:58,180 --> 01:12:03,440
+Ve böyle hani yorum yazmadan ziyade böyle bir grup ortamı gibi bir şey olmalı bence bu.
+
+1490
+01:12:03,520 --> 01:12:03,900
+Hı hı.
+
+1491
+01:12:03,900 --> 01:12:07,320
+İnsanların tepkilerini anında verebilecekleri.
+
+1492
+01:12:07,400 --> 01:12:09,000
+Çünkü yorum yaz...
+
+1493
+01:12:09,000 --> 01:12:11,080
+Bence bu biraz durduruyor da düşünüyorum.
+
+1494
+01:12:11,200 --> 01:12:14,360
+Öyle de ben yorum yazıyam da işte bu adam burada ne zaman okucakta.
+
+1495
+01:12:14,360 --> 01:12:16,860
+İşte ne zaman cevap edebilecekler.
+
+1496
+01:12:17,120 --> 01:12:21,040
+İnsanlar biraz artık instant messaging olayına kaydı ya hani dinamik...
+
+1497
+01:12:21,040 --> 01:12:23,360
+Evet bir grup bir community'ye ihtiyacımız var.
+
+1498
+01:12:23,360 --> 01:12:25,540
+Şimdi ben normalde şey de yaptım biliyorsun.
+
+1499
+01:12:25,760 --> 01:12:28,260
+Normalde birkaç yayındır yapmıyorum tabii onu ama...
+
+1500
+01:12:28,260 --> 01:12:30,380
+Hani promotion olarak ayarlıyorum videoyu.
+
+1501
+01:12:30,500 --> 01:12:33,760
+Ben de ilk gösterim zamanında ben de izliyorum ama kim...
+
+1502
+01:12:33,760 --> 01:12:34,880
+Yani 2-3 kişi falan...
+
+1503
+01:12:34,880 --> 01:12:37,800
+Çünkü abi pazartesi akşam 8'de belki adam dizisini izliyor.
+
+1504
+01:12:37,800 --> 01:12:43,260
+Çünkü hiçbir zaman bu videoyu bence yayınlandığın andan itibaren izleyen birisi yoktur.
+
+1505
+01:12:43,440 --> 01:12:44,020
+Yani.
+
+1506
+01:12:44,140 --> 01:12:48,220
+Çünkü ben böyle bir yayın yapılsam mesela pazartesi akşam bu yayını izlenmeyeyim bilmiyorum.
+
+1507
+01:12:48,400 --> 01:12:50,120
+Yani muhtemelen o an izleyemem.
+
+1508
+01:12:50,180 --> 01:12:55,500
+Çünkü hani çok ciddi bir alışkanlığa dönüşmüş olması lazım ki bütün işlerimi bırakıp o zaman...
+
+1509
+01:12:55,500 --> 01:12:56,820
+Evet tam o saatte yani.
+
+1510
+01:12:57,020 --> 01:13:01,260
+Evet 8'de şimdi 1.5 saat minimum bizim yayınlarımız kolay da değil.
+
+1511
+01:13:01,260 --> 01:13:07,880
+Ben bunun için anlık bir topluluk kurmayı aslında Mustafa abiyle biz telefonla konuşmuştuk.
+
+1512
+01:13:07,900 --> 01:13:08,080
+Evet.
+
+1513
+01:13:08,240 --> 01:13:09,920
+Bunun neye gelir fikirlerinizi de soralım.
+
+1514
+01:13:10,040 --> 01:13:11,880
+Yani böyle bir topluluk ister mi?
+
+1515
+01:13:11,980 --> 01:13:12,280
+Evet.
+
+1516
+01:13:12,400 --> 01:13:13,960
+İnceleme imleci dinleyicileri.
+
+1517
+01:13:14,080 --> 01:13:16,760
+Yani bunu da bu arada buradan sormuş olalım.
+
+1518
+01:13:16,940 --> 01:13:18,700
+Çünkü biz böyle bir topluluğu kuracağız.
+
+1519
+01:13:18,880 --> 01:13:21,420
+Yani anlık iletimi bu konuları konuşabileceğimiz.
+
+1520
+01:13:21,740 --> 01:13:26,100
+Hani uygulama paylaşımı yapmadan, program anlatımı göndermeden birbirimize...
+
+1521
+01:13:26,100 --> 01:13:28,260
+Pencereler, işletim sistemleri, ekran okuyucular hakkında...
+
+1522
+01:13:28,260 --> 01:13:32,260
+Bu tarz böyle hani ne diyelim buna aristokrat konuları konuşabileceğimiz...
+
+1523
+01:13:32,940 --> 01:13:38,020
+Böyle elit edip böyle bilmiş bilmiş konuşabileceğimiz bir topluluk kurmak aslında.
+
+1524
+01:13:38,280 --> 01:13:40,600
+Herkesin böyle fikirlerini ortaya attığı...
+
+1525
+01:13:40,600 --> 01:13:42,320
+Ya evet ya böyle de olabilir aslında.
+
+1526
+01:13:42,480 --> 01:13:47,240
+Bence bu şekilde görünüyor falan diye böyle güzel bir sohbet havasının yürüdüğü...
+
+1527
+01:13:47,240 --> 01:13:52,500
+Tartışılabilen güzel bir topluluk kurmak aslında bu seriye başladığımızdan beri...
+
+1528
+01:13:52,500 --> 01:13:54,160
+Benim hep böyle içimi gıdıklayan bir şey.
+
+1529
+01:13:54,160 --> 01:13:58,580
+Yani çünkü videoları çekmek çok güzel, yayınlıyoruz ve çok da keyif alıyoruz bundan.
+
+1530
+01:13:58,660 --> 01:14:02,760
+Zaten belli bence dinleyicilerimizin de geri dönükleri.
+
+1531
+01:14:02,800 --> 01:14:05,120
+En azından bize dönenlerin de geri dönükleri bu yönde.
+
+1532
+01:14:05,140 --> 01:14:05,960
+Evet yani güzel dönükler alıyor.
+
+1533
+01:14:06,020 --> 01:14:08,480
+Ama ben şunu özellikle isterim.
+
+1534
+01:14:08,840 --> 01:14:13,320
+İnsanlarla anlık tepkileşebilmek artık günümüzde çok önemli Mustafa abi.
+
+1535
+01:14:13,720 --> 01:14:15,340
+Hani e-posta grubu da olmaz bu.
+
+1536
+01:14:15,420 --> 01:14:16,400
+Anladın mı? Böyle istemiyorum.
+
+1537
+01:14:16,640 --> 01:14:18,860
+Hani belli bir mail grubumu kuralım falan filan.
+
+1538
+01:14:18,860 --> 01:14:19,420
+İstemiyorum.
+
+1539
+01:14:19,520 --> 01:14:24,640
+Forum aslında forum olabilir ama forumda da hep hiyerarşi var be Mustafa abi.
+
+1540
+01:14:25,100 --> 01:14:25,620
+Evet yani.
+
+1541
+01:14:25,620 --> 01:14:27,580
+Hani kim konu açacak da kim onun altına...
+
+1542
+01:14:27,580 --> 01:14:28,940
+Kim onun altına yazacak değil mi?
+
+1543
+01:14:29,280 --> 01:14:32,320
+Normalde bir grup olacak çatır çatır chatten yürüyeceksin anladın mı?
+
+1544
+01:14:32,380 --> 01:14:33,300
+Hani öyle bir şey lazım.
+
+1545
+01:14:33,460 --> 01:14:34,540
+Evet bu forum...
+
+1546
+01:14:34,540 --> 01:14:39,820
+Yani forumla yani anlık mesajlaşmanın işlevini ayırmak lazım.
+
+1547
+01:14:39,980 --> 01:14:42,700
+Yani belki inceli memlecinin forumları da olmalı ama...
+
+1548
+01:14:42,700 --> 01:14:47,140
+Forumun motivasyonuyla grubun anlık mesajlaşma da işte...
+
+1549
+01:14:47,140 --> 01:14:49,080
+Mesela forumun bence amacı şu olmalı.
+
+1550
+01:14:49,160 --> 01:14:53,440
+Diyelim ki bir görmeyen bir arkadaş kendi camiamızdan birbiri bir uygulama geliştirecek.
+
+1551
+01:14:53,820 --> 01:14:58,020
+Uygulamanın arayüzüyle alakalı soru sormak için forum kullanılabilir.
+
+1552
+01:14:58,100 --> 01:14:58,280
+Evet.
+
+1553
+01:14:58,380 --> 01:14:59,700
+Ama arayüzü nasıl olsun?
+
+1554
+01:14:59,900 --> 01:15:02,020
+Nasıl bir etkileşim talep edersiniz?
+
+1555
+01:15:02,160 --> 01:15:04,480
+Şöyle bir işlevsel işlevleri olan uygulama olacak.
+
+1556
+01:15:04,500 --> 01:15:04,880
+Başka önemli bir şey var bu arada.
+
+1557
+01:15:04,980 --> 01:15:07,700
+Evet yani bunu doğrudan topluluğa sormak için...
+
+1558
+01:15:07,700 --> 01:15:10,820
+Kodizebilme forumlarında mesela böyle başlıklar var aslında.
+
+1559
+01:15:11,260 --> 01:15:14,320
+Oraya gelip orada mesela bu tarz konular konuşulabilir.
+
+1560
+01:15:14,440 --> 01:15:15,900
+Bak bu forum için çok uygun bir şey.
+
+1561
+01:15:16,120 --> 01:15:18,520
+Ama video sohbetleri için bence chat daha uygun.
+
+1562
+01:15:18,740 --> 01:15:18,980
+Evet.
+
+1563
+01:15:19,060 --> 01:15:22,460
+Bir böyle bir Whatsapp ya da Telegram grubu.
+
+1564
+01:15:22,480 --> 01:15:24,720
+Evet bir şey grubu kurmak elzem.
+
+1565
+01:15:24,960 --> 01:15:27,460
+Hem Whatsapp hem Telegram da kurulabilir.
+
+1566
+01:15:28,100 --> 01:15:29,700
+Yani ikisi de birden de kurulabilir.
+
+1567
+01:15:29,840 --> 01:15:31,940
+Çünkü bazı insanlar Telegram kullanmıyorlar.
+
+1568
+01:15:32,080 --> 01:15:32,840
+Bazıları da Whatsapp kullanmıyorlar.
+
+1569
+01:15:32,840 --> 01:15:36,920
+Evet şimdi eskisi kadar iOS'te de var ya iki tane...
+
+1570
+01:15:36,920 --> 01:15:38,480
+Ya mesela bu da ilginç bir şey.
+
+1571
+01:15:38,740 --> 01:15:42,760
+Yani istemciler de kör topluluğu sayesinde var olabilmiş.
+
+1572
+01:15:43,220 --> 01:15:47,260
+Abi istemciler bak istemciler kör topluluğu sayesinden ziyade.
+
+1573
+01:15:47,400 --> 01:15:50,160
+Uygulamalar kendi SDK'lerinde veriyor diye yapılıyor.
+
+1574
+01:15:50,160 --> 01:15:52,860
+O teknolojinin altında da yapılıyor da.
+
+1575
+01:15:53,020 --> 01:15:54,620
+Yani mesela Whatsapp bunu vermiyor.
+
+1576
+01:15:54,780 --> 01:15:55,840
+Evet Whatsapp.
+
+1577
+01:15:55,860 --> 01:15:57,200
+Bugün Whatsapp bozulsa.
+
+1578
+01:15:57,460 --> 01:16:00,040
+Evet bugün Whatsapp bozulsa tamam mı?
+
+1579
+01:16:00,040 --> 01:16:00,640
+Ben Windows'da.
+
+1580
+01:16:00,640 --> 01:16:03,100
+Ya adamlar Whatsapp ve bir elektron uygulamasına gömmüş ya.
+
+1581
+01:16:03,180 --> 01:16:04,560
+Bu kadar üşengiç olunmaz.
+
+1582
+01:16:04,720 --> 01:16:06,140
+Abi koskoca bir şirket ya.
+
+1583
+01:16:06,140 --> 01:16:08,400
+Neyse bu başka bir şeyin konusu.
+
+1584
+01:16:08,400 --> 01:16:08,820
+Konusu.
+
+1585
+01:16:08,960 --> 01:16:10,200
+Yani sözünü...
+
+1586
+01:16:10,200 --> 01:16:12,260
+Çünkü buradan tartışacak benim çok şeyim var da.
+
+1587
+01:16:12,980 --> 01:16:14,100
+Durdur beni Allah aşkına.
+
+1588
+01:16:14,100 --> 01:16:16,520
+Bu SDK kullanımın meselesi çok önemli.
+
+1589
+01:16:16,660 --> 01:16:19,420
+Ben mesela geliştirmesine SDK destek koyan...
+
+1590
+01:16:19,420 --> 01:16:21,240
+Bak adam Zerogram mı ne yapmış?
+
+1591
+01:16:21,480 --> 01:16:23,420
+Bak öyle uygulamalar var ki...
+
+1592
+01:16:23,420 --> 01:16:24,520
+Meriç mi yapmıştı onu?
+
+1593
+01:16:24,580 --> 01:16:25,400
+Onu Meriç yaptı.
+
+1594
+01:16:25,600 --> 01:16:26,160
+Meriç değil mi?
+
+1595
+01:16:26,200 --> 01:16:30,120
+Meriç'i de bu arada bir ara onunla da uzun uzun sohbet etmek lazım.
+
+1596
+01:16:30,280 --> 01:16:31,320
+Hiç vakit bulamıyorum.
+
+1597
+01:16:31,320 --> 01:16:33,580
+Bana mesela Zerogram'dan bahsettiği...
+
+1598
+01:16:33,580 --> 01:16:34,780
+Zedit'ten bahsettiği...
+
+1599
+01:16:34,780 --> 01:16:36,200
+Abi kullanamadım bir türlü.
+
+1600
+01:16:36,340 --> 01:16:36,500
+Evet.
+
+1601
+01:16:36,580 --> 01:16:38,500
+Messenger'den bana özelden yazmış.
+
+1602
+01:16:38,740 --> 01:16:42,240
+O kadar çok istiyorum ki aslında böyle oturup zaman ayırıp ona...
+
+1603
+01:16:42,240 --> 01:16:44,780
+Çünkü ciddi ciddi yapıyor adam bu iş.
+
+1604
+01:16:44,780 --> 01:16:46,300
+Var böyle 2-3 tane uygulama.
+
+1605
+01:16:46,420 --> 01:16:48,020
+Benim de çok düzenli kullanmak istediğim.
+
+1606
+01:16:48,140 --> 01:16:49,820
+Mahcup da oluyorum ama kullanamıyorum.
+
+1607
+01:16:49,920 --> 01:16:52,380
+Vaktim yani gerçekten başka yolunluklar şu bu.
+
+1608
+01:16:52,720 --> 01:16:53,020
+Evet.
+
+1609
+01:16:53,200 --> 01:16:56,100
+Ve ama Meriç burada ciddi ciddi yapıyor bu iş.
+
+1610
+01:16:56,140 --> 01:16:56,380
+Evet.
+
+1611
+01:16:56,380 --> 01:16:57,100
+Ben...
+
+1612
+01:16:57,100 --> 01:16:58,900
+Çok ciddi yalya yaptı işleri.
+
+1613
+01:17:00,380 --> 01:17:02,840
+Yani anlık mesajlaşmada tanıyorum.
+
+1614
+01:17:03,060 --> 01:17:05,340
+Belki yayını alıp konuşmak da lazım.
+
+1615
+01:17:06,300 --> 01:17:09,080
+Arayüzlerini iyi tasarladığını düşünün bu şey.
+
+1616
+01:17:09,200 --> 01:17:11,340
+Yani işte onun için incelemek istiyorum ben de.
+
+1617
+01:17:11,460 --> 01:17:13,040
+Yani güzel oturduğunu düşünemek istiyorum.
+
+1618
+01:17:13,060 --> 01:17:17,160
+Ben inceleme imleci programında alıp Meriç'i inceleyesim var benim.
+
+1619
+01:17:17,380 --> 01:17:18,020
+İmlecimle.
+
+1620
+01:17:18,120 --> 01:17:18,880
+Ben ona söyleyelim.
+
+1621
+01:17:18,880 --> 01:17:20,060
+Bunu burada söyleyeyim.
+
+1622
+01:17:20,140 --> 01:17:23,560
+Tasarım dilini kullanıcı olarak iyi hazmetmiş.
+
+1623
+01:17:23,760 --> 01:17:24,640
+Kullanmanı bilmiyorum.
+
+1624
+01:17:24,800 --> 01:17:27,100
+Nerede rotor kullanılır?
+
+1625
+01:17:27,100 --> 01:17:29,100
+Niye bir pencere iç içi açıldığında?
+
+1626
+01:17:29,220 --> 01:17:30,460
+Nerede pop-up kullanalım?
+
+1627
+01:17:30,540 --> 01:17:32,280
+O duyguyu şey yapmış.
+
+1628
+01:17:32,900 --> 01:17:36,960
+Yani çünkü bazı kararların salt yapay zeka ile alınmadığı anlaşılıyor yani.
+
+1629
+01:17:37,120 --> 01:17:39,040
+Açıkça kullanıcı deneyimi tercih edilir.
+
+1630
+01:17:39,040 --> 01:17:42,240
+Ben daha hiç kullanmadığım için bir şey diyemiyorum ama eminim öyledir.
+
+1631
+01:17:42,240 --> 01:17:45,240
+Çünkü sen de benim gibi arayüz takıntılı olan bir insansın.
+
+1632
+01:17:45,380 --> 01:17:46,840
+Sen böyle diyorsan böyle.
+
+1633
+01:17:47,960 --> 01:17:48,860
+Eyvallah baba.
+
+1634
+01:17:49,100 --> 01:17:50,220
+Sen böyle diyorsan tamamdır.
+
+1635
+01:17:50,920 --> 01:17:51,880
+Yani alalım bir yayına.
+
+1636
+01:17:52,000 --> 01:17:52,980
+Kabul ederse inşallah.
+
+1637
+01:17:53,120 --> 01:17:54,100
+Valla çok memnun oluruz.
+
+1638
+01:17:54,100 --> 01:17:54,720
+Çok memnun oluruz.
+
+1639
+01:17:54,720 --> 01:17:56,580
+Onu yüzüne söylemiştim.
+
+1640
+01:17:56,720 --> 01:17:58,360
+Yani vakit onun yani bir...
+
+1641
+01:17:58,360 --> 01:18:00,000
+Şuraya bir çekelim anladın mı?
+
+1642
+01:18:00,060 --> 01:18:03,620
+Bir inceleme imicimizle ona bir kerektir kerektir bir gezelim.
+
+1643
+01:18:03,680 --> 01:18:04,280
+Gezelim evet.
+
+1644
+01:18:04,360 --> 01:18:06,320
+Yani çok tatlı olacağını düşünüyorum ben de.
+
+1645
+01:18:06,560 --> 01:18:07,840
+Evet bu şeyi konuşalım buna.
+
+1646
+01:18:08,340 --> 01:18:10,020
+Yani anlık mesajı favori bu.
+
+1647
+01:18:10,240 --> 01:18:12,080
+Ha onu şeyi bir hep unutuyorum.
+
+1648
+01:18:12,200 --> 01:18:12,780
+Son kez onu söyle.
+
+1649
+01:18:12,860 --> 01:18:13,860
+Bu sefer vallahi kapatacağız.
+
+1650
+01:18:14,020 --> 01:18:15,480
+Kesin kapatacağız programı.
+
+1651
+01:18:15,480 --> 01:18:19,520
+Şimdi şu bu STK vermesi bir uygulama çok önemli arkadaşlar.
+
+1652
+01:18:19,720 --> 01:18:21,600
+Yani bir uygulama mesela erişilebilir değildir.
+
+1653
+01:18:21,660 --> 01:18:25,220
+Ama STK vardır ve sen onun sistemcisini yazarsın.
+
+1654
+01:18:25,300 --> 01:18:26,600
+Mesela var böyle iki üç tane.
+
+1655
+01:18:26,980 --> 01:18:30,200
+Bir ben vaktim ben başka bir gruba da yazdım bunu.
+
+1656
+01:18:30,300 --> 01:18:32,100
+Yani yaza kadar hiçbir şekilde vibe coding.
+
+1657
+01:18:32,340 --> 01:18:34,200
+Bora daha detaylı sayıplarını biliyor.
+
+1658
+01:18:34,580 --> 01:18:37,280
+Bora yaza kadar hiçbir şekilde vibe coding ile ilgilenmeyeceğim.
+
+1659
+01:18:37,280 --> 01:18:40,220
+Fakat mesela üç tane, iki tane uygulama vereyim.
+
+1660
+01:18:40,340 --> 01:18:44,160
+Bak biri ilgilenirse buna beni bir dertten kurtarır mesela.
+
+1661
+01:18:45,060 --> 01:18:46,680
+Todois diye bir tane şey var.
+
+1662
+01:18:46,760 --> 01:18:47,840
+Biliyorum ve sevemiyorum.
+
+1663
+01:18:48,040 --> 01:18:48,980
+Fena değil güzel.
+
+1664
+01:18:49,720 --> 01:18:55,560
+Bir o ama ondan da önemlisi Plex ve Jellyphone diye bir tane, iki tane stream şey servisi var.
+
+1665
+01:18:55,560 --> 01:18:58,740
+Yani medya sunucusu yönetimi ortamı var.
+
+1666
+01:18:58,920 --> 01:19:00,800
+Yani kendim çok fazla filmin dizim ne bileyim.
+
+1667
+01:19:01,260 --> 01:19:01,940
+Arşivciysen.
+
+1668
+01:19:02,040 --> 01:19:05,360
+Arşivciysen sunucunu yönetebiliyorsun bir istemci bir sunucu olarak.
+
+1669
+01:19:05,360 --> 01:19:10,320
+Mesela onunlar özellikle ikincisini kafayı kırıp, SDK var çünkü.
+
+1670
+01:19:10,480 --> 01:19:11,740
+Yani şey yapmak lazım.
+
+1671
+01:19:11,880 --> 01:19:14,300
+Güzel bir erişilebilir istemci yazmak lazım.
+
+1672
+01:19:14,580 --> 01:19:15,800
+Bu ikisi ne mesela?
+
+1673
+01:19:16,540 --> 01:19:17,920
+Başka bir Bora'ya da...
+
+1674
+01:19:17,920 --> 01:19:21,320
+Ama abi bizim kör camiasında karanan yarası.
+
+1675
+01:19:21,560 --> 01:19:22,920
+Kanayan yarası da budur.
+
+1676
+01:19:22,920 --> 01:19:26,700
+Mesela biz şeyleri hala oturtamadığımızı düşünüyorum birkaç kişi dışında.
+
+1677
+01:19:26,820 --> 01:19:29,160
+Ya işte bir tane sunucu alalım, şunu kuralım.
+
+1678
+01:19:29,260 --> 01:19:31,020
+İşte böyle bir hizmeti kendimiz yapalım.
+
+1679
+01:19:31,160 --> 01:19:32,600
+Ben mesela bas bas bağırıyorum.
+
+1680
+01:19:32,720 --> 01:19:35,160
+Bak Linux kullanım eğitimi üzerine yoğunlaşıyorum.
+
+1681
+01:19:35,160 --> 01:19:36,280
+Komustatörü üzerine yoğunlaşıyorum.
+
+1682
+01:19:36,360 --> 01:19:39,340
+Bunlar halbuki aslında ne kadar önemli şeyler.
+
+1683
+01:19:39,500 --> 01:19:43,200
+Bir de biz körler kadar arşivci bir camia yoktur diye tahmin ediyorum.
+
+1684
+01:19:43,220 --> 01:19:44,360
+Evet arşivciliğimiz iyi.
+
+1685
+01:19:44,380 --> 01:19:46,100
+Şöyle babacan bir tane kör.
+
+1686
+01:19:46,220 --> 01:19:51,580
+Bütün radyo tiyatrolarını, sese bitimlerini ve filmleri böyle bir stream servisi olarak açsa.
+
+1687
+01:19:51,580 --> 01:19:53,820
+Biz onu böyle kullansak ne bileyim.
+
+1688
+01:19:53,820 --> 01:19:54,860
+Bu arada özellikler var abi.
+
+1689
+01:19:55,040 --> 01:19:57,160
+Yani kendi stream sunucunu şey yapabiliyorsunuz.
+
+1690
+01:19:57,160 --> 01:19:58,120
+Onu diyorum yani.
+
+1691
+01:19:58,140 --> 01:19:59,220
+Next'te falan var yani.
+
+1692
+01:19:59,220 --> 01:20:01,960
+Bir tane arkadaşımız böyle bir güzellik yapsa.
+
+1693
+01:20:02,020 --> 01:20:04,260
+Şimdi Getem'den, Getem'in arayüzünü geçelim.
+
+1694
+01:20:04,380 --> 01:20:08,020
+Yani Getem bildiğin Drupal'ın içinden geçilmiş hali sonuçta.
+
+1695
+01:20:08,120 --> 01:20:12,180
+Ama güzel böyle bir stream servisi olsa biliyorsun bunları native uygulamaları da oluyor.
+
+1696
+01:20:12,180 --> 01:20:15,600
+Sen kendi IP adresini alan adını neyse onu bağlıyorsun.
+
+1697
+01:20:15,780 --> 01:20:17,120
+Kullanıcı da hiçbirine giriyorsun.
+
+1698
+01:20:17,500 --> 01:20:19,760
+Baya Netflix gibi bir arayüzü kavuşuyorsun.
+
+1699
+01:20:19,880 --> 01:20:21,600
+Zaten o hikaye o yani.
+
+1700
+01:20:21,800 --> 01:20:25,320
+Evet yani ama kullandığın veriler kişinin sunucusundan geliyor.
+
+1701
+01:20:25,380 --> 01:20:25,700
+Geliyor.
+
+1702
+01:20:25,700 --> 01:20:28,240
+Mesela ben AI kampı yaptığım dönemde abi.
+
+1703
+01:20:28,540 --> 01:20:30,320
+Canlı kamp yaptığımız dönemde.
+
+1704
+01:20:30,400 --> 01:20:32,140
+En sonucuma bir tane de Rocket Chat kurdum.
+
+1705
+01:20:32,220 --> 01:20:32,600
+Tamam mı?
+
+1706
+01:20:32,800 --> 01:20:35,080
+O 7-8-9 kişiyi de oraya aldım.
+
+1707
+01:20:35,160 --> 01:20:37,820
+Bildiğin böyle Discord gibi bir arayüzümüz vardı bizim.
+
+1708
+01:20:38,120 --> 01:20:41,160
+Oradan tık böyle toplantı oluşturup bağlantıya atıyordum.
+
+1709
+01:20:41,160 --> 01:20:43,700
+Oradan sessiz sohbet başlatır gibi tıkladım.
+
+1710
+01:20:43,840 --> 01:20:44,000
+Kut.
+
+1711
+01:20:44,080 --> 01:20:45,440
+Jitsim'in bağlantısı düşüyordu chat'e.
+
+1712
+01:20:45,500 --> 01:20:46,980
+Herkes eğitime katılıyordu o an.
+
+1713
+01:20:47,040 --> 01:20:48,360
+Hani bak ne kadar güzel bir şey.
+
+1714
+01:20:48,440 --> 01:20:49,580
+Her şey benim sunucumda.
+
+1715
+01:20:49,660 --> 01:20:50,500
+Şatır şatır çalışıyor.
+
+1716
+01:20:50,640 --> 01:20:52,500
+Ama uygulama native bir uygulama.
+
+1717
+01:20:52,500 --> 01:20:55,380
+Rocket Chat'ı indirtiyorum App Store'dan, Play Store'dan.
+
+1718
+01:20:55,460 --> 01:20:58,620
+Diyorum ki işte atıyorum chat nokta kodosabi nokta m'den bağlanın.
+
+1719
+01:20:58,880 --> 01:21:01,140
+Hesap bilgilerinizle mail adresinizi attım diyordum.
+
+1720
+01:21:01,300 --> 01:21:01,540
+Kut.
+
+1721
+01:21:01,700 --> 01:21:03,420
+Oradan adamlar tıklıyorlardı.
+
+1722
+01:21:03,520 --> 01:21:05,200
+Oradan sohbet grupları vardı.
+
+1723
+01:21:05,300 --> 01:21:06,580
+Mesela odalar vardı chat odaları.
+
+1724
+01:21:06,720 --> 01:21:09,500
+İşte bir tanesinde işte atıyorum egzersizleri atıyordum.
+
+1725
+01:21:09,500 --> 01:21:11,760
+Bir tanesine sadece toplantı linklerini atıyordum.
+
+1726
+01:21:11,880 --> 01:21:14,200
+Bir tanesinden tartışmak ne kadar güzel ortamlar.
+
+1727
+01:21:14,260 --> 01:21:17,880
+İşte bir tane körde böyle bize Jalefin'in o bu hani böyle bir güzel bir medya.
+
+1728
+01:21:17,880 --> 01:21:23,660
+Abi Yandex diskten link falan paylaşacağınıza kurun böyle bir açık kaynaklı hizmeti sunucunuza.
+
+1729
+01:21:23,700 --> 01:21:25,360
+Bak ne kadar mükemmel bir şey aslında.
+
+1730
+01:21:25,620 --> 01:21:27,580
+Neyse bunlar hep geri geldiğinde konuşacağız abi.
+
+1731
+01:21:28,100 --> 01:21:28,960
+Bu nedir ya valla.
+
+1732
+01:21:29,840 --> 01:21:31,560
+İsyanlara garkoldurum yemin ediyorum.
+
+1733
+01:21:31,580 --> 01:21:32,560
+Bu şeyi de söylemiş olalım.
+
+1734
+01:21:32,700 --> 01:21:35,520
+Çünkü eğer yaza kadar biri yapmazsa yapmak istiyorum.
+
+1735
+01:21:35,780 --> 01:21:38,240
+Özellikle o Plex ya da Jalefin'in ikisinden birini seçeceğim.
+
+1736
+01:21:38,240 --> 01:21:40,860
+Bir stream client yazıp yani.
+
+1737
+01:21:41,240 --> 01:21:42,660
+Server'ın da kuracağın sonucunu.
+
+1738
+01:21:42,760 --> 01:21:43,860
+Baya bir film var benim.
+
+1739
+01:21:43,960 --> 01:21:44,820
+Baya bir film hani.
+
+1740
+01:21:45,040 --> 01:21:46,680
+Hani çok kaç sürüm fazla.
+
+1741
+01:21:46,900 --> 01:21:50,220
+Hani söyleme yani 32 TL bir Ayşe Ün'den bahsediyor.
+
+1742
+01:21:51,280 --> 01:21:51,920
+İrkek.
+
+1743
+01:21:54,420 --> 01:21:55,240
+İrkek be.
+
+1744
+01:21:55,240 --> 01:22:00,360
+Ben de film yani sinemayı sevdiğim bir yazım var o şey.
+
+1745
+01:22:01,120 --> 01:22:05,580
+O sunucuyu, o istemciyi biri yazsa çok hoş olurdu.
+
+1746
+01:22:05,700 --> 01:22:07,000
+Yaza kadar yazan olursa.
+
+1747
+01:22:07,200 --> 01:22:11,280
+Öyle bir istemci biri yazarsa bakın Mustafa abi sunucu kere alayıp sunucusunda bunu sövür edecek.
+
+1748
+01:22:11,280 --> 01:22:14,240
+Yani lütfen biriniz yazın bunu yaza kadar.
+
+1749
+01:22:14,400 --> 01:22:15,900
+Yani yazmazsanız ben yazacağım.
+
+1750
+01:22:15,900 --> 01:22:19,240
+Ve o sunucu çünkü hiçbir şey yapmazsam bana.
+
+1751
+01:22:19,600 --> 01:22:23,240
+Mesela filmlerin sadece ses dosyalarını barındırırsın.
+
+1752
+01:22:23,360 --> 01:22:26,820
+Ve gerektiğinde işte audio description'ı duruma göre okucularla konuşsun.
+
+1753
+01:22:26,900 --> 01:22:27,980
+Neyidir durumunuz diye.
+
+1754
+01:22:28,100 --> 01:22:31,240
+Böyle gayri resmi yani nasıl ifade edebilirim.
+
+1755
+01:22:31,320 --> 01:22:33,740
+Hani kendi dostlarınla ortak film izlersin mesela.
+
+1756
+01:22:33,740 --> 01:22:35,480
+Ve bunların hep bunlar kafalar.
+
+1757
+01:22:35,480 --> 01:22:38,860
+Ya abi altyazı şey betimlemeleri subtitle'a koyarsın.
+
+1758
+01:22:38,860 --> 01:22:39,520
+Koyarsın ya.
+
+1759
+01:22:39,700 --> 01:22:43,120
+Uygulamanın arayüzünde de subtitle ekranı okuyucuya gönderen bir şey yaparsın.
+
+1760
+01:22:43,200 --> 01:22:44,700
+Bitti gitti kimseye bir şey sormadı.
+
+1761
+01:22:44,900 --> 01:22:48,300
+Bir şeyde mesela yani hani ortak film izleme günleri yaparsın.
+
+1762
+01:22:48,420 --> 01:22:50,280
+Sonra filmin analizleri yapılır.
+
+1763
+01:22:50,360 --> 01:22:52,600
+Bu da topluluğun sinema kültürünü geliştirir.
+
+1764
+01:22:52,700 --> 01:22:56,220
+Bunun için kalkıp Zoom falan bunu bunu kullanmak yerine.
+
+1765
+01:22:57,280 --> 01:22:59,920
+Zoom'a bile bağlasan ya da ne bileyim Teams'e bile bağlasan.
+
+1766
+01:22:59,940 --> 01:23:01,660
+Ya bir yere bağlamana gerek yok ya.
+
+1767
+01:23:01,660 --> 01:23:02,380
+Şey yani.
+
+1768
+01:23:02,380 --> 01:23:04,480
+Jitsi Meet'e entegre edersin tamam mı?
+
+1769
+01:23:05,100 --> 01:23:07,680
+Ya da şu videonun ince şu an kullandığımız platform yok mu abi?
+
+1770
+01:23:07,900 --> 01:23:10,080
+Bunun normalde stream modu var.
+
+1771
+01:23:10,260 --> 01:23:13,120
+Yani bir tanesi böyle çatır açıyor diğerleri katılıyor falan.
+
+1772
+01:23:13,460 --> 01:23:14,560
+Çünkü niye biliyor musun Bora?
+
+1773
+01:23:14,740 --> 01:23:17,340
+Ve hatta bunun abi ben bunu yapacağım bu arada.
+
+1774
+01:23:17,680 --> 01:23:21,120
+Bu arkadaşlar da açık kaynak konusunda bunların da SDK'leri var.
+
+1775
+01:23:21,240 --> 01:23:24,260
+Sen bunları sayesinde kendi arayüzünü yazabiliyorsun.
+
+1776
+01:23:24,360 --> 01:23:25,880
+Mesela film izleme linkini verdim.
+
+1777
+01:23:25,960 --> 01:23:26,980
+Millet geldi film izliyor.
+
+1778
+01:23:27,760 --> 01:23:31,680
+Atıyorum orada film izlerken ister chatten yazdırt.
+
+1779
+01:23:31,680 --> 01:23:37,240
+Ne bileyim ister film bittikten sonra tek bir tuşla herkesin sesini aç konuşsunlar falan filan.
+
+1780
+01:23:37,460 --> 01:23:39,680
+Hani tabii her şeyi yapabiliyorsun.
+
+1781
+01:23:39,880 --> 01:23:41,540
+Tek bir link de yapabiliyorsun bunu.
+
+1782
+01:23:41,640 --> 01:23:42,920
+Ya şu açıdan önemli Bora.
+
+1783
+01:23:43,200 --> 01:23:44,480
+Onu da söylemiş olayım.
+
+1784
+01:23:44,600 --> 01:23:48,920
+Ya bunu mesela eğitim yayınlarında detaylandıracağız bu fırsat eşitliği meselesini.
+
+1785
+01:23:48,920 --> 01:23:58,860
+Şimdi mesela şu anda Türkiye'de güncel stream platformları Netflix olsun, Apple TV olsun, Amazon Prime olsun.
+
+1786
+01:23:59,060 --> 01:24:00,180
+Yani aklına ne geliyorsa.
+
+1787
+01:24:00,380 --> 01:24:01,700
+Film arşivleri çok kıslı.
+
+1788
+01:24:02,040 --> 01:24:04,140
+Apple TV'nin güzel tarafı hepsi sesli betimlemeli.
+
+1789
+01:24:04,240 --> 01:24:05,700
+Orada övelim lütfen Apple'ı.
+
+1790
+01:24:06,040 --> 01:24:07,540
+Ama mesela Türk körünü...
+
+1791
+01:24:07,540 --> 01:24:08,380
+Övmüyorum lan.
+
+1792
+01:24:08,420 --> 01:24:09,100
+Ben övüyorum.
+
+1793
+01:24:09,100 --> 01:24:09,800
+Övmüyorum.
+
+1794
+01:24:09,920 --> 01:24:10,140
+Evet.
+
+1795
+01:24:10,260 --> 01:24:10,500
+Evet.
+
+1796
+01:24:10,620 --> 01:24:11,300
+Apple, Apple.
+
+1797
+01:24:11,460 --> 01:24:11,660
+Evet.
+
+1798
+01:24:11,860 --> 01:24:13,760
+Apple'ı övmeyeceğim.
+
+1799
+01:24:14,400 --> 01:24:16,100
+Hatta şey böyle kalınlaştırıyorum.
+
+1800
+01:24:16,220 --> 01:24:18,880
+Apple'ı övmeyeceğim.
+
+1801
+01:24:21,670 --> 01:24:23,510
+Şey var ya Dread filminde.
+
+1802
+01:24:23,610 --> 01:24:26,230
+Peşimize bir yargıç takıldı.
+
+1803
+01:24:26,970 --> 01:24:29,740
+Ağır çekim spreyini almış.
+
+1804
+01:24:29,740 --> 01:24:35,960
+Şimdi şu yani şimdi sen işte genç bir kör film izlemek istese ne yapacak?
+
+1805
+01:24:36,080 --> 01:24:38,200
+Bilmem bilmem falanca nokta komdan.
+
+1806
+01:24:38,280 --> 01:24:38,940
+GTM'e girecek.
+
+1807
+01:24:39,020 --> 01:24:42,480
+Ya GTM sesli betimlemeli filmler rekast etmiyorum.
+
+1808
+01:24:42,580 --> 01:24:43,560
+Yani Audio Vault'a evet.
+
+1809
+01:24:43,700 --> 01:24:46,000
+Ha mesela ya Audio Vault'a girecek İngilizce biliyorsa.
+
+1810
+01:24:46,120 --> 01:24:47,500
+Oturacak İngilizce filmini izleyecek.
+
+1811
+01:24:47,500 --> 01:24:50,920
+Ya da çok kafa yakınmışsa işte B1 ise A2 B1 arasıysa.
+
+1812
+01:24:51,000 --> 01:24:54,500
+İşte transkripsiyonunu önden alıp hem izleyecek hem kendi altyazısını.
+
+1813
+01:24:55,040 --> 01:24:57,740
+Yani İngilizce altyazı üzerine İngilizce film izleyecek anlatabiliyor muyum?
+
+1814
+01:24:57,780 --> 01:24:59,440
+Yani Whisper'la alacak onu da bilmiyor.
+
+1815
+01:24:59,440 --> 01:25:00,100
+Alacak onu evet.
+
+1816
+01:25:00,100 --> 01:25:02,780
+Evet yani çok şey ise bu da bir teknik bilgi gerektiriyor.
+
+1817
+01:25:03,140 --> 01:25:09,580
+Öbür türlü bilmem tuhaf tuhaf sitelere girip işte videoyu nasıl açacak reklamlar çıkıyor bir sürü ya o tuhaf tuhaf sitelerden.
+
+1818
+01:25:10,540 --> 01:25:14,200
+Oysa ihtiyacı olan tek şeye bir ses dosyası varsa bir betimleme.
+
+1819
+01:25:15,220 --> 01:25:16,020
+Anlatabiliyor muyum?
+
+1820
+01:25:16,180 --> 01:25:17,340
+Bu kültür ne oluyor?
+
+1821
+01:25:17,500 --> 01:25:18,700
+Dolayısıyla film izleme...
+
+1822
+01:25:18,700 --> 01:25:25,160
+Bu arada benim Kodazabi.me'deki eğitim panellerinde kullandığım teknik var ya çok başarılı olur bu betimleme konusunda.
+
+1823
+01:25:25,340 --> 01:25:25,820
+Evet.
+
+1824
+01:25:25,960 --> 01:25:26,760
+Çünkü ben şey yapıyorum.
+
+1825
+01:25:26,860 --> 01:25:30,060
+Frame sayısına ekran okuyucunun anlık okuyabileceği,
+
+1826
+01:25:30,060 --> 01:25:32,580
+HTML DOM'u manipüle ediriyorum arka tarafta.
+
+1827
+01:25:33,220 --> 01:25:34,300
+Sen bunu bir kere giriyorsun.
+
+1828
+01:25:34,440 --> 01:25:36,320
+O an geldiğinde ekranda beliriyor bu.
+
+1829
+01:25:36,440 --> 01:25:36,680
+Evet.
+
+1830
+01:25:36,900 --> 01:25:37,540
+O çok güzel bir deneyim zaten.
+
+1831
+01:25:37,540 --> 01:25:38,540
+Ekran okuyucu bunu anlık okuyor.
+
+1832
+01:25:38,740 --> 01:25:42,140
+Yani özellikle eğitimler için çok güzel bir deneyim ki ona arada konuşuyoruz.
+
+1833
+01:25:42,240 --> 01:25:44,000
+Mesela eklenebilecek şeyler bile hala var.
+
+1834
+01:25:44,000 --> 01:25:47,720
+Çok temel fikir olarak acayip etkileşimi güzel.
+
+1835
+01:25:47,920 --> 01:25:51,640
+Şu an ki Adile bile eğitimleri edinen arkadaşları tatmin ediyor.
+
+1836
+01:25:51,780 --> 01:25:53,060
+Ben geri bildirimleri alıyorum.
+
+1837
+01:25:53,800 --> 01:25:57,340
+Mesela benden en çok istenen iki şey mesela koydum platforma.
+
+1838
+01:25:57,460 --> 01:26:00,260
+Hani hızlandırma olayını istediler.
+
+1839
+01:26:00,380 --> 01:26:02,500
+Bir de şimdi şey gelecek platforma.
+
+1840
+01:26:02,560 --> 01:26:04,740
+Hani daha hızlı ileri geri sarma muhabbeti.
+
+1841
+01:26:04,740 --> 01:26:07,020
+5 saniyeden ziyade.
+
+1842
+01:26:07,200 --> 01:26:10,020
+Hani 10 saniye de 30 saniye de sarabilelim falan gibi.
+
+1843
+01:26:10,700 --> 01:26:11,800
+Onlar da gelecek.
+
+1844
+01:26:12,320 --> 01:26:16,080
+Ama o dediğim gibi benim o kullandığım, eğitimlerde kullandığım yöntem
+
+1845
+01:26:16,080 --> 01:26:17,900
+betimlemeli filmlerle çok güzel işe yarayabilir.
+
+1846
+01:26:18,280 --> 01:26:19,160
+O yüzden yani...
+
+1847
+01:26:19,160 --> 01:26:22,540
+Hatta belgesellerde düşünsen o durdurmalı yeri koyacaksın.
+
+1848
+01:26:22,740 --> 01:26:24,200
+Belgeseli takip etmek...
+
+1849
+01:26:24,200 --> 01:26:27,320
+Belgeselde mesela betimleme okurken arkada belgesel devam etmiyor.
+
+1850
+01:26:27,480 --> 01:26:28,540
+Mesela o durumda.
+
+1851
+01:26:28,900 --> 01:26:30,580
+O çok önemli olabilir mesela.
+
+1852
+01:26:30,680 --> 01:26:32,860
+Belgesel izlerken özellikle durdurulma hali.
+
+1853
+01:26:32,860 --> 01:26:36,940
+Ama normal şartlarda durdurulmadan okunduğu halini kullanabiliyorsun.
+
+1854
+01:26:37,040 --> 01:26:37,400
+O da var.
+
+1855
+01:26:37,540 --> 01:26:39,640
+Çünkü ben eğitimlerimde çok kullanmıyorum onu ama.
+
+1856
+01:26:40,020 --> 01:26:41,540
+Çünkü benim eğitimler genelde teknik.
+
+1857
+01:26:41,660 --> 01:26:45,520
+Ama mesela Türkçe dersinde konu başlığı değiştiğinde ekran okuyucuğu onu okutabilirim.
+
+1858
+01:26:45,600 --> 01:26:45,820
+Evet.
+
+1859
+01:26:46,340 --> 01:26:48,040
+Bunu niye söylemiştik?
+
+1860
+01:26:48,080 --> 01:26:49,120
+Bak nereden nereye geldi?
+
+1861
+01:26:49,220 --> 01:26:51,720
+Yani bu topluluğun bir sürü ihtiyacı var.
+
+1862
+01:26:51,860 --> 01:26:56,620
+Ve bu bir sürü ihtiyaç çözülebilecek senaryoları olmasına rağmen
+
+1863
+01:26:56,620 --> 01:26:59,620
+o fırsat içitsizliğini yaratıyor ya Bora.
+
+1864
+01:26:59,620 --> 01:27:02,220
+Hani bak basit bir film izlediğim senaryosu için bile söyledik.
+
+1865
+01:27:02,220 --> 01:27:07,500
+Mesela buradan geldik bağladık kod yazabilmedeki o mesela video artı metin etkileşimine,
+
+1866
+01:27:07,560 --> 01:27:08,820
+frame'e bağlı etkileşime.
+
+1867
+01:27:08,920 --> 01:27:12,500
+Onun İngiliz dersinden, Türkçe dersine, matematik eğitiminden,
+
+1868
+01:27:12,660 --> 01:27:17,340
+işte şu anda yaptığım kodlamaya kadar bir sürü bir sürü bir sürü bir sürü kullanım alanı var.
+
+1869
+01:27:17,900 --> 01:27:22,040
+Yani diğer arkadaşları da bunları eğitim yayınında özellikle konuşacağız tabii de.
+
+1870
+01:27:22,040 --> 01:27:27,320
+sürekli arkadaşlar katma değer ürettiğini, değerli olacağını düşündüğünüz şeyleri
+
+1871
+01:27:27,840 --> 01:27:33,740
+müfredatlandırmaya gayret edin diye teşvik etmeyi çalışmamızın arkasında olan sebeplerden bir tanesi bu.
+
+1872
+01:27:33,860 --> 01:27:39,720
+Çünkü topluluğun bilme ve bu topluluğun bilginin kamusal dolaşımını garanti eden bir modellere,
+
+1873
+01:27:39,860 --> 01:27:42,600
+belki birden çok alternatif modele ihtiyacı var.
+
+1874
+01:27:42,600 --> 01:27:46,580
+Çabalarımızdan, gayretimizin temel motivasyonlarından biri de bu.
+
+1875
+01:27:46,640 --> 01:27:49,120
+Bu sefer kapatmak için sana vereceğim bu ara mikrofonu.
+
+1876
+01:27:49,160 --> 01:27:51,900
+Arkadaşlar güzel bir sohbet yaptığımıza inanıyorum ben.
+
+1877
+01:27:52,060 --> 01:27:55,540
+Bugünkü program benim de son derece doğal.
+
+1878
+01:27:55,600 --> 01:28:02,600
+Herhangi bir hazırlığımızın olmadan çok güzel, özellikle pencere üzerinde çok güzel bir sohbet gerçekleştirdiğimiz bir program oldu.
+
+1879
+01:28:03,100 --> 01:28:04,740
+Mustafa abi de umarım keyif almıştır.
+
+1880
+01:28:04,760 --> 01:28:05,220
+Kesinlikle.
+
+1881
+01:28:07,980 --> 01:28:08,620
+Harika.
+
+1882
+01:28:08,760 --> 01:28:11,580
+Bu sefer Mustafa abiyle herhangi bir şekilde uğraşmadım.
+
+1883
+01:28:11,580 --> 01:28:13,480
+Çünkü Mustafa abi yemek yiyip gelmiş.
+
+1884
+01:28:13,700 --> 01:28:15,680
+Yani onu yemekten sonra çok yormayalım.
+
+1885
+01:28:15,700 --> 01:28:15,920
+Evet.
+
+1886
+01:28:17,540 --> 01:28:20,320
+Yani az kaldı ne yediğimi de söyleyeyim ona tamam mı?
+
+1887
+01:28:20,420 --> 01:28:22,000
+Yani bunu da söyleyeyim ona tamam mı?
+
+1888
+01:28:22,140 --> 01:28:26,300
+Yok ama bizim dinleyicilerimizle bir gizlimiz saklamız olamaz yani.
+
+1889
+01:28:26,720 --> 01:28:29,280
+İnsanoğlu yemek yediğinden bize ne ya aslında.
+
+1890
+01:28:32,910 --> 01:28:36,150
+Arkadaşlar bir sonraki inceleme imkisi bölümünde görüşmek üzere.
+
+1891
+01:28:36,310 --> 01:28:37,950
+Yorumlarınızı dediğimiz gibi yazın.
+
+1892
+01:28:38,410 --> 01:28:40,670
+Videomuzu beğenmeyi ve paylaşmayı unutmayın.
+
+1893
+01:28:40,670 --> 01:28:43,750
+Bir sonraki inceleme imkisi bölümümüzde dediğim gibi tekrar görüşmek üzere.
+
+1894
+01:28:43,870 --> 01:28:44,570
+Hoşçakalın efendim.
+
+1895
+01:28:44,750 --> 01:28:45,310
+Hoşçakalın.
+
+1896
+01:28:45,370 --> 01:28:46,030
+Kendinize iyi bakın.
+
+1897
+01:28:46,130 --> 01:28:49,070
+Bizi izlediğiniz için şimdiden çok çok teşekkür ediyoruz.

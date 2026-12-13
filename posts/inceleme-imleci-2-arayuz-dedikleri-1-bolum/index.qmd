@@ -1,0 +1,89 @@
+---
+title: "İnceleme İmleci #2: Arayüz Dedikleri (1. Bölüm)"
+description: "Bora ve Mustafa, 'İnceleme İmleci' isminin ardındaki üç katmanlı felsefeden yola çıkarak arayüzlerin bir soyutlama ve nesne koleksiyonu olarak nasıl anlaşılması gerektiğini inceliyor. Görme engelli kullanıcılar için görsel yerine anlamsal etkileşimi, NVDA, JAWS ve VoiceOver arasındaki farkları ve dokunmatik ekranlarla çok kanallı geleceği keşfedin."
+categories: ["erişilebilirlik", "arayüz", "ekran-okuyucu", "nvda", "kullanıcı-deneyimi"]
+draft: true
+---
+
+## Giriş
+
+*İnceleme İmleci*'nin ilk bölümünde metin üretiminde grafik arayüz kalabalığından sıyrılıp işaretleme dilleri ve komut satırı araçlarıyla sadeleşmenin verimliliğe etkisi ele alınmıştı. Bu ikinci bölümde Bora ve Mustafa, bir adım geri çekilerek tartışmanın kavramsal zeminini kuruyor: **"Arayüz" dediğimiz şey aslında nedir, hangi soyutlama katmanlarının ürünüdür ve görme engelli kullanıcılar karmaşık arayüzlerle nasıl sistematik biçimde başa çıkabilir?**
+
+Bölüm, seriye adını veren *inceleme imleci* kavramının üç katmanlı anlamını açıklayarak başlıyor; ardından topluluktan gelen "0 ve 1" eleştirisi üzerinden bilgisayar sistemlerindeki soyutlama mantığını, nesne yönelimli programlama bakış açısıyla arayüz bileşenlerini ve ekran okuyucuların (NVDA, JAWS, VoiceOver) bu nesneleri yorumlama biçimlerini masaya yatırıyor. Son aşamada ise dokunmatik ekranların sunduğu konumsal haritalandırma imkânları ile ekran okuyucuların tek boyutlu yapısını aşabilecek çok kanallı, dokunsal ve giyilebilir etkileşim fikirleri tartışılıyor.
+
+## Öne Çıkan Başlıklar
+
+### 1. Neden "İnceleme İmleci"? Serinin İsmi ve Üç Katmanlı Anlamı
+
+İlk bölümün ardından gördüğü ilgiyle düzenli bir yayın serisine dönüşen *İnceleme İmleci*, Türkiye'deki görme engelli camiasında yeterince tartışılmayan teknoloji ve kullanıcı deneyimi meselelerini ortak bir gündeme taşımayı hedefliyor. Her bölümü tek başına takip edilebilen ancak bir araya geldiğinde kör kullanıcı deneyimini birbirine bağlanan notlar (bir *Zettelkasten* ya da bilgi ağı) gibi bütüncül biçimde kapsayan bu serinin adı üç katmanlı bir anlam taşıyor:
+
+- **Genel anlamda imleç:** Dijital ortamda metinleri, simgeleri ve bağlamları takip etmeyi ve onlarla etkileşime girmeyi sağlayan temel araç. Bu yönüyle program, birbiriyle ilişkili konuları izleyen ortak bir takip çizgisini temsil ediyor.
+- **Özel ekran okuyucu imleçleri:** Ekran okuyucuların, işletim sisteminin standart imleci dışında kullanıcıya bilgi sunabilmek için geliştirdiği mantıksal imleçler. Bu katman, kör kullanıcının bilgisayara komut verme ve geri bildirim alma sürecinin fare ya da oyun konsolu gibi klasik etkileşim modellerinden neden kökten farklı olduğunu vurguluyor.
+- **NVDA'daki İnceleme İmleci (*Review Cursor*):** Ekrandaki bir düğme, liste ya da çok satırlı metin alanı gibi herhangi bir nesneyi, sistemin klavye imlecini yerinden oynatmadan karakter karakter ve satır satır incelemeye yarayan araç. Nesneye ekstra bir ayrıntı katmanı ekleyen bu mekanizma, serinin camiada gözden kaçan ayrıntıları mercek altına alma misyonuyla birebir örtüşüyor.
+
+### 2. "0 ve 1" Yanılgısından Soyutlamaya: İhtiyaçların Katmanlanması
+
+İlk bölümde komut satırı araçlarının önerilmesine karşı topluluk tartışmalarında dile getirilen *"Bilgisayarlar 0 ve 1 ile çalışıyor ama gündelik hayatta 0 ve 1 okumuyoruz"* argümanı, **soyutlama (abstraction)** kavramını açmak için verimli bir başlangıç noktası sunuyor. Konuşmacılar bu itirazdaki temel yanılgıyı netleştiriyor: Bilgisayar sistemlerinin tamamı değil, yalnızca işlemci ve elektriksel devre katmanı ikili (*binary*) mantıkla —yani elektriğin varlığı ve yokluğu, devrenin açık ya da kapalı olması ilkesiyle— çalışır. Bu bir donanım kısıtıdır; nitekim yazılımcılar dahi ham 0 ve 1 dizileri yerine okunabilirlik için onaltılık (*hexadecimal*) sayı sistemini veya çeşitli programlama dillerini kullanır.
+
+Soyutlama, yalnızca bilgisayar bilimlerine özgü teknik bir terim değil, insan zihninin doğal düşünme ve kategorizasyon biçimidir. Gündelik hayatta "bulgur pilavı" dediğimizde yapılışının tüm adımlarını tek tek saymak yerine ortak bir kavram altında özetleriz; "bıçak" dediğimizde ise döner bıçağı ile kahvaltılık bıçağın aynı temel işlevi farklı bağlamlarda gördüğünü biliriz. Programlama dillerinde de benzer bir katmanlanma söz konusudur:
+
+- **Düşük seviyeli diller (*low-level* — Assembly, C, C++, Rust):** Savunma sanayii, robotik veya doğrudan donanımla konuşan sistemler gibi makineye yakın kontrol gerektiren alanlarda tercih edilir.
+- **Yüksek seviyeli diller (*high-level* — Python, Java, Go, C#, JavaScript):** Otomasyon, web uygulamaları veya takvim gibi gündelik yazılımlarda hız ve okunabilirlik sağlar.
+
+Dolayısıyla düşük seviyeli dil "daha usta", yüksek seviyeli dil "başlangıç seviyesi" anlamına gelmez; belirleyici olan yapılan işin bağlamıdır. Tıpkı programlama dillerinin aynı makineyle farklı ihtiyaçlara göre konuşması gibi, komut satırı araçları ve grafik arayüzler de farklı iş akışlarına hizmet eden soyutlama katmanlarıdır.
+
+### 3. Arayüzleri "Nesne Koleksiyonu" Olarak Kavramak ve Anlamsal Algı
+
+Yazılımlar basit girdi–çıktı araçlarından karmaşık ve ilişkisel yapılara evrildikçe geliştiriciler, karmaşıklığı yönetebilmek için **Nesne Yönelimli Programlama (OOP)** yaklaşımına başvurdu. Bu yaklaşımda bir varlığın henüz üretilmemiş, tüm özellikleri ve sınırları belirlenmiş taslağına **sınıf (*class*)** (tıpkı bir insanın DNA şablonu gibi), o taslaktan somut olarak üretilmiş örneğe ise **nesne (*object*)** denir. Her nesnenin iki temel boyutu vardır: **nitelikleri (*properties*)** ve **yetenekleri (*methods*)**.
+
+Grafik arayüzler de bu mantıkla inşa edilmiş hiyerarşik bir **nesne koleksiyonudur**. Masaüstünün altında çalışan bir uygulama penceresi; pencerenin altında başlık, şerit menü, belge gövdesi, durum çubuğu ve araç çubuğu; araç çubuğunun içinde ise boncukların bir ipe dizilmesi gibi bir arada tutulan ilgili düğmeler yer alır. Düğme (*button*), onay kutusu (*checkbox*), radyo düğmesi (*radio button*), liste kutusu (*list box*), çevirme düğmesi (*spin box*) ve geçiş düğmesi (*toggle/switch button*) gibi her bileşenin kendi rolü, etiketi, durumu, varsa açıklaması ve etkileşim kuralı bulunur.
+
+Burada görme engelli kullanıcılar için hayati bir ayrım ortaya çıkar: Gören kullanıcılar arayüzle iki boyutlu, görsel ve fiziksel dünyayı taklit eden bir simge alanı olarak (sürükleyerek, iterek, içi dolu veya boş dairelere bakarak) etkileşim kurar. Ekran okuyucu kullanıcısının duyduğu bilgi ise **"görselin işitsel karşılığı" değil, geliştiricinin maksadının anlamsal (semantik) karşılığıdır.** Örneğin:
+
+- Bir kaydet eyleminin CSS ile süslenmiş sıradan bir `div` yerine gerçek bir `button` olarak tanımlanması, kör kullanıcıya onun etkinleştirilebilir bir eylem nesnesi olduğunu anlatır.
+- Bir onay kutusunun "işaretli" ya da "işaretli değil" biçiminde bildirilmesi, görsel bir kutucuğu betimlemekten ziyade ikili bir seçim durumunu aktarır.
+- Üstelik bu anlamsal bilgi yalnızca konuşmayla aktarılmak zorunda değildir; Braille çıktısı, işitsel simgeler (*earcon*) veya dokunsal geri bildirimler (örneğin Android'de tıklanabilir ve yalnızca okunabilir öğeler arasındaki titreşim şiddeti farkı ya da iOS VoiceOver'da eylemler rotoru bildirimleri) aynı niyeti farklı kanallardan iletebilir.
+
+Arayüz nesneleri doğadan kendiliğinden öğrendiğimiz nesneler olmadığından, kör kullanıcılar için bileşenlerin rollerini ve davranışlarını kapsayan sistematik bir **dijital okuryazarlık ve arayüz kültürü** şarttır. Ancak bu nesne mantığı bir kez kavrandığında, "dezavantajdan doğan bir avantaj" ortaya çıkar: Görme engelli kullanıcılar yazılımcı olmasalar bile geliştiricilerin tasarım niyetine çok daha yakın bir perspektif kazanır ve kullanıcı deneyimi (UX) sorunlarını çoğu zaman gören kullanıcılardan daha isabetli biçimde teşhis edebilirler.
+
+### 4. Ekran Okuyucuların Arayüz Yorumlama Felsefeleri: NVDA, JAWS ve VoiceOver
+
+Gören kullanıcılar bir ekranı tek bakışta bütüncül olarak algılarken, ekran okuyucu kullanıcılarının etkileşimi tek boyutlu ve doğrusal (*etki–tepki–etki–tepki*) bir akışta ilerler. Bu nedenle yalnızca işletim sisteminin standart klavye gezintisine (`Tab`, `Shift+Tab`, temel kısayollar) bağlı kalmak arayüzü kavramaya yetmez. Konuşmacılar, son 20–25 yılda hem küresel ölçekte hem de özellikle Türkiye'de kör kullanıcıların **öğe ve nesne farkındalığının budandığına** dikkat çekiyor; bu durumun bireysel bir eksiklikten öte, eğitim müfredatı eksikliği ve ekran okuyucu tasarım tercihlerinden beslenen tarihsel bir sorun olduğunu vurguluyor.
+
+Her ekran okuyucu, erişilebilirlik ağacındaki arayüz nesnelerini kullanıcıya kendi felsefesi doğrultusunda yorumlayarak sunar:
+
+- **NVDA (Nesne Dolaşımı ve İnceleme İmleci):** Arayüzü ebeveyn–çocuk (*parent–child*) hiyerarşisi içinde, erişilebilirlik ağacındaki saf ve yalın hâliyle kullanıcıya aktarır. Bir geçiş düğmesini sıradan bir düğmeye indirgemeden rolünü ve durumunu açıkça verir; inceleme imleciyle nesnenin içeriğini derinlemesine inceleme imkânı tanır.
+- **JAWS (JAWS İmleci ve Dokunmatik İmleç / Touch Cursor):** Tarihsel olarak ofis ve iş yazılımlarına odaklandığı için metin işleme, gelişmiş ayrıntı düzeyi ayarları (*Speech and Sound Schemes*) ve akıcı duyuru optimizasyonlarında güçlüdür. Ancak eski JAWS imlecinin yerini büyük ölçüde alan *Touch Cursor*, mobil deneyime benzeyen daha düzleştirilmiş (*flat*) bir görünüm sunar; varsayılan gezintide nesne hiyerarşisini NVDA kadar doğal yansıtmaz ve bazı kontrol rollerini sadeleştirir.
+- **VoiceOver:** Nesneleri ekrandaki **konum ve gruplama** üzerinden temsil eder. Kullanıcı kenar çubuğu veya araç çubuğu gibi nesne gruplarının içine girip çıkarak etkileşim sağlar.
+
+Bu farklılıkları bilmek, kullanıcının ekran okuyucudan gelen çıktıyı pasif biçimde dinlemek yerine arayüzün arka planındaki yapıyı bilinçli biçimde çözümlemesini sağlar.
+
+### 5. Dokunmatik Ekranlarla Konumsal Haritalandırma ve Çok Kanallı Gelecek
+
+Dokunmatik ekranlar —özellikle akıllı telefonlar ve iPad ya da Android tabletler gibi geniş ekranlı cihazlar— klavye navigasyonunda bulunmayan yeni bir yetenek katmanı eklemiştir: **Konumsal farkındalık ve zihinsel haritalandırma.** Yalnızca süpürme (*swipe*) hareketlerine hapsolmak yerine parmağı ekran üzerinde gezdirerek öğelerin yerini öğrenen kullanıcılar, zamanla iki boyutlu bir tasarım haritası oluşturup istedikleri kontrole tek dokunuşla ulaşabilir.
+
+Bu süreçte modern mobil arayüzlerin ortak tasarım kültürü de önemli bir rehber işlevi görür: Sekme çubuklarının genellikle ekranın altında yer alması, ortadaki sekmenin sıklıkla içerik oluşturma veya ana menü görevi üstlenmesi, yeni kayıt ya da mesaj eklemek için sağ altta yüzen bir artı düğmesinin konumlanması ve geniş tablet ekranlarında yan menü (*sidebar*) ya da bölünmüş ekranla aynı anda iki uygulamayla (örneğin bir yanda video, diğer yanda e-posta) çalışılabilmesi bu konumsal deneyimi güçlendirir.
+
+Bölümün kapanışında Bora ve Mustafa, ekran okuyucunun doğrusal yapısının yarattığı bilişsel yükü aşabilecek **çok kanallı ve dokunsal gelecek senaryoları** üzerine düşünüyor:
+
+- **Çıktı kanallarının dağıtılması:** Konuşma, işitsel simge (*earcon*) ve Braille'in yanına, bileğe takılan bir bant veya saat aracılığıyla ritmik titreşim ya da hafif dokunsal vuruşlarla kontrol durumlarının (örneğin bir onay kutusunun işaretli olup olmadığının) sessizce iletilmesi.
+- **Dinamik dokunsal ve giyilebilir Braille yüzeyler:** Ekranın üzerine takılabilen koruyucu katmanlar veya parmak uçlarına geri bildirim veren yüzeyler sayesinde düğmelerin, simgelerin ve Braille etiketlerin fiziksel olarak kabarıp hissedilebilmesi, hatta doğrudan basılarak etkinleştirilebilmesi.
+- **Katlanabilir ekranlarda niteleyici yüzeyler (*modifier touch*):** Katlanabilir cihazlarda ekranın bir yarısının tıpkı NVDA, JAWS veya VO tuşu gibi niteleyici (*modifier*) görev üstlenirken, diğer yarısında kaydırıcıların veya kontrollerin çoklu dokunuşla hassas biçimde yönetilmesi.
+
+Tüm bu fikirlerin ortak paydası açıktır: Ekran okuyucuyu tek bir konuşma kanalına sıkıştırmaktan çıkarıp girdi ve çıktı boyutlarını çeşitlendirmek.
+
+## Bölümden Kritik Notlar
+
+- **İnceleme İmlecinin Üç Katmanı:** Kavram; genel dijital takip çizgisini, ekran okuyucuların mantıksal özel imleçlerini ve NVDA'nın nesneleri sistem imlecini oynatmadan ayrıntılı incelemeye yarayan *Review Cursor* aracını simgeler.
+- **Soyutlama Bir İhtiyaç Katmanlamasıdır:** 0 ve 1 yalnızca elektriksel donanım katmanının kısıtıdır; tıpkı düşük ve yüksek seviyeli programlama dilleri gibi, komut satırı ve grafik arayüzler de farklı bağlamlara cevap veren soyutlama araçlarıdır.
+- **Görselin Çevirisi Değil, Niyetin Anlamı:** Ekran okuyucu çıktısı arayüzün görsel görünümünü sese dönüştürmez; geliştiricinin o bileşenle kurduğu işlev ve anlam haritasını (rol, etiket, durum, açıklama) ses, Braille veya titreşim yoluyla aktarır.
+- **Nesne Koleksiyonu Bilinci:** Düğme, onay kutusu, radyo düğmesi, araç çubuğu ve durum çubuğu gibi bileşenlerin nitelik ve yeteneklerini tanımak, kör kullanıcıya geliştiricilerle aynı dili konuşma ve UX sorunlarını erken fark etme gücü kazandırır.
+- **Ekran Okuyucu Felsefeleri Farklıdır:** NVDA ebeveyn–çocuk nesne hiyerarşisini yalın biçimde sunar; JAWS metin/duyuru optimizasyonuna odaklanırken *Touch Cursor* ile düzleştirilmiş bir görünüm verir; VoiceOver ise konum ve gruplama mantığıyla çalışır.
+- **Süpürmenin Ötesinde Dokunmatik Kullanım:** Ekranı yalnızca tek tek süpürerek gezmek yerine konumsal haritalandırma yapmak ve ortak mobil arayüz kalıplarını tanımak, etkileşim hızını ve mekânsal farkındalığı belirgin biçimde artırır.
+- **Lineerliği Aşmanın Yolu Çok Kanallılıktır:** Arayüz bilgisini yalnızca konuşma kanalına yığmak yerine işitsel simgeler, Braille ve gelecekte dokunsal/giyilebilir geri bildirimlerle dağıtmak bilişsel yorgunluğu azaltma potansiyeli taşır.
+
+## Sonuç
+
+*İnceleme İmleci*'nin bu bölümü, "arayüz" kavramını günlük alışkanlıkların dışına çıkarıp soyutlama, nesne hiyerarşisi ve anlamsal etkileşim çerçevesine oturtuyor. Grafik arayüzlerle sağlıklı bir ilişki kurmanın yolu, görsel metaforları ezberlemekten değil; bileşenlerin rollerini, hiyerarşik yapılarını ve kullandığımız ekran okuyucunun bu yapıyı nasıl yorumladığını bilinçli biçimde kavramaktan geçiyor.
+
+Bir sonraki adım olarak, bilgisayarınızda sık kullandığınız bir uygulamada yalnızca `Tab` ile gezmek yerine ekran okuyucunuzun nesne dolaşımı ve inceleme imleci komutlarıyla pencerenin ebeveyn–çocuk yapısını keşfetmeyi deneyebilirsiniz. Mobil cihazınızda ise her gün açtığınız bir uygulamayı bir kez parmağınızı ekranda gezdirerek konumsal olarak haritalandırın ve bu farkındalığın kullanım hızınızı nasıl etkilediğini gözlemleyerek deneyimlerinizi tartışmaya taşıyın.

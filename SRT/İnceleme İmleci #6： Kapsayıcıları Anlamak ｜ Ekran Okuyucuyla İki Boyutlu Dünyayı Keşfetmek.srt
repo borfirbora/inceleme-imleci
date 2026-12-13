@@ -1,0 +1,8995 @@
+1
+00:00:09,550 --> 00:00:11,330
+Önceki bölümde yaşananlar.
+
+2
+00:00:39,550 --> 00:00:48,890
+Bir şey söyleyeceğim. Bunun öğe farkındalığından ziyade etkileşim transformasyonu olduğunu düşünüyorum.
+
+3
+00:00:48,890 --> 00:00:51,270
+Çünkü neden öyle düşündüğümü söyleyeceğim sana.
+
+4
+00:00:51,270 --> 00:01:02,590
+Ben şimdi tutup mesela Mac OS'te desem ki ben öğe eylemlerine kontrol artı trackpad ile sağa çekme hareketi var ya yukarı aşağı çekme hareketi.
+
+5
+00:01:02,590 --> 00:01:05,590
+Sağa çekmeyi atadım. Sana o etkileşimi yaratmış oldum işte.
+
+6
+00:01:05,590 --> 00:01:10,130
+Sonuçta çiftli de aynı şey. Sadece yurda hareketini değiştirdim aynı deneyimi elde ettim.
+
+7
+00:01:10,130 --> 00:01:11,470
+E arayüz farkındalığı?
+
+8
+00:01:11,470 --> 00:01:14,510
+Ama Bora bir şey söyleyeceğim. Farkındayım ama bak.
+
+9
+00:01:14,510 --> 00:01:19,670
+Ben Android'çiyim abi. Ben mobil uygulama geliştirici. Biz onu sizin için yalıtıyoruz.
+
+10
+00:01:19,670 --> 00:01:20,590
+Bak Bora.
+
+11
+00:01:20,590 --> 00:01:22,750
+Normalde bak. Bak şimdi dalacağım sana.
+
+12
+00:01:22,750 --> 00:01:25,050
+Sen de trackpad olarak bakıyorsun meseleye.
+
+13
+00:01:25,050 --> 00:01:27,590
+Ben ekran okuyucuyla gezinme deneyimi olarak bahsediyorum.
+
+14
+00:01:27,590 --> 00:01:33,590
+Yani sen bir e-postanın içerisine woa shift aşağı okla odaklanıp onun düzenine sil düğmesini görüyor musun kardeşim?
+
+15
+00:01:33,590 --> 00:01:35,750
+Yani gruplanmış bir öyse görüyorsun evet.
+
+16
+00:01:35,750 --> 00:01:36,750
+Eylemini görüyor musun?
+
+17
+00:01:36,750 --> 00:01:40,250
+Eylemleri öyle gruplanmış odaklanamazsın hayır.
+
+18
+00:01:40,250 --> 00:01:44,710
+Ay işte bak normalde ekranda var onlar. Bunu öğren haftaya. Kaotik bitiriyoruz bu hafta.
+
+19
+00:01:44,710 --> 00:01:48,170
+Evet biz bunu kaotik bitiriyoruz. Öbür hafta böyle bir anlatmadık.
+
+20
+00:01:48,170 --> 00:01:52,470
+Bazen şansımızın yaver gittiğini düşünüyorum bana.
+
+21
+00:01:52,470 --> 00:02:05,510
+Merhabalar değerli baba programlar kanalı takipçileri inceleme imleci serisinin yepyeni bölümüyle Mustafa abinin tabiriyle yepis yeni bölümüyle hoş geldiniz.
+
+22
+00:02:05,510 --> 00:02:06,470
+Mustafa abi hoş geldin.
+
+23
+00:02:06,470 --> 00:02:08,470
+Hoş bulduk bana teşekkür ederim.
+
+24
+00:02:08,470 --> 00:02:13,510
+Gülme gülme çok kötü bir yerde kaldık. Yani sen bittin Mustafa abi.
+
+25
+00:02:14,470 --> 00:02:18,630
+Evet biz geçen yayının sonunda şeyin eylemlerin iOS şey özür dilerim.
+
+26
+00:02:18,630 --> 00:02:26,470
+Maple ekosistemindeki eylemler fikrinin arayüzdeki bir etkileşim yalıtıklığı mı yoksa öyle yalıtıklığı mı olduğunda uzlaşamamıştık.
+
+27
+00:02:26,470 --> 00:02:29,310
+Yayının da sonuna denk geldiği için kötü kapalmıştım.
+
+28
+00:02:29,310 --> 00:02:32,630
+Kaldı. Kavgamı edemedim mi ben? Ben tamamlayamadım.
+
+29
+00:02:32,630 --> 00:02:33,070
+Evet.
+
+30
+00:02:33,070 --> 00:02:34,190
+Ben gerginim yani şu anda.
+
+31
+00:02:34,190 --> 00:02:41,150
+Evet evet. Biz de hatta bunu o kadar ciddiye aldık ki biz bunu daha sonra konuşmadık bile morayla yani.
+
+32
+00:02:41,150 --> 00:02:48,070
+Evet aslında konuşacak gibi olduk. Dedik ki hiç bunu tartışmayalım argümanlarımızı bir hafta sonraki kayıda saklayalım dedik.
+
+33
+00:02:48,070 --> 00:02:49,190
+Ve şu anda o kayıt.
+
+34
+00:02:49,190 --> 00:02:58,510
+Ya çünkü şöyle şöyle yani normalde mesela yayından önce bunları konuşalım diye konuştuğumuz konuların içinde bu çatışma olsaydı evet orada çözebilirdik.
+
+35
+00:02:58,510 --> 00:03:05,750
+Takvim yaparken ama doğal şeyinde oluşunca bir dur bakalım nereye gidecek diye merak ettiğimiz için biz öyle bıraktık yani burada devam edeceğiz.
+
+36
+00:03:05,750 --> 00:03:16,630
+Hatta zaten biliyorsunuz başını dinlediniz biz bu yayının özetinde ben montajını yaparken bu yeni yayının özetinden ziyade geçmiş yayının son bölümünü koydum.
+
+37
+00:03:16,630 --> 00:03:22,710
+Oradaki argümanlardan kesitler vererek koydum ve bu tartışmanın da düzgün bir şekilde devam etmesini istiyoruz.
+
+38
+00:03:22,710 --> 00:03:24,830
+Artık gargara'ya bırakalım Mustafa abi gel.
+
+39
+00:03:24,830 --> 00:03:27,630
+Evet şimdi en son şeyi tekrar hatırlayalım.
+
+40
+00:03:27,630 --> 00:03:34,870
+Şimdi iOS özellikle Apple ekosisteminde macOS konuşuyoruz aslında genel olarak ama aslında Android'de de iOS'de de var.
+
+41
+00:03:34,870 --> 00:03:49,630
+Temelde ne Boronu geçerli açıkladı dedi ki burada biz aslında bir liste yazıyoruz bir string var burada bir dümdüz bir metin listesi var ve o metin listesi action listi aslında o ve onlar uygulamaların fonksiyonlarını doğrudan uygulama kontrolücüsü ile konuşarak çağırıyorlar.
+
+42
+00:03:49,630 --> 00:03:56,870
+Yani kullanıcı normalde gören kullanıcının etkileşimi dışındaki bir şeyi biz aslında olmayan bir listeyi çağırıyoruz.
+
+43
+00:03:56,870 --> 00:04:04,110
+Eylemler listesi ile dedi Bora ki bu zaten böyle bu arada yani o kısmında bir tartışma yok zaten.
+
+44
+00:04:04,110 --> 00:04:13,350
+Ama biz nerede uzlaşamadık dedik ki evet burada bir yalıtık var ama bu öğe yalıtığı mı yoksa etkileşim farkından doğan mecburi bir yalıtıklık mı?
+
+45
+00:04:13,350 --> 00:04:16,350
+Çünkü niye mecburi bir yalıtıklık çünkü olabilme ihtimali vardı.
+
+46
+00:04:16,350 --> 00:04:25,350
+Çünkü öğeyi mesela sağına ya da sola hafif hafif çektiği zaman belirlen butonlar daha zor bir etkileşim yarattığı için de oradan o etkileşimi bir listeye paketlemiş.
+
+47
+00:04:25,350 --> 00:04:28,190
+Bir action listesine paketlemiş kolaylaştırmış bizim için.
+
+48
+00:04:28,290 --> 00:04:31,890
+Buraya kadar herhalde bir problemimiz yoktu geçen yayında diye hatırlıyorum ara.
+
+49
+00:04:31,950 --> 00:04:35,930
+Evet bizim problemimiz aslında şuydu biz seninle şurada anlaşamadık.
+
+50
+00:04:35,930 --> 00:04:42,190
+Sen bunun öğe yalıtık yani öğenin komponentin kendisinden kaynaklanan bir özellik olduğunu söyledin.
+
+51
+00:04:42,210 --> 00:04:42,410
+Evet.
+
+52
+00:04:42,510 --> 00:04:46,570
+Ben de dedim ki hayır öğenin kendisinden kaynaklanan bir özellik değil.
+
+53
+00:04:46,570 --> 00:05:01,670
+Bu ekran okuyucuların ekran karmaşıklığını azaltması ve dokunmatik arayüzlerde özellikle süpürme hareketiyle yapılabilecek işlem sayısını kısıtlayıp etkileşimi daha hızlı hale getirebilmek için yapılan bir erişilebilirlik geliştirmesi olduğunu savunuyor.
+
+54
+00:05:01,670 --> 00:05:08,770
+Evet bu bir pakettir ki aslında bir paket yani action bir tür eylem paketi veriyor yani normalde kullanımda olmayan bir eylem paketi veriyor.
+
+55
+00:05:08,770 --> 00:05:23,570
+Aslında kullanımda olmayan değil normalde kullanımda olan ama ekran elemanlarını öğeleri kalabalıklaştırma ihtimali olduğu için öğeleri gizleyip seni farklı bir kullanım tekniğini iten bir erişilebilirlik geliştirmesi olduğunu söylüyor.
+
+56
+00:05:23,570 --> 00:05:31,730
+Tamam sonuçta iki tarafta siliyor onda bir şey yok işte siliyor kaydediyor ne bileyim yeniden adlandırıyor düzenliyor ama şeyi farklı modeli farklı ve etkileşimin öğeleri farklı.
+
+57
+00:05:31,730 --> 00:05:46,750
+Çünkü şeyde mesela yani düşün ki bir butonu çekiyorsun sağa doğru ya da sola doğru ve yandan ek butonlar fırlıyor mesela işte bir mail uygulamasından notlardan gibi mesela işte sil kaydet yeniden adlandırır ne bileyim arşivle çok kutusuna gönder.
+
+58
+00:05:46,750 --> 00:05:54,170
+Şimdi bu eylemlerde hazır bir şekilde önümüze konuyor normalde macOS eylemlerinde ve Android tedavi sitede bunun problemi.
+
+59
+00:05:54,190 --> 00:06:00,510
+Android Apple'daki aslında bunu geliştiren Apple bu arada bu mantığı getiren bunun ARGE çalışmasını yapan Apple.
+
+60
+00:06:00,510 --> 00:06:02,830
+Android tarafı da bu kolaylığı istiyor.
+
+61
+00:06:02,910 --> 00:06:05,430
+Bir şey söyleyeceğim esnamalı değil mi Android'de çok daha mı?
+
+62
+00:06:05,430 --> 00:06:08,010
+Hayır Apple'da yıllar önce gelen bir şey.
+
+63
+00:06:08,110 --> 00:06:17,190
+Mac'i ben şimdi Mac'i söylemiyorum ama tamam ben Apple işte iOS ne zamandır kullandığımdan beri işte 12 yıl oldu 12 yıldır var ama Android'e daha mı sonra geldi onu soruyorum.
+
+64
+00:06:17,350 --> 00:06:20,770
+Android'e geleli abi belki 3 ya da 4 senedir.
+
+65
+00:06:20,790 --> 00:06:21,810
+Ben onu bilmiyordum tamam.
+
+66
+00:06:21,930 --> 00:06:29,650
+O da aslında Talkback'e gelişini konuşacak olursak bu yeniliğin daha da kısa bir süre belki 2 sene belki 3 senedir.
+
+67
+00:06:29,650 --> 00:06:32,530
+Jshu tarafında böyle bir yenilik getirildi.
+
+68
+00:06:32,650 --> 00:06:37,730
+Yani eylemler mantığı Android tarafına açık kaynak kod ekranı okuyucularla gelmiş bir şey.
+
+69
+00:06:37,910 --> 00:06:39,650
+Sonradan Talkback bunu yerleştirdi.
+
+70
+00:06:40,510 --> 00:06:50,230
+Hatta Android tarafında diğer uygulamaların bunu benimsemesi için Google'ın geliştirici konferansında bununla ilgili yanlış hatırlamıyorsa bir çağrı yaptığını hatırlıyorum.
+
+71
+00:06:50,230 --> 00:06:57,690
+Yani uygulamalarınıza evet has action propertiesini güncelleyerek bunu getirin dediler.
+
+72
+00:06:57,930 --> 00:07:00,490
+Yani uygulamalara bunu entegre edin dediler.
+
+73
+00:07:00,930 --> 00:07:04,210
+Şimdi neden bu erişilebilirlik geliştirmesi biliyor musun abi?
+
+74
+00:07:04,330 --> 00:07:06,330
+Bunun iki tane önemli sebebi var.
+
+75
+00:07:06,450 --> 00:07:11,230
+Birincisi senle anlaşamadığımız hani sen diyorsun öğenin özelliği ben diyorum geliştirme özelliği.
+
+76
+00:07:11,230 --> 00:07:12,770
+Evet ben söyleyeceğim bunu zaten okusun.
+
+77
+00:07:12,850 --> 00:07:17,790
+Şimdi bunun geliştirme özelliği olmasının iki tane temel nedeni var.
+
+78
+00:07:18,090 --> 00:07:23,730
+Birinci neden bu has action özelliğinin her türlü komponente uygulanabilir olması.
+
+79
+00:07:23,850 --> 00:07:24,130
+Tamam mı?
+
+80
+00:07:24,170 --> 00:07:32,110
+Yani sen yukarıdaki o geri düğmesine bile eylemler var atayıp bir ekran mı iki ekran mı geriye gideceğini aslında ekran okuyucuya sağlayabiliyorsun.
+
+81
+00:07:32,110 --> 00:07:33,790
+Ben bunu bu hafta içi denedim.
+
+82
+00:07:34,150 --> 00:07:39,050
+Kendim React Native ile mobil uygulama geliştirme altyapısında bunu denedim.
+
+83
+00:07:39,090 --> 00:07:42,210
+Çünkü React Native'de bunu bir property ile belirleyebiliyorsun.
+
+84
+00:07:42,310 --> 00:07:44,330
+Bir liste veriyorsun, bir fonksiyon döndürüyorsun.
+
+85
+00:07:44,530 --> 00:07:49,070
+Kişi hangi eylemi seçerse ona göre bir if koşulu ile sen ilgili fonksiyonunu çağırıyorsun.
+
+86
+00:07:49,210 --> 00:07:50,870
+Ben bunu geri düğmesine koydum.
+
+87
+00:07:50,970 --> 00:07:53,430
+Hatta hani zaman kaydırıcı var ya playerlarda.
+
+88
+00:07:53,430 --> 00:08:03,870
+Bu zaman kaydırıcıların zaman kaydırmak yerine eylemlerden 5 saniye 10 saniyesi çift tıklaya çift tıklaya 5'er ya da 10'ar saniye kaydırma yeteneği kazandırabildim.
+
+89
+00:08:04,310 --> 00:08:09,290
+Normalde atıyorum bir YouTube player'da hani 20 saniye ileri 20 saniye geri sar butonları olur.
+
+90
+00:08:09,430 --> 00:08:13,650
+Sen sağ üstteki ayarlardan o ileri geri sarma saniyesini arttırıp azaltabilirsin aslında.
+
+91
+00:08:13,830 --> 00:08:14,230
+Evet tamam.
+
+92
+00:08:14,390 --> 00:08:15,290
+Ama ben ne yaptım?
+
+93
+00:08:15,370 --> 00:08:16,850
+Bütün bu butonları yok saydım.
+
+94
+00:08:16,990 --> 00:08:18,990
+Kaydırma çubuğuna eylemler verdim.
+
+95
+00:08:18,990 --> 00:08:24,750
+Ve o eylemlerden atıyorum 10 saniye geri, 20 saniye geri, 10 saniye ileri, 20 saniye ileri diye eylemler koydum.
+
+96
+00:08:24,810 --> 00:08:33,890
+Hangisine çift tıklarsa kaydırıcının o anki durumundan tıkladığın değer kadar ileri ya da geri saydırma özelliğini ben bayağı bildiğin kaydırıcıya,
+
+97
+00:08:33,950 --> 00:08:39,310
+işte geri düğmesine kaç sayfa geri çekecekse o kadar geri çekme özelliğini ekleyebildim.
+
+98
+00:08:39,410 --> 00:08:42,230
+Aslında bu düğmelerin kendisinde olan bir özellik değil.
+
+99
+00:08:42,230 --> 00:08:50,370
+Tıpkı ARIA elemanları gibi, web sayfasındaki etiketler gibi bir dive bile bir buton özelliği kazandırmak gibi bu bir erişilebilirlik geliştirmesi.
+
+100
+00:08:50,630 --> 00:08:55,030
+İkinci sebebi bunun geliştirici dokümentasyonlarında da yer almış olması.
+
+101
+00:08:55,190 --> 00:09:00,670
+Yani bir düğmenin, bir işte atıyorum label'ın, bir liste elemanının, bir dokunmatik alanın,
+
+102
+00:09:00,770 --> 00:09:08,710
+touchable opacity dediğimiz dokunma katmanı alanının özelliklerinin hiçbirinde aslında bu element özelliği yok.
+
+103
+00:09:08,710 --> 00:09:19,370
+HasAction özelliği yok ama erişilebilirlik katmanında accessibility nokta deyip o erişilebilirliği manipüle ettiğimiz kullanımlarda sadece bunun özelliğinin olması.
+
+104
+00:09:19,690 --> 00:09:26,870
+Yani şu iki gördüğüm şey bana bunun erişilebilirlik geliştirmesi olduğunu gösteriyor çünkü kendi başlığı da böyle.
+
+105
+00:09:27,310 --> 00:09:31,270
+Yani erişilebilirlik dokümentasyonlarında yer alan bir şey bu.
+
+106
+00:09:31,270 --> 00:09:38,090
+React Native'in dokümentasyonlarına da bakarsan işte Google'ın Kotlin dokümentasyonlarına, Java dokümentasyonlarına,
+
+107
+00:09:38,210 --> 00:09:47,370
+Swift dokümentasyonlarına, iOS tarafında hala kullanılıyorsa Objective-C'ye de bakarsan bunun bu geliştirmenin erişilebilirlik kısmında yer aldığını görürsün.
+
+108
+00:09:47,390 --> 00:09:47,530
+Tamam.
+
+109
+00:09:47,650 --> 00:09:49,990
+Benim deneyimlerimde bunu gösteriyor zaten.
+
+110
+00:09:50,070 --> 00:09:53,570
+Yani kesinlikle bu erişilebilirlik desteği olarak getirilmiş.
+
+111
+00:09:53,690 --> 00:09:54,970
+Senin argümanların ne dökül?
+
+112
+00:09:54,970 --> 00:09:56,170
+Şimdi bu mevzu şu.
+
+113
+00:09:56,330 --> 00:10:01,930
+Bak aslında genelde şey önce iki argüman hakkında konuşayım.
+
+114
+00:10:02,710 --> 00:10:09,450
+Birincisi de yani aslında aynı şeyi görüp farklı bakıyoruz ama ikincisine biraz itiraz edeceğim Bora.
+
+115
+00:10:09,830 --> 00:10:11,890
+Şimdi bak birincisi içeriyle başlayalım.
+
+116
+00:10:12,030 --> 00:10:17,790
+Yani aslında dedin ki bunlar butonunun gerçekte bir properties değil yani ancak ben koyunca oluyor.
+
+117
+00:10:17,950 --> 00:10:19,970
+Bu eylemleri paketlediğimde oluyor.
+
+118
+00:10:19,970 --> 00:10:24,510
+Buna benzer bir şey böyle bir prototif macOS'e yaptırdım cloud code'ye.
+
+119
+00:10:25,750 --> 00:10:27,450
+Fakat şöyle bir şey var Bora.
+
+120
+00:10:27,950 --> 00:10:36,050
+Şimdi arayüz hakkında yani bizi arayüz hakkında konuşurken ya da normal biz konuşmasak bile arayüzü düşünürken nasıl düşünürüz?
+
+121
+00:10:36,130 --> 00:10:39,190
+Yani arayüz geliştirici kullanıcıya bir arayüz verir.
+
+122
+00:10:39,310 --> 00:10:42,190
+Kullanıcının yapabileceği şey arayüz kadardır değil mi Bora?
+
+123
+00:10:42,310 --> 00:10:43,670
+Yani biraz daha açıklamaya çalışayım.
+
+124
+00:10:43,790 --> 00:10:45,890
+Yani kullanıcının arayüzde ne görüyorsa odur.
+
+125
+00:10:45,970 --> 00:10:46,270
+Öyle değil mi?
+
+126
+00:10:46,390 --> 00:10:46,890
+Öyle canım.
+
+127
+00:10:46,890 --> 00:10:51,690
+Değil mi yani arayüz dediğin zaman ya zaten öbür türlü arayüz kullanmanın bir anlamı olmaz.
+
+128
+00:10:51,810 --> 00:10:55,910
+Yani ben sana bir şey paketleyeceğim bir şey hani abstraction konuştuk ya soyutlama.
+
+129
+00:10:56,030 --> 00:10:59,050
+Bir etkileşimi paketleyip soyutlayıp vereceğim ki sen onu kullanacaksın.
+
+130
+00:10:59,330 --> 00:11:00,770
+Sen arayüzde ne görüyorsan odur.
+
+131
+00:11:00,850 --> 00:11:02,510
+Aslında arkada acayip bir kod dönüyor.
+
+132
+00:11:03,110 --> 00:11:04,410
+Benim düşüncem şu.
+
+133
+00:11:04,910 --> 00:11:06,950
+Bunu macOS dışına genelleyemem.
+
+134
+00:11:06,950 --> 00:11:14,150
+Şimdi macOS'de erişebilirlikle normal düz kullanım aşırı derecede ayrılmış ya başlangıçta.
+
+135
+00:11:14,270 --> 00:11:15,410
+Onu geçen hafta söylemiştim.
+
+136
+00:11:15,510 --> 00:11:18,490
+Yani fikir olarak sıfırdan en başta ayırmışlar.
+
+137
+00:11:18,590 --> 00:11:23,730
+Dolayısıyla ben bakıyorum ki arayüz neyi bana deklare ediyorsa kompomentte onu ararım.
+
+138
+00:11:23,850 --> 00:11:25,890
+Aramalıyım diye deklare bakıyorum tamam mı?
+
+139
+00:11:25,890 --> 00:11:30,150
+Çünkü arayüzün deklarasyonunun beni yanıltmak üzere tasarlandığını düşünmek için
+
+140
+00:11:30,150 --> 00:11:32,650
+şimdi mesela seninle tartışacağız ya ikinci argümanını.
+
+141
+00:11:32,730 --> 00:11:35,230
+Ancak o ikinci argüman üzerinden onu ikna olabilirim.
+
+142
+00:11:35,290 --> 00:11:41,130
+Çünkü arayüz beni yanıltmak için değil kendisini göstermek için deklare diye düşünürüm.
+
+143
+00:11:41,230 --> 00:11:44,310
+Şundan mesela voiceover açıkken eylemler var ya.
+
+144
+00:11:44,650 --> 00:11:49,010
+Voiceover açıkken eylemlere bastığın zaman o eylem listesini çünkü sanal bir liste o.
+
+145
+00:11:49,350 --> 00:11:50,830
+Gerçekten de sanal bir liste yani.
+
+146
+00:11:51,170 --> 00:11:52,390
+Orada bir çatışma yok.
+
+147
+00:11:52,630 --> 00:11:53,930
+O sanal listeyi gören de görüyor.
+
+148
+00:11:53,930 --> 00:11:57,150
+Yani eylemler yaptığın zaman voiceover açıkken tabi.
+
+149
+00:11:57,230 --> 00:12:03,910
+O listenin altındaki metinleri işte sil paylaş işte listeyi iğnele ne bileyim bilgileri göster ayrıntıları yoksa ne varsa.
+
+150
+00:12:04,090 --> 00:12:05,230
+Orada onu görende görüyor.
+
+151
+00:12:05,330 --> 00:12:09,410
+Yani etkileşim voiceover açık olduğu sürece hakikaten öyle yani.
+
+152
+00:12:09,510 --> 00:12:13,630
+Çünkü dokunuyorsun ya aşağı çekiyorsun gerçekten de o eylemler açılıyor.
+
+153
+00:12:13,750 --> 00:12:18,010
+Yukarı çekiyorsun şey yani action listeki öğelerde geziyorsun.
+
+154
+00:12:18,190 --> 00:12:20,470
+Ve en önemlisi görsel olarak da o ekranda görünüyor.
+
+155
+00:12:20,570 --> 00:12:23,170
+Yani eylem listesi görsel olarak da o ekranda görünüyor.
+
+156
+00:12:23,170 --> 00:12:32,810
+Daha kötüsü voiceover'da itip çekerek yani o eylemlerin normalde yani görenlerin gördüğü arayüzdeki etkileşimini çağıramıyor.
+
+157
+00:12:32,890 --> 00:12:36,470
+Çok denedim notlarda da mailde de anımsatıcılarda da çağıramadım.
+
+158
+00:12:36,590 --> 00:12:40,450
+Ama görenler aynı şekilde voiceover açıkken benim eylemlerimi görüyorlar bu arada.
+
+159
+00:12:40,510 --> 00:12:43,290
+Bak aslında kendi tuzağına düştün abi farkındasın değil mi şu an?
+
+160
+00:12:43,290 --> 00:12:49,370
+Biliyorum ama bunun işte bu yalıtıklığın bir arayüz yalıtıklığı olduğunu gösteren bir şey benim için bu.
+
+161
+00:12:49,390 --> 00:12:50,090
+Aslında değil.
+
+162
+00:12:50,190 --> 00:12:51,030
+Bak bir bitireyim bu.
+
+163
+00:12:51,050 --> 00:12:51,610
+Neden değil?
+
+164
+00:12:51,770 --> 00:12:55,230
+Bir bitireyim ondan sonra ondan sonra çünkü toplayabilmem lazım o yüzden.
+
+165
+00:12:55,410 --> 00:12:56,690
+Hani tam olarak seni dinlemem için.
+
+166
+00:12:56,950 --> 00:12:57,970
+Hadi izin verdim topla.
+
+167
+00:12:57,970 --> 00:13:02,430
+Şimdi yani bizim eylemleri normalde niye tasarlandığımı zaten biliyoruz.
+
+168
+00:13:02,470 --> 00:13:04,870
+Onda bir şey yok yani bunda bir kolaylık var gerçekten de.
+
+169
+00:13:04,950 --> 00:13:06,230
+Ama daha önemli bir şey var bu arada.
+
+170
+00:13:06,530 --> 00:13:07,470
+Eylem neye uygulanıyor?
+
+171
+00:13:07,590 --> 00:13:08,350
+İki şeye uygulanıyor.
+
+172
+00:13:08,450 --> 00:13:12,710
+Birisi bir tablo hücresine yani hani bir tablo hücresine bir öğeyi konumlandırıyorsa macOS.
+
+173
+00:13:12,850 --> 00:13:16,830
+Bir listedeki bir liste öğesine bazen de butonlara evet butonlara da eylem uygulanıyor.
+
+174
+00:13:16,830 --> 00:13:22,130
+Mesela normalde bir butona wo komut boşlukla eylemlerini açarsan pressed eylemini görürsün.
+
+175
+00:13:22,190 --> 00:13:25,050
+Show menü varsa menüsü varsa show menüyü görürsün.
+
+176
+00:13:25,110 --> 00:13:26,690
+Bak orada bile normalde bir eylem var.
+
+177
+00:13:26,750 --> 00:13:28,770
+Pressed eylemini taklit ediyor.
+
+178
+00:13:28,890 --> 00:13:45,250
+Şimdi bir voiceover kullanıcısının pratikte bir tablo hücresine eylem uyguladığında bunun eylemin doğası gereği yani has action'ın doğası gereği bir başka interaksiyonun etkileşimin eylem paketlemesi olduğunu bilmesi beklenir bu arada.
+
+179
+00:13:45,250 --> 00:13:49,430
+Biz bilmiyoruz genelde Windows'tan geçildiği için ama ilçesi olarak böyle düşünüyorum.
+
+180
+00:13:49,550 --> 00:13:49,730
+Neden?
+
+181
+00:13:49,870 --> 00:13:53,950
+Bak bunu da örnekleyeyim şey vardı eski farklı düşün podcast diye bir podcast vardı.
+
+182
+00:13:54,110 --> 00:13:58,310
+Şimdi var da orada Seyfettin soy ismini unuttum bir tane geliştirici var tamam mı?
+
+183
+00:13:58,530 --> 00:14:05,010
+İlginç bir laf etti dedi ki mesela iki geliştirici iOS'e işte macOS'e uygulamayı geliştiren iki geliştiriciyi ele al dedi.
+
+184
+00:14:05,210 --> 00:14:14,370
+Çocukluğunda Mac görmüş bir geliştiriciyle çocukluğunda Mac görmemiş okul zamanında işte cihazı almış o ekosisteme girmiş birinin tasarım dili bile farklı oluyor dedi.
+
+185
+00:14:14,370 --> 00:14:20,030
+Yani o eski estetik Mac tasarım dilini çocukluğundan beri o Mac'e sahip olan adam çok daha iyi anlayabiliyor dedi.
+
+186
+00:14:20,110 --> 00:14:22,250
+Bu mesela çok ilginç.
+
+187
+00:14:22,370 --> 00:14:29,510
+Şimdi bizim için de mesela makket şimdi etkileşime niye biz etkileşime giriyoruz diye şikayet eden kullanıcıları düşün mesela macOS'te.
+
+188
+00:14:29,510 --> 00:14:40,170
+Oradaki o tablonun niye tabloların düşe ve yatay olarak hücre hücre bölündüğünü niye sağdaki ve soldaki iki alanın ayrıcıyla bölündüğünü adam tasavvur etmekte zorlanıyor.
+
+189
+00:14:40,270 --> 00:14:45,190
+Ya da ne bileyim kenar çubuğunun araç çubuğunun niye Mac'te çok olduğunu fazla yoğun şekilde kullanıldığını.
+
+190
+00:14:45,190 --> 00:14:55,070
+Ama eğer bilse ki bunu yani eğer bir action bir tabloda bir action varsa demek ki ya bunu ya kenara çekecek buton çıkacaktı da bunun paketi ya da ne bileyim buna benzer bir şey.
+
+191
+00:14:55,190 --> 00:14:59,930
+Yani zaten eylemin bir paket olduğunu bildiğinde bu yalıtıklık hissi o çok ortadan kalkmış oluyor.
+
+192
+00:14:59,930 --> 00:15:10,950
+Temelde mesela biz bu şeyleri bilmiyoruz yani genel olarak bu yani Mac'teki raconu yani jargonu erişilebilirlik jargonunu ara yüz jargonunu araç çubuğu niye araç çubuğunun içine giriyoruz kardeşim.
+
+193
+00:15:11,110 --> 00:15:15,630
+Yani araç çubuğunun butonlarını böyle dümdüz flat sıralasana niye araç çubuğuyla etkileşimde bulunuyoruz.
+
+194
+00:15:15,690 --> 00:15:21,970
+Halbuki o kadar güzel yapmış ki araç çubuğunun içinde mesela anımsatıcılarda notlarda falan öğeleri sıralayabiliyorsun.
+
+195
+00:15:22,090 --> 00:15:26,430
+Mesela atıyorum işte yeni not en baştaysa sen onu gidip çubuğun en sonunu atabiliyorsun.
+
+196
+00:15:26,430 --> 00:15:30,870
+O da eylemlerde büyük ihtimalle onu kenardan yine görsel bir çekme itme şeysi var.
+
+197
+00:15:31,490 --> 00:15:33,150
+Onu eylemde paketlemiş.
+
+198
+00:15:33,450 --> 00:15:36,650
+Bir de şu var geçiş noktaları diye bir şey var Bora Mac'te.
+
+199
+00:15:36,790 --> 00:15:42,450
+Yani mesela bir kontrolün hani gruplanmış iç içe böyle kontroller bir ara yüzde toplanıyor ya bir koleksiyon oluşturuyor.
+
+200
+00:15:42,570 --> 00:15:48,990
+Sen doğrudan bir kontrole herhangi bir grubun içindeki herhangi bir elemente geçiş noktası atayabiliyorsun birden ona kadar.
+
+201
+00:15:49,130 --> 00:15:51,090
+Diyorsun ki buna basınca doğrudan buraya git.
+
+202
+00:15:51,170 --> 00:15:53,850
+Yetmez diyorsun ki buradaki dinamik değişiklikleri izle.
+
+203
+00:15:53,850 --> 00:15:56,770
+Yani hani bir metin değişti mi işte yani içeriği değişiyorsa.
+
+204
+00:15:56,870 --> 00:15:59,650
+Bu şey gibi JAWS'da Frameweaver diye bir şey araç var ya.
+
+205
+00:16:00,110 --> 00:16:01,530
+Nevada'da bunun eklentisi var abi.
+
+206
+00:16:01,590 --> 00:16:04,690
+Nevada Shift W ile koyduğun yeri takip edebiliyorsun.
+
+207
+00:16:04,810 --> 00:16:07,270
+Aynen bak eminim mutlaka eminimde de bir eklentisi vardır aynen.
+
+208
+00:16:07,390 --> 00:16:11,670
+Yani orayı takip eden o pencere noktasını oraya böyle işaret koyup direkt buraya zıplayan.
+
+209
+00:16:11,750 --> 00:16:15,170
+Şimdi VoiceOver'da da bu daha tabii yani şey pratik yapmışlar.
+
+210
+00:16:15,270 --> 00:16:17,650
+Hani kullanıcı çok piksellerle onunla bununla uğraşmasın.
+
+211
+00:16:17,650 --> 00:16:21,350
+Hani çerçevenin üstü altı yanı köşelerini tasavvur etmekle uğraşmasın.
+
+212
+00:16:21,670 --> 00:16:23,070
+Direkt kontrole düşsün diye.
+
+213
+00:16:23,210 --> 00:16:24,530
+Onu da neye göre yapabilmişler?
+
+214
+00:16:24,610 --> 00:16:28,450
+İşte hani erişi, örülük, ağacı başlangıçta dedik ya şeyden tamamen yalıtık tasarlanıyor.
+
+215
+00:16:28,550 --> 00:16:29,030
+En başta.
+
+216
+00:16:30,010 --> 00:16:31,290
+Yani düz ara yüzden.
+
+217
+00:16:32,070 --> 00:16:35,150
+Gruplarıyla birlikte öyle yalıtık tasarladığı için.
+
+218
+00:16:35,670 --> 00:16:36,870
+Düğüm sırasını alıyor.
+
+219
+00:16:36,870 --> 00:16:37,830
+Evet aynen öyle.
+
+220
+00:16:37,910 --> 00:16:38,490
+O sırayı alıyor.
+
+221
+00:16:38,650 --> 00:16:42,330
+Dolayısıyla düğüm sırasında sen bir oya gittin ince senin piksel gibi bir derdin olmuyor.
+
+222
+00:16:42,470 --> 00:16:44,270
+O bir tek öyle bir derdin olan şey var.
+
+223
+00:16:44,390 --> 00:16:45,950
+Pencere noktaları diye bir şey var.
+
+224
+00:16:46,030 --> 00:16:49,090
+Mac'te yani geçiş noktalarından farklı bir şey VoiceOver'da.
+
+225
+00:16:49,210 --> 00:16:52,690
+Pencere noktaları da aslında tam olarak pencerenin gerçek noktalarında.
+
+226
+00:16:52,790 --> 00:16:59,270
+Mesela otomatik olarak işte kenar çubuk, genar çubuğu, iOS uygulama alanı da genelde işte macOS uygulama alanı bir pencere noktasıdır.
+
+227
+00:16:59,330 --> 00:17:05,230
+İşte arama alanı yani o arama çubuğu var ya sonuçların falan listelendiği işte arama butonunun olduğu falan.
+
+228
+00:17:05,230 --> 00:17:06,890
+Çubuk bir pencere noktasıdır.
+
+229
+00:17:06,950 --> 00:17:08,490
+Sen yine direkt buralara zıplayabiliyorsun.
+
+230
+00:17:08,630 --> 00:17:12,010
+Bu jargonları bilsek Bora yani macOS kullanıcılar için söylüyorum bunu.
+
+231
+00:17:12,110 --> 00:17:15,910
+Bu jargonları bilsek yani orada has action'ın bizi aldattığını düşünmeyiz.
+
+232
+00:17:16,010 --> 00:17:17,830
+Yani çünkü ben aldattığını düşünmüyorum.
+
+233
+00:17:17,950 --> 00:17:19,530
+Yani neden aldattığını düşünmüyorum.
+
+234
+00:17:19,710 --> 00:17:20,710
+Zaten burada anlaşamıyoruz.
+
+235
+00:17:20,770 --> 00:17:22,550
+Bilmiyorum ne kadar ilerledik onu da bilmiyorum da.
+
+236
+00:17:22,650 --> 00:17:25,910
+Yani zaten ara yüz başlangıcında tamamen dürüst davranıyor sana.
+
+237
+00:17:26,070 --> 00:17:29,810
+Eylemi orada gösteriyor ve bu eylemin de neyin action'ı olduğunu gösteriyor.
+
+238
+00:17:29,890 --> 00:17:31,010
+Çünkü sen açıkladın ya mesela.
+
+239
+00:17:31,150 --> 00:17:33,870
+Açıkça dedim burada biz buraya bu listeyi biz yazıyoruz dedin yani.
+
+240
+00:17:33,870 --> 00:17:36,710
+Bu birinci argümanın yani hakkındaki genel görüşümde.
+
+241
+00:17:36,770 --> 00:17:40,870
+İkincisi ise ya burada Bora işte dediğim gibi yani hani mesela geçen şey dedim ya ben sana.
+
+242
+00:17:41,310 --> 00:17:45,210
+Dokunmatik olsaydı ekranlarda yani görseydik dokunmatik.
+
+243
+00:17:45,330 --> 00:17:47,870
+Böylece hani ara yüzü daha az kalabalıkla gezebilirdik.
+
+244
+00:17:48,510 --> 00:17:49,010
+Niye önemli?
+
+245
+00:17:49,130 --> 00:17:52,650
+Mesela sen şimdi düşündün ki yani Nvidia'de dokunmatik mi var her zaman yani.
+
+246
+00:17:52,750 --> 00:17:54,230
+Tabi şeyle grubun içine giriyorsun.
+
+247
+00:17:54,430 --> 00:17:55,470
+Navigasyonun gerçekleşiyor.
+
+248
+00:17:55,530 --> 00:17:56,450
+Ama burada şöyle bir şey var.
+
+249
+00:17:56,530 --> 00:18:01,550
+Hani eylem olmasa sürekli her şeyi grubun içine alsa daha fazla kalabalık olacak ya eylem yerine.
+
+250
+00:18:01,550 --> 00:18:03,050
+Hani grubun içine öyle alsa.
+
+251
+00:18:03,110 --> 00:18:08,530
+İşte o kalabalığı daha sezgisi hale getirmek için dokunduğun yere doğrudan erişebilseydin o bir avantaj olurdu.
+
+252
+00:18:08,610 --> 00:18:13,470
+Şu an trackpad de çok mümkün değil ama yeni bir dokunmatik ekranlı Macbook geliyor diye biliyorum.
+
+253
+00:18:13,590 --> 00:18:15,670
+Orada belki denersek anlaşılır olur.
+
+254
+00:18:15,810 --> 00:18:17,150
+Bir de bir şey söyleyeyim son olarak.
+
+255
+00:18:17,270 --> 00:18:17,910
+Sana vereceğim Bora.
+
+256
+00:18:18,390 --> 00:18:20,770
+iOS 26'da yoktu artık 27'de var.
+
+257
+00:18:21,130 --> 00:18:25,170
+Hani az önce ben söyledim ya yani bizim bu jargonları bilmemiz lazım iOS'teki jargonları.
+
+258
+00:18:25,170 --> 00:18:26,470
+Adam ilginç bir şey yapmış.
+
+259
+00:18:26,650 --> 00:18:30,950
+Anım satıcılar var ya işte tamamlandı tamamlanmadı işaretliyorsun yapılacaklarını.
+
+260
+00:18:31,030 --> 00:18:33,150
+Mesela onu grubun içine almış Bora tamam mı?
+
+261
+00:18:33,310 --> 00:18:35,790
+Hani listede içine giriyorsun etkileşimde bulunuyorsun.
+
+262
+00:18:35,930 --> 00:18:36,790
+Onun içine almış.
+
+263
+00:18:36,990 --> 00:18:40,370
+Sağ sol içine girdiği zaman sağa sola ayrıntıları düzenleye giriyorsun.
+
+264
+00:18:40,490 --> 00:18:42,490
+Şey yapıyorsun ayrıntıları da oradan düzenleyebiliyorsun.
+
+265
+00:18:42,610 --> 00:18:44,150
+Yani grubun içindeki etkileşimde.
+
+266
+00:18:44,370 --> 00:18:46,670
+Normalde eylemler olarak verebilirdi vermemiş.
+
+267
+00:18:46,810 --> 00:18:48,730
+Normal dümdüz grubun içine almış o butonları.
+
+268
+00:18:48,730 --> 00:18:54,030
+Ama listeyi, alım satıcıyı, iğnelemeyi falan bilgileri düzenlemeyi ekstra bir eylem yapmış.
+
+269
+00:18:54,310 --> 00:18:55,350
+Sonra o da yetmemiş.
+
+270
+00:18:55,610 --> 00:18:59,350
+Hani içerik menüsü var ya normal dümdüz macOS'c'nin gördüğü saatlik.
+
+271
+00:18:59,390 --> 00:19:01,030
+O saatlik menüsünü de doldurmuş.
+
+272
+00:19:01,130 --> 00:19:04,710
+Şimdi geliştiricinin de ona macOS'c'e şuna karar vermesi lazım.
+
+273
+00:19:04,850 --> 00:19:07,830
+Ben neyi grubun yani grup etkileşimini içine alacağım.
+
+274
+00:19:07,950 --> 00:19:11,490
+Yani wallshift aşağı oklu hani gidiyorsun çıkıyorsun ya bu etkileşimin içine alacağım.
+
+275
+00:19:11,650 --> 00:19:12,970
+Neyi eylemlere vereceğim.
+
+276
+00:19:13,130 --> 00:19:14,690
+Neyi de saatlik menüsünde bırakacağım.
+
+277
+00:19:14,810 --> 00:19:17,930
+Yani hani görenlerle ortak evrensel tek burada saatlik menüsü.
+
+278
+00:19:17,930 --> 00:19:19,430
+Neyi saatlik menüsünde bırakacağım.
+
+279
+00:19:19,530 --> 00:19:22,150
+Bu da mesela hani tamamen bir geliştirici tasarrufu.
+
+280
+00:19:22,310 --> 00:19:25,190
+Bir tek eksik olan buradaki bana göre en büyük eksik.
+
+281
+00:19:25,410 --> 00:19:29,470
+Yani yalıtıklık hissini, senin yalıtıklık fikrini güçlendiren bir eksik var.
+
+282
+00:19:29,830 --> 00:19:31,010
+Şeyin içini göremiyorsun.
+
+283
+00:19:31,190 --> 00:19:33,370
+Mesela hani has action diyor ya sana Bora.
+
+284
+00:19:33,490 --> 00:19:34,570
+Eylemler var diyor mesela.
+
+285
+00:19:34,750 --> 00:19:38,510
+Sen de eylemler işte vo boşluk, vo komut boşluk yapınca eylemleri açıyorsun.
+
+286
+00:19:38,770 --> 00:19:40,510
+Ya da bir grubun içi var hani öğeleri vardı.
+
+287
+00:19:40,570 --> 00:19:41,810
+Hani etkileşime girdiğin zaman.
+
+288
+00:19:41,910 --> 00:19:44,770
+Ama sen o içerideki öğeyi dışarıdan göremiyorsun.
+
+289
+00:19:44,870 --> 00:19:45,890
+Yani transparan değil.
+
+290
+00:19:45,890 --> 00:19:47,510
+Hani grubun içi ve eylemlerin içi.
+
+291
+00:19:47,510 --> 00:19:50,770
+Orada sana bir brief, bir taslak, bir ön izleme vermiyor.
+
+292
+00:19:51,470 --> 00:19:52,330
+Mesela bu.
+
+293
+00:19:52,670 --> 00:19:53,570
+Bak bu bir eksiklik.
+
+294
+00:19:53,630 --> 00:19:54,230
+Buna katılıyorum.
+
+295
+00:19:54,310 --> 00:19:57,850
+Yani çünkü eğer bir ön izleme verseydi grubun içine.
+
+296
+00:19:57,910 --> 00:20:00,370
+Yani grubun içine girince şunları şunları göreceksin.
+
+297
+00:20:00,510 --> 00:20:03,610
+Ya da eylemlere basınca ortalama alarak şunları şunları göreceksin diye.
+
+298
+00:20:03,750 --> 00:20:05,270
+Bir öyle ön izleme verseydi.
+
+299
+00:20:05,390 --> 00:20:06,770
+Öyle bir etkileşim verseydi.
+
+300
+00:20:06,990 --> 00:20:08,510
+Gerçekten de daha klas olurdu.
+
+301
+00:20:08,590 --> 00:20:10,570
+Yani o yalıtıklık hissi tamamen giderdi.
+
+302
+00:20:10,570 --> 00:20:13,650
+Ama şu anda o yalıtıklık hissini biraz tutan şeylerden bir tanesi o.
+
+303
+00:20:13,750 --> 00:20:16,190
+Hani senin geçen bir Nvidia eklentisi fikrin vardı ya Bora.
+
+304
+00:20:16,190 --> 00:20:18,090
+Yani mesela o aklıma geldi.
+
+305
+00:20:18,230 --> 00:20:23,570
+Şimdi biz bu ekran okuyucu yardım sistemlerini konuşurken ekran okuyucular öğelerin yani
+
+306
+00:20:23,570 --> 00:20:27,130
+anlaşılmasında ek kullanıcıya nasıl yardım ediyorlar onu konuşacağız.
+
+307
+00:20:27,230 --> 00:20:28,410
+Ama mesela bu gruplama da yok.
+
+308
+00:20:28,490 --> 00:20:30,370
+Nvidia'da da böyle bir eklenti yok değil mi Bora?
+
+309
+00:20:30,450 --> 00:20:32,790
+Yani mesela bir nesne parent'ın içinde ne var?
+
+310
+00:20:32,870 --> 00:20:33,730
+Ön izleyemiyorsun değil mi?
+
+311
+00:20:33,810 --> 00:20:35,030
+Yani içine girmeden böyle bir eklenti.
+
+312
+00:20:35,030 --> 00:20:36,570
+Hayır doğrudan odaklanman gerekiyor.
+
+313
+00:20:36,590 --> 00:20:39,370
+Nesne imleciyle yavru nesne ziyaret etmeye çalışıyor.
+
+314
+00:20:39,370 --> 00:20:40,490
+Boğda da yok mesela.
+
+315
+00:20:40,730 --> 00:20:43,830
+Mesela ben bunu seninle tartıştıktan sonra o eksikliği daha iyi anladım.
+
+316
+00:20:43,930 --> 00:20:44,250
+Çünkü niye?
+
+317
+00:20:44,430 --> 00:20:46,850
+Hakikaten de onu bir yalıtık nesne olarak görmemem için.
+
+318
+00:20:46,970 --> 00:20:48,290
+Yani ben eylemlere basmadım önce.
+
+319
+00:20:48,390 --> 00:20:51,750
+Eylemle ne yapacağımı çoşa yavaş yukarı böyle bilsem iyi olurdu.
+
+320
+00:20:51,810 --> 00:20:52,990
+Yani benim fikrim var.
+
+321
+00:20:52,990 --> 00:20:54,510
+Bak önce şunu söyleyeyim.
+
+322
+00:20:54,570 --> 00:20:59,030
+Sen diyorsun ya voiceover açıkken ben eylemleri gezmeye başladığımda ekranda gözüküyor.
+
+323
+00:20:59,150 --> 00:20:59,890
+Evet gören de görüyor.
+
+324
+00:20:59,950 --> 00:21:03,630
+Bir kere bu voiceover'un az gören kullanıcılara verdiği destekten kaynaklanıyor.
+
+325
+00:21:03,630 --> 00:21:07,430
+Yani normalde bir elemanın çünkü Android'de de bu böyle abi.
+
+326
+00:21:07,570 --> 00:21:17,350
+Yani talkback açıkken eylemleri görmeye başladığında eğer sen ekran okuyucunun gösterdiği şeyleri ekranda yazmasını açmışsam sen bunu görüyorsun.
+
+327
+00:21:17,430 --> 00:21:17,870
+Ama kapalı.
+
+328
+00:21:17,910 --> 00:21:18,250
+Tamam mı?
+
+329
+00:21:18,290 --> 00:21:18,530
+Kapalı abi.
+
+330
+00:21:18,530 --> 00:21:20,330
+Ama bak voiceover bunu varsayılan da yapmış.
+
+331
+00:21:20,610 --> 00:21:30,010
+Yani voiceover demiş ki kardeşim sen voiceover kullanıyorsan ve bir öğenin eylemlerine gidiyorsan ben sana eylemleri ziyaret etmeye başladığımda bunu liste olarak ekranda göstereyim.
+
+332
+00:21:30,010 --> 00:21:33,950
+Belki az gören trackpad ya da ne bileyim dokunarak bir şey yaparak senin eylemleri tek tek
+
+333
+00:21:33,950 --> 00:21:35,790
+tek tek gezmenden daha hızlı tıklayacağım.
+
+334
+00:21:35,850 --> 00:21:40,530
+Bir şey söyleyeceğim ama şey var ya Bora voiceover'da onu hani altyazı paneli var ya mesela her voiceover...
+
+335
+00:21:40,530 --> 00:21:41,350
+Ondan bahsetmiyorum.
+
+336
+00:21:41,470 --> 00:21:43,090
+O kapalı yani normalde o kapalı.
+
+337
+00:21:43,130 --> 00:21:44,510
+Tamam voiceover onu yalıtmış işte.
+
+338
+00:21:44,650 --> 00:21:47,990
+Yani eylemleri bir komponent özelliği gibi sunmuş sana.
+
+339
+00:21:48,070 --> 00:21:55,330
+Senin bu eylemleri erişilebilirlik geliştirmesi olarak görmemenin aslında temel sebeplerinden bir tanesi de bu.
+
+340
+00:21:55,330 --> 00:21:58,070
+Yani sana doğal bir komponent hissi vermiş.
+
+341
+00:21:58,470 --> 00:22:02,770
+Hayır mühendislikle böyle olduğunu biliyorum da Bora bak bir şey söyleyeceğim bir ayrım önemli ama.
+
+342
+00:22:02,910 --> 00:22:07,210
+Mühendislikle bunun böyle olduğunu biliyorum da yani sonuçta bir API'den geçiyor yani.
+
+343
+00:22:07,450 --> 00:22:08,210
+Gerçek bu yani.
+
+344
+00:22:08,210 --> 00:22:08,410
+Tabii.
+
+345
+00:22:08,510 --> 00:22:10,790
+Bu bir API'den geçiyor ama bir şey söyleyeceğim.
+
+346
+00:22:10,890 --> 00:22:17,190
+Öyle baktığın zaman yalıtık olmayan herhangi bir erişi yani ekran okuyucu etkileşimi olmaz ki bulunmaz ki yoktur yani.
+
+347
+00:22:17,230 --> 00:22:18,790
+Abi zaten konumuz o.
+
+348
+00:22:18,790 --> 00:22:21,990
+Yani bak biz şunu aslında kabullenmeye çalışıyoruz.
+
+349
+00:22:22,510 --> 00:22:26,670
+Erişilebilirlik dediğimiz şey tamamen bir giydirmeden ibaret.
+
+350
+00:22:26,910 --> 00:22:34,410
+Yani elemanlarla etkileşimle geçme kolaylığı sana ekran okuyucunun verdiği erişilebilirlik gücünden ibaret aslında.
+
+351
+00:22:34,630 --> 00:22:36,110
+Mesela şöyle bir örnek vereyim bak.
+
+352
+00:22:36,230 --> 00:22:37,790
+Eylemler varı biz nerede çok seviyoruz?
+
+353
+00:22:38,430 --> 00:22:39,910
+İki önemli kullanım alanı var.
+
+354
+00:22:40,010 --> 00:22:44,230
+Birincisi tekil eylemlerle etkileşime girmek için biz bunu kullanıyoruz.
+
+355
+00:22:44,450 --> 00:22:46,390
+Yani elinde bir e-posta listesi var.
+
+356
+00:22:46,610 --> 00:22:46,770
+Evet.
+
+357
+00:22:46,770 --> 00:22:48,610
+Tepsiyle ortak neler yapabilirsin?
+
+358
+00:22:48,790 --> 00:22:49,310
+Silebilirsin.
+
+359
+00:22:49,350 --> 00:22:49,630
+Kesinlikle.
+
+360
+00:22:49,630 --> 00:22:54,110
+Orada olarak işaretleyebilirsin, çöpe atabilirsin, ne bileyim erteleyebilirsin falan filan.
+
+361
+00:22:54,170 --> 00:22:59,190
+Yani oradaki öğelerin her biri ya bir listenin öğesidir ya bir tablonun hücresidir mesela.
+
+362
+00:22:59,610 --> 00:23:00,290
+Hücresidir evet.
+
+363
+00:23:00,630 --> 00:23:03,570
+Tablonun hücresi olduğu zaman da biz eylemleri niye seviyoruz?
+
+364
+00:23:03,770 --> 00:23:07,230
+Şimdi her bir satır bizim süpürerek gezdiğimiz bir elemandır.
+
+365
+00:23:07,330 --> 00:23:10,430
+Her bir sütun da eylemlere atanmış bir işlemdir.
+
+366
+00:23:10,570 --> 00:23:10,930
+Tamam mı?
+
+367
+00:23:11,070 --> 00:23:12,010
+Bir tablo düşün.
+
+368
+00:23:12,270 --> 00:23:16,370
+Soldan sağa doğru işte başlık ne bileyim kalın, italik şu bu diye sütunlar olsun.
+
+369
+00:23:16,370 --> 00:23:19,210
+Sen normal süpürerek sadece başlık sütununu gezersin.
+
+370
+00:23:19,290 --> 00:23:23,810
+Eylemlere geçmeye başladığın zaman da o kalın, italik onları falan görürsün.
+
+371
+00:23:23,870 --> 00:23:24,730
+Yani iki boyutlu.
+
+372
+00:23:24,730 --> 00:23:25,450
+Ortak evet.
+
+373
+00:23:25,550 --> 00:23:28,110
+O iki boyutlu arayüzde gezmeni kolaylaştırır.
+
+374
+00:23:28,170 --> 00:23:33,010
+Hatta bunun ne kadar güzel olduğunu gören Talkback son iki güncellemedir şeyi öne çıkarıyor.
+
+375
+00:23:33,010 --> 00:23:35,650
+Tek parmakla tablo dolaşım modunu getirdi adamlar.
+
+376
+00:23:35,770 --> 00:23:40,570
+Yani sen bir tablonun içine gelip üç parmağınla yukarıdan aşağı doğru iterek o bizdeki, sizdeki şeye benziyor.
+
+377
+00:23:40,630 --> 00:23:43,710
+Rotor hareketi bizdeki üç parmakla kaydırmanın karşılığı.
+
+378
+00:23:43,930 --> 00:23:54,370
+O üç parmakla kaydırma özelliğinde sen tablo gezinmeye getirdiğin zaman tek parmağını yukarıdan aşağı doğru çekerek sütunları, soldan sağa doğru çekerek satırları gezebilir hale geliyorsun.
+
+379
+00:23:54,370 --> 00:23:59,270
+Bak bu eylemler fikrinin aslında geliştirilmiş bir versiyonu olarak karşımıza çıkıyor.
+
+380
+00:23:59,450 --> 00:24:03,030
+Şimdi normalde her bir satırın eylemleri varmış gibi oluyor.
+
+381
+00:24:03,110 --> 00:24:03,310
+Evet.
+
+382
+00:24:03,430 --> 00:24:05,390
+Kullanım mantığı olarak baktığınız zaman.
+
+383
+00:24:05,550 --> 00:24:12,430
+Şimdi macOS'de seni böyle hissettirebilen şey aslında macOS ekosisteminin başarısından kaynaklanıyor.
+
+384
+00:24:12,650 --> 00:24:13,650
+Yalıtıklık mı yani?
+
+385
+00:24:13,770 --> 00:24:16,410
+Adamlar bunu yalıtıklık konusundaki başarılarından kaynaklanıyor.
+
+386
+00:24:16,430 --> 00:24:18,370
+Bunu etkileşim yalıtıklı olarak kabul ettim ben işte.
+
+387
+00:24:18,450 --> 00:24:20,290
+Orada galiba anlaşamadığımız her şey var.
+
+388
+00:24:20,290 --> 00:24:25,830
+Evet. Sen bunu etkileşim yalıtıklığı olarak kabul ediyorsun ama buradaki anlaşamadığımız nokta şu.
+
+389
+00:24:25,950 --> 00:24:32,450
+Apple o tarafta erişilebilirlik yalıtıklığını etkileşim standardı haline getirmeyi başarmış.
+
+390
+00:24:32,550 --> 00:24:33,630
+Çünkü tek ekran okuyucu var.
+
+391
+00:24:33,670 --> 00:24:36,110
+Tek ekran okuyucu var. Buna müdahale edebilmiş o.
+
+392
+00:24:36,210 --> 00:24:41,870
+Ve geliştiricisi... Şimdi Apple niye her adam akıllı güncellemesinde güzel bir UI kiti yayınlıyor?
+
+393
+00:24:42,010 --> 00:24:44,790
+Geçen 2 sene önce mi? Geçen sene bir UI kiti daha yayınladı biliyorsun.
+
+394
+00:24:44,910 --> 00:24:45,390
+2 sene önce.
+
+395
+00:24:45,430 --> 00:24:47,030
+iOS geliştirme kiti yayınladı yeni.
+
+396
+00:24:47,030 --> 00:24:52,650
+Mesela adam kendi yayınladığı kitine VoiceOver okumasını ayrıca denetliyor.
+
+397
+00:24:52,790 --> 00:24:58,150
+Yani bu komponent benim kitimde VoiceOver tarafından erişildiğinde şöyle davranabilecek dediği için...
+
+398
+00:24:58,150 --> 00:25:00,390
+E VoiceOver'u da buna göre kodladığı için ne oluyor?
+
+399
+00:25:00,630 --> 00:25:02,950
+Sen bunu komponentin bir özelliği zannediyorsun.
+
+400
+00:25:03,090 --> 00:25:06,450
+Ama arka tarafta Apple da erişilebilirlik giydirmesi yapıyor.
+
+401
+00:25:06,450 --> 00:25:12,870
+Yani o komponente VoiceOver'la ulaşan birinin eylemlerin ekranda görünmesini sağlaması tamamen erişilebilirlik giydirmesi.
+
+402
+00:25:13,150 --> 00:25:18,790
+Ama sen onu ekran okuyucu düzeyinde değil arayüz düzeyinde yapılmış bir iyileştirme gibi görüyorsun.
+
+403
+00:25:18,910 --> 00:25:20,130
+Çünkü öyle yalıtmış sana.
+
+404
+00:25:20,230 --> 00:25:22,350
+Öyle bir entegre etmiş ki adamlar bunu.
+
+405
+00:25:22,510 --> 00:25:27,490
+Sen bunu bu komponentler VoiceOver'la bu hale geliyor diye algılıyorsun.
+
+406
+00:25:27,650 --> 00:25:28,910
+Ama aslında öyle değil.
+
+407
+00:25:29,010 --> 00:25:31,390
+Bunun öyle olmadığını geliştirici kitleri söylüyor.
+
+408
+00:25:31,690 --> 00:25:32,570
+Bir şey söyleyeceğim bu arada.
+
+409
+00:25:32,570 --> 00:25:33,770
+Bir dakika şunu da söyleyeyim.
+
+410
+00:25:34,050 --> 00:25:43,270
+Senin geliştirici kitlerine baktığında mesela atıyorum bir elemana eylem vermek aslında o komponentin bir tane property'sine veri girmekten ibaret.
+
+411
+00:25:43,290 --> 00:25:43,510
+Evet.
+
+412
+00:25:43,750 --> 00:25:50,250
+Ama geliştirici tarafı bunu yaptığı zaman macOS tarafı ne yapıyor o uygulamanın derlendiği çalışma anında?
+
+413
+00:25:50,510 --> 00:25:52,730
+Ha diyor bak buna eylemler property'sine eklemiş.
+
+414
+00:25:52,790 --> 00:25:53,830
+Öyle bir özellik eklemiş.
+
+415
+00:25:54,150 --> 00:26:01,590
+O zaman ben Vow kullanan kullanıcı bunun eylemlerini ziyaret ettiğinde o property'deki bütün olası eylemleri ekranı liste gibi çıkartayım demiş.
+
+416
+00:26:01,590 --> 00:26:01,990
+Evet.
+
+417
+00:26:01,990 --> 00:26:03,190
+Zaten liste gibi çıkartıyor.
+
+418
+00:26:03,270 --> 00:26:04,130
+Evet bunu bilmiş aslında.
+
+419
+00:26:04,130 --> 00:26:05,370
+Bayağı string var orada yani.
+
+420
+00:26:05,550 --> 00:26:08,870
+Biliyoruz çünkü bak Talkback'te de şöyle bir şey var.
+
+421
+00:26:09,250 --> 00:26:11,910
+Normalde Talkback'te eylemler gözükmüyor.
+
+422
+00:26:11,970 --> 00:26:12,210
+Tamam mı?
+
+423
+00:26:12,230 --> 00:26:13,410
+Yukarı aşağı süpürdüğünde.
+
+424
+00:26:13,570 --> 00:26:19,350
+Ama sen bir öğenin üzerindeyken üç parmağına bir kere vurup açılan birbirinden eylemler dersen liste olarak alıyorsun o eylemleri.
+
+425
+00:26:19,390 --> 00:26:19,570
+Evet.
+
+426
+00:26:19,690 --> 00:26:20,070
+Anladın mı?
+
+427
+00:26:20,130 --> 00:26:24,690
+Yani Talkback bunu kullanıcının talebine bırakmış Android tarafında.
+
+428
+00:26:24,790 --> 00:26:26,010
+Ama iOS tarafı ne demiş?
+
+429
+00:26:26,010 --> 00:26:30,630
+Bütün komponentlerimde eylem olan bütün komponentlerde o ana sınıfa şunu tanımlamış.
+
+430
+00:26:30,710 --> 00:26:36,050
+Eğer eylem varsa ve VoiceOver'la bu eylemin ilk öğesini görmek üzere tetik almışsa bu komponent.
+
+431
+00:26:36,210 --> 00:26:36,290
+Evet.
+
+432
+00:26:36,290 --> 00:26:39,290
+Bütün olası eylemleri ben alt alta dizeyim demiş.
+
+433
+00:26:39,450 --> 00:26:42,750
+Bu sana aslında kontrol geliştirmesi gibi hissettiren şey.
+
+434
+00:26:42,850 --> 00:26:47,510
+Normalde burada macOS her şey kendi elinde olduğu için inisiyatif kullanmış.
+
+435
+00:26:47,630 --> 00:26:49,450
+Ama Android tarafında bunu yapmamış.
+
+436
+00:26:49,530 --> 00:26:56,230
+Android tarafında demiş ki eğer bir öğenin eylemleri varsa kullanıcı tek parmağıyla bu eylemleri ziyaret edip çiftleyerek buna yetkinleştirebilir.
+
+437
+00:26:56,330 --> 00:27:01,570
+Ya da tek parmakla gezmek istemiyorsa bir kere dokunup üç parmağıyla o menüden eylemleri seçebilir.
+
+438
+00:27:01,790 --> 00:27:05,510
+Ya da eylemleri liste halinde görmek için bir parmak hareketi atayabilir.
+
+439
+00:27:05,510 --> 00:27:10,290
+Mesela ben bir ara yapmıştım bu tek parmakla eylemleri gezme daha tam oturmadığı sırada.
+
+440
+00:27:10,450 --> 00:27:15,230
+Ben önce sola sonra yukarı yaptığımda üzerinde bulunduğum öğenin eylem listesi açılıyor.
+
+441
+00:27:15,550 --> 00:27:19,090
+Hatta bir ara erişilebilirlikle alakalı React Native'de bir sıkıntı vardı abi.
+
+442
+00:27:19,230 --> 00:27:24,630
+Öğe eylemler eklediğimiz zaman biz tek parmakla yukarıdan aşağı doğru çekip o eylemleri çift tıklayamıyorduk.
+
+443
+00:27:25,070 --> 00:27:26,610
+Çalışmıyordu o hata veriyordu.
+
+444
+00:27:26,750 --> 00:27:28,330
+Liste vardı ama tıklama yoktu değil mi?
+
+445
+00:27:28,430 --> 00:27:33,090
+Evet sola yukarı yapıp o açılan eylem listesinden bir şey tıkladığımızda çalışıyordu mesela.
+
+446
+00:27:33,090 --> 00:27:35,530
+Öyle bir problemimiz de vardı bir ara.
+
+447
+00:27:35,730 --> 00:27:42,110
+O yüzden Apple bunu çok iyi entegre edebildiği için sen bunu arayüz geliştirmesi olarak hissediyorsun.
+
+448
+00:27:42,290 --> 00:27:45,370
+Yani aslında burada Apple'ın çok başarılı olduğu sonucuna varıyoruz.
+
+449
+00:27:45,510 --> 00:27:50,490
+Çünkü erişilebilirlik geliştirmesini arayüzün doğal bir özelliği olarak yedirebilmek,
+
+450
+00:27:50,550 --> 00:27:54,310
+kusura bakmasın Android Windows tarafı ama her baba yiğidin harcı değildir.
+
+451
+00:27:54,390 --> 00:27:56,450
+Bak ben Mac'i seven bir insan değilim ama biliyor.
+
+452
+00:27:56,450 --> 00:27:58,630
+Burada gerçekten hak vermek lazım.
+
+453
+00:27:58,750 --> 00:28:00,650
+Gerçekten yiğidi öldürüp haklı dememek lazım.
+
+454
+00:28:00,970 --> 00:28:06,970
+Bunu adam o kadar güzel yerleştirmiş ki baba sen bunu arayüzün bir özelliği ki sen teknik bir kullanırsın.
+
+455
+00:28:07,050 --> 00:28:08,150
+Sen aslında power user'sin.
+
+456
+00:28:08,150 --> 00:28:13,050
+Biraz da öyle kabul ediyorum bunu söylemiştim sana bak burada da yayında da söyledim.
+
+457
+00:28:13,170 --> 00:28:20,250
+Bunu yani bir çünkü niye uygulandığı öğeler belli ya bu arayüzün bana dürüst davrandığını düşünmek daha makul.
+
+458
+00:28:20,310 --> 00:28:21,610
+Çünkü sürekli aynı şeyi yapıyor.
+
+459
+00:28:21,730 --> 00:28:22,890
+Ekranda da öğeyi gösteriyor.
+
+460
+00:28:22,890 --> 00:28:28,250
+Kendi içinde tutarlı baba. Mac tarafında Apple tarafında bu işler kendi içinde tutarlı.
+
+461
+00:28:28,470 --> 00:28:31,130
+Ya sana geri düğmesine bile eylemler koysa bu herif.
+
+462
+00:28:31,210 --> 00:28:34,430
+Sen geri düğmesinde eyleme etkileşinde günü listeyi göreceksin.
+
+463
+00:28:34,430 --> 00:28:41,110
+Geride şey var yani Mac'de değil de iOS'te çift dokunulmasını tutunca o geri seviyesini şey yapabiliyorsun.
+
+464
+00:28:41,630 --> 00:28:43,730
+Kaç ekran geri itmek istediğini seçebiliyorsun.
+
+465
+00:28:43,810 --> 00:28:46,010
+Çok kullanan da yoktur ama müthiş bir özelliktir.
+
+466
+00:28:46,110 --> 00:28:46,610
+Düşün şimdi böyle.
+
+467
+00:28:46,610 --> 00:28:50,710
+Bak mesela ben Apple tarafında olsam ben bunu da eylemlere getiririm.
+
+468
+00:28:50,710 --> 00:28:54,130
+Bir ekran, iki ekran, üç ekran geri çift tıklarım üç ekran geri giderim mesela.
+
+469
+00:28:54,130 --> 00:28:56,070
+Niye çift dokunulup basılı tutuyorum ben mesela?
+
+470
+00:28:56,070 --> 00:28:57,850
+Anladım ama şeyi nereden göreceksin?
+
+471
+00:28:57,850 --> 00:29:00,290
+Üç ekran öncesinde ne vardı diye nereden hatırlayacaksın ön izleme görmüyorsun ki?
+
+472
+00:29:00,290 --> 00:29:01,990
+Abi stack'e düşüyor zaten.
+
+473
+00:29:01,990 --> 00:29:02,830
+Sen orada şeyi göreceksin.
+
+474
+00:29:02,830 --> 00:29:05,030
+Ha eylemde listesi olsun diyorsun tamam mı?
+
+475
+00:29:05,030 --> 00:29:10,010
+Evet mesela profile tıkladın, profile düzenleye tıkladın, iletişim bilgilerine tıkladın.
+
+476
+00:29:10,010 --> 00:29:15,430
+Geri düğmesinin üzerine eylemler yaptığı zaman profile düzenleye profilim ana sayfaya düşeceksin mesela.
+
+477
+00:29:15,430 --> 00:29:19,370
+Bak bununla ilgili bir şey söyleyeyim çok mantıklı da macOS'ta bir sorun var eylemlerle ilgili.
+
+478
+00:29:19,370 --> 00:29:24,410
+Şimdi onu biraz söylemiş olabilirim de dağınık olduğu için ben de çok gözden kaçırmış olabilirim.
+
+479
+00:29:24,410 --> 00:29:26,090
+Şimdi normalde mesela sen ne dedin?
+
+480
+00:29:26,090 --> 00:29:28,310
+Normalde eylem deyince ne aklımıza gelir?
+
+481
+00:29:28,310 --> 00:29:30,810
+Bir liste öğesi vardır ya da bir tablo ücresi vardır.
+
+482
+00:29:30,810 --> 00:29:32,670
+Bunların eylemleri çok doğal gibi gözüküyor.
+
+483
+00:29:32,670 --> 00:29:33,010
+Niye?
+
+484
+00:29:33,010 --> 00:29:34,250
+Bunlara uygulanacak bir şey var ya.
+
+485
+00:29:34,250 --> 00:29:39,890
+Yani bir semantik bir karşılığı var ne yapacağız bu notla işte ne bileyim anım satıcıyla e-postayla değil mi?
+
+486
+00:29:39,890 --> 00:29:40,390
+Aynen.
+
+487
+00:29:40,390 --> 00:29:45,510
+Ama mesela ben de dedim normalde butonun bile eylemi var aslında gerçekte.
+
+488
+00:29:45,510 --> 00:29:48,590
+Şimdi bu biraz çelişki yaratıyor bu oda yani kısmen.
+
+489
+00:29:48,590 --> 00:29:50,130
+Bak neden onu söyleyeyim.
+
+490
+00:29:50,130 --> 00:29:55,750
+Şimdi normalde etkinleştirmenin bir iki tane işte sihirli dokunuş, kincil etkinleştirme falan filan var ama
+
+491
+00:29:55,750 --> 00:29:57,010
+normalde etkinleştirme nedir?
+
+492
+00:29:57,010 --> 00:29:58,830
+VoSpace'tir ya da işte çift dokunmadır.
+
+493
+00:29:58,830 --> 00:29:59,450
+O zaman ne diyor?
+
+494
+00:29:59,450 --> 00:30:01,050
+Öğün eylemini gerçekleştirir.
+
+495
+00:30:01,050 --> 00:30:02,250
+Varsayılan eylemini.
+
+496
+00:30:02,250 --> 00:30:04,390
+Şimdi yani saptanmış şeyini.
+
+497
+00:30:04,390 --> 00:30:09,410
+Şimdi normalde bir butonun varsayılan eylemi prestir yani prestir ama o prest butona basmak değil ki.
+
+498
+00:30:09,410 --> 00:30:14,210
+Yani sen eylem gerçekleştirirken onu aslında o fonksiyonu çağırmış oluyorsun.
+
+499
+00:30:14,210 --> 00:30:22,050
+Yani butona basılınca ne oluyorsa ben de VoSpace yaptığımda ya da eylemlerden canım biraz böyle uzun yoldan yapmak istiyorum.
+
+500
+00:30:22,050 --> 00:30:24,050
+Önce eylemlere girdim sonra bas dedim.
+
+501
+00:30:24,050 --> 00:30:25,110
+Etkinleştiri buldun.
+
+502
+00:30:25,110 --> 00:30:26,250
+Evet etkinleştir buldum.
+
+503
+00:30:26,250 --> 00:30:27,250
+Şimdi aynı şeyi yapıyor.
+
+504
+00:30:27,250 --> 00:30:32,270
+Normalde bu yani etkileşimin soyutlamasıdır.
+
+505
+00:30:32,270 --> 00:30:37,070
+Normalde bir dosyanın bir e-mailin eylemleri gibi değildir.
+
+506
+00:30:37,070 --> 00:30:39,070
+Bir doğrudan bir kontrol tipinin soyutlaması.
+
+507
+00:30:39,070 --> 00:30:41,250
+Mesela şey yapsın ne bileyim bunu bir toggle button'ı düşün.
+
+508
+00:30:41,250 --> 00:30:42,270
+Mesela on off yap diye düşün.
+
+509
+00:30:42,270 --> 00:30:43,270
+Press diyorsun on off oluyor.
+
+510
+00:30:43,270 --> 00:30:44,270
+Tekrar press diyorsun on oluyor mesela.
+
+511
+00:30:44,270 --> 00:31:07,410
+Şimdi dolayısıyla burada kısmen Mac'de bu tarafta bir çelişki var bak normalde buton gibi işte ne bileyim onay kutusu gibi bunların eylemleri var gerçekten elimi var yani eylemlerden açınca da o varsayılan eylem çıkıyor arkadaşlar listede eylemler listesinde çünkü onun Vo ile etkileşim kurma yöntemi mutlaka bir action olması gerekiyor ancak statik metinlerde action olmaz.
+
+512
+00:31:07,410 --> 00:31:37,390
+Onun dışındaki bütün Vo kontrolünün eylemi olur yani varsayılan eylem bile eylem listesinde görünmek zorunda olan bir eylemdir ama bu eylemle bir listenin eylemi aynı eylem değil Bora bilmiyorum ne kadar iyi anlatabildim çünkü biri kontrolün durumu durumuna götüren hareket davranış biri ise daha uzun parmak hareketlerinden süpürmeden bizi kurtaran bir paket ikisinin aynı eylem ağacında bulunması bir tık şey çelişki yaratıyor burada da işte o söylediğim şey var ya Bora yani biz çok sonraları
+
+513
+00:31:37,390 --> 00:31:47,750
+Windows'dan Mac kullanmaya geçiyor ya insanlar Türkiye'de özellikle ya buradaki eylem raconunu bilmiyorlar çünkü normalde şey değil mi parayı bulan Mac'e geçiyor evet evet evet parayı bulan Mac'e geçiyor
+
+514
+00:31:47,750 --> 00:31:52,210
+yani çünkü bak bu bir jargon mesela adam zengin körler
+
+515
+00:31:52,210 --> 00:32:07,090
+şimdi bak normalde bu bir jargon yani eylemsiz Vo kontrol etkileşimi olmaz bak dümdüz butonun bile eylemi var bırak hani o işte meyili notu ama bu not yani o eylem fikri bilinmediği için
+
+516
+00:32:07,090 --> 00:32:19,530
+şey olmuyor o duygu oturmuyor bir de dediğim gibi Bora yani hakikaten mesela bizim bunu burada konuşacağız mesela Voda kenar çubuğu araç çubuğu fikri tablo fikri liste fikri doğrudan bir grubun konteynerıdır
+
+517
+00:32:19,530 --> 00:32:30,670
+yani Mac'de bu konteyner olayı tamam ekran konumunu çok iyi tasavvur edemiyorsun hani az önce söyledim ya o ipuçlarını vermiyor sana hani izlemesini o preview vermiyor sana ama semantik olarak grupluyor ya
+
+518
+00:32:30,670 --> 00:32:38,490
+yani insanlar da burada bu ağa işte araç çubuğunun kenar çubuğunun hamburger menünün bir grubun içerisinde olmasını anormal buluyorlar
+
+519
+00:32:38,490 --> 00:32:42,230
+hani Mac'de Windows'da iyi kötü ya kültürel eksiklikten kaynaklanıyor o zaten
+
+520
+00:32:42,230 --> 00:32:46,310
+çünkü Windows'da iyi kötü hani sistem imleci çalışıyor ya hani hani ne kadar ekran konumlu
+
+521
+00:32:46,310 --> 00:32:49,610
+Windows'da da şey sistem imlecinin çok iyi manipüle ediyor
+
+522
+00:32:49,610 --> 00:32:59,430
+evet manipüle ediyor normalde Mac'de ekran konumlu kullanırsan sistem imleci kullanmak bile çok önerilmiyor yani küçücük bir bölüm yani tatlı navigasyon şöyle olur deyip basıp geçmiş onu yani anlatıp geçmiş normalde
+
+523
+00:32:59,430 --> 00:33:11,770
+o yüzden bir fark yaratıyor ama bir yerde ben seni aldım Bora yani sen demek istiyorsun ki ya zaten başından beri geliştiriciye bir liste vermiş adam mesela bu açıkça yani görenin başka türlü yaptığı bir şeyi sen daha kolay yap diye bir paket
+
+524
+00:33:11,770 --> 00:33:14,190
+bu da bir yalıtıklıktır diyorsun yani açık bir yalıtıklıktır
+
+525
+00:33:14,190 --> 00:33:24,910
+Demonstrasyonlarda bile şey var yani her bir e-postayı bir kart olarak düşünürsen dikine sıralanmış kart olarak düşünürsen normalde geliştiriciye şu söyleniyor
+
+526
+00:33:24,910 --> 00:33:36,910
+kartın içerisindeki ortak butonları ekran okuyucudan gizleyin ve bu butonların eylemlerini yaptıklandığında yapacağı işleri de çalışacak olan fonksiyonu eylemler listesinde gösterin
+
+527
+00:33:36,910 --> 00:33:39,310
+açıklaması ve çalışacağı fonksiyonla ilgili
+
+528
+00:33:39,310 --> 00:33:48,030
+bir şey söyleyeceğim Bora adam bir tabloda dört yönlü navigasyon koysa tamam mı bir ilk sütuna öğe diğer sütunlara da ne kadar eylem varsa yani
+
+529
+00:33:48,030 --> 00:33:57,530
+öğelerle ortak yapılabilen neler varsa koysa ben şimdi satır satır geziyorum ya mesela üçüncü satıra geçsem o listedeki üçüncü öğenin eylemlerini dört yönlü duysam
+
+530
+00:33:57,530 --> 00:33:59,870
+eylem yok ama aynı tablo navigasyonu gibi
+
+531
+00:33:59,870 --> 00:34:00,590
+Anladım anladım
+
+532
+00:34:00,590 --> 00:34:04,310
+doysam niye bu yok mesela niye bu yapılmıyor yani
+
+533
+00:34:04,310 --> 00:34:07,310
+abi dokunmatik düzlem düşünülüyor burada çünkü
+
+534
+00:34:07,310 --> 00:34:07,630
+yani
+
+535
+00:34:07,630 --> 00:34:10,310
+data grid gibi anlatabiliyor muyum yani bir grid olacak
+
+536
+00:34:10,310 --> 00:34:12,750
+anladım anladım zaten öyle arayüzler windowsda çok var
+
+537
+00:34:12,750 --> 00:34:17,790
+yani mesela bütün veri tabanı yönetim uygulamaları senin dediğin arayüzle çalışıyor
+
+538
+00:34:17,790 --> 00:34:21,370
+yani bir grid var sen bu gride insert tuşuyla yeni bir satır ekliyorsun
+
+539
+00:34:21,370 --> 00:34:26,490
+ilk sütunu o veri tabanının tablonun o sütunun ismi oluyor atıyorum name diyorsun
+
+540
+00:34:26,490 --> 00:34:31,590
+sağ ok yapıyorsun type'ına geçiyorsun boşluğa basıyorsun string mi integer mi onu belirliyorsun
+
+541
+00:34:31,590 --> 00:34:33,890
+sağ ok yapıyorsun size'ına geçiyorsun
+
+542
+00:34:33,890 --> 00:34:36,950
+atıyorum 155 mi yazarsın 20 mi yazarsın onu belirliyorsun
+
+543
+00:34:36,950 --> 00:34:42,070
+sağ okla yapıyorsun ato increment mi olacak bunları tiplediğin böyle sütunlarda onay kutuları falan oluyor
+
+544
+00:34:42,070 --> 00:34:45,910
+bu dediğin tamam bu dediğin klavye kullanımı için geçerli
+
+545
+00:34:45,910 --> 00:34:47,530
+zaten böyle olması lazım
+
+546
+00:34:47,530 --> 00:34:54,090
+bir körün arayüz algısını geliştireceksen aslında görenlerin kullandığı tasarıma en yakın düzen bu grid sistemi
+
+547
+00:34:54,090 --> 00:34:54,390
+değil mi
+
+548
+00:34:54,390 --> 00:34:56,390
+görenler de çünkü böyle çalışıyorlar
+
+549
+00:34:56,390 --> 00:35:03,050
+böyle özellik mesela windowsda bir öğünün üzerinde alt enter app 3 defa ctrl tap yaptığında gittiğin ayrıntılar listesi
+
+550
+00:35:03,050 --> 00:35:04,750
+aslında bu mantıkla çalışıyor
+
+551
+00:35:04,750 --> 00:35:11,250
+sen orada dosya türü işte sanatçı albüm falan sağ okla gelip boşluğa basıp o sanatçının adını elinle girebiliyorsun
+
+552
+00:35:11,250 --> 00:35:14,590
+evet ama o grid duygusu gene yok yani o tamam evet öyle el
+
+553
+00:35:14,590 --> 00:35:15,870
+abi o niye yok biliyor musun
+
+554
+00:35:15,870 --> 00:35:20,430
+orada aslında list grid var hani bu bizim normal list view dediğimiz olay var ya
+
+555
+00:35:20,430 --> 00:35:20,930
+hı hı
+
+556
+00:35:20,930 --> 00:35:22,430
+o var aslında orada
+
+557
+00:35:22,430 --> 00:35:27,870
+sen normalde orada nevda konarken kontrol alt sağ sol oklarla gezmeye başlasan orayı bildiğin tablo gibi görüyorsun
+
+558
+00:35:27,870 --> 00:35:30,110
+e bu da ekran okuyucu hakimiyeti isteyen bir şey
+
+559
+00:35:30,110 --> 00:35:33,310
+ya bunu hiç söylememiştim gerçekten buna bakacağım şimdi yayından sonra
+
+560
+00:35:33,310 --> 00:35:38,810
+yani evd ile ayrıntılar görünümünde görünümdeki şeye o özellikler sayfasını diyorsun değil mi
+
+561
+00:35:38,810 --> 00:35:43,010
+mesela bak masa üstüne gidiyorum ben burada belgelerimden bir tane dosya buldum tamam mı
+
+562
+00:35:43,010 --> 00:35:46,570
+yeni metin yeni veri tabanı db alt enter yaptım üç defa kontrol tab yaptım
+
+563
+00:35:46,570 --> 00:35:48,570
+tamam tamam aynı sekmeyi diyoruz evet tamam
+
+564
+00:35:48,570 --> 00:35:54,130
+burada yukarı aşağı oklarla tür database file diyor ya kontrol alt sağ ok yaptığım zaman tür seçili diyor
+
+565
+00:35:54,130 --> 00:35:57,130
+bir daha sağ ok yaptığım zaman database file diyor
+
+566
+00:35:57,130 --> 00:36:02,130
+kontrol alt aşağı okla burada dosya konumu diyor kontrol alt sağ ok yapıyorum dosya konumu seçili diyor
+
+567
+00:36:02,130 --> 00:36:05,690
+C kullanı izler borfil bora bilmem ne falan ne bana dosya türünü geliyor
+
+568
+00:36:05,690 --> 00:36:13,190
+bu normalde görenlerin çalıştığı sistem ben bu şekilde çok büyük ekranlarda çok rahat gezebiliyorum tamam mı
+
+569
+00:36:13,190 --> 00:36:18,690
+ama eylem mevzu seni dokunmatik işlem yaparken rahatlatan bir şey aslında
+
+570
+00:36:18,690 --> 00:36:24,750
+normalde bir e-postanın içine odaklanıp düzenle sildi düğmelerini görmen gerekir aslında
+
+571
+00:36:24,750 --> 00:36:33,750
+klavye kullanımlarında doğru kullanımın bu olması gerekir ama macos ne yapıyor apple bütün işletim sistemlerinde ortak bir tutarlılık sağlayalım
+
+572
+00:36:33,750 --> 00:36:39,830
+sana mac'de de bunu vermiş tablette de bunu vermiş telefonda da bunu vermiş bunun sebebi bu abi aslında
+
+573
+00:36:39,830 --> 00:36:43,090
+normalde senin dediğin o grid yapısı çok mantıklı bir kullanım
+
+574
+00:36:43,090 --> 00:36:46,530
+ben mesela veritabanı yönetimi olarak şey kullanıyorum abi
+
+575
+00:36:46,530 --> 00:36:52,630
+dbiver kullanıyorum tamam mı dbiver diye bir SQLite veritabanı yönetim yazılımı var dbrms sistemi
+
+576
+00:36:52,630 --> 00:37:03,270
+bu dbiver yazılımında sütunlara veri girerken de tablo oluştururken de hatta o verileri sorgulayıp üzerlerinde filtrasyon yaparken dahi bu grid yapısını kullanıyorsun
+
+577
+00:37:03,270 --> 00:37:08,650
+ve inanılmaz bir ufuk açıcı bir şey bildiğin dinamik bir tabloda yön tuşlarıyla gezip işlem yapmak
+
+578
+00:37:08,650 --> 00:37:13,230
+evet şimdi zaten tablonun gridin tablodan en önemli yani ızgaranın tablodan önemli
+
+579
+00:37:13,230 --> 00:37:14,710
+tablo veri göstermek için
+
+580
+00:37:14,710 --> 00:37:16,090
+veri göstermek için yani bir
+
+581
+00:37:16,090 --> 00:37:18,330
+ama grid dinamik etkileşim getiriyor
+
+582
+00:37:18,330 --> 00:37:19,130
+etkileşim getiriyor
+
+583
+00:37:19,130 --> 00:37:22,170
+bu eylemlerle yapabileceğin bir şey değil
+
+584
+00:37:22,170 --> 00:37:22,550
+tamam
+
+585
+00:37:22,550 --> 00:37:29,430
+eylemler sadece yapılabilecek işler listesinden birini seçip onu anında uygulamak için geliştirilmiş bir özellik
+
+586
+00:37:29,430 --> 00:37:33,530
+ama sen e-postayı düşünsene bak şu çok ekran kalabalığı yaratmaz mı
+
+587
+00:37:33,530 --> 00:37:35,970
+e-postanın üzerindesin sile geldin çift tıkladın
+
+588
+00:37:35,970 --> 00:37:43,550
+eee şöyle sil böyle sil bilmem ne yap ama bu gridde olsa sen bu silin üzerinde doğrudan içerik menüsü yapabilirsin mesela
+
+589
+00:37:43,550 --> 00:37:44,970
+o sil sütünü üzerinde
+
+590
+00:37:44,970 --> 00:37:45,470
+evet evet
+
+591
+00:37:45,470 --> 00:37:50,170
+bu senin görenler gibi arayüzü algılamanı sağlar bak bu daha az yalıt
+
+592
+00:37:50,170 --> 00:37:57,750
+Mac'te Mac'te şeyin gridi var aslında öğelerin gridleri var özellikle finder'de grid ya da list yapabiliyorsun
+
+593
+00:37:57,750 --> 00:38:07,750
+ama orada eee o tamamen grid şey ızgara yani öğenin bilgilerini gösteriyor çünkü çok fazla pratik kısa yolu oluyor ki kimse finder'de butona tıklamıyor hepsinin kısa yolu var
+
+594
+00:38:07,750 --> 00:38:15,330
+şuraya git şunu yap kopyala taşı hepsi için kısa yol kullandığın için orada buton kullanmıyorsun ama Mac'te de ee
+
+595
+00:38:15,330 --> 00:38:17,750
+daha eylemli gridler istiyorum mesela
+
+596
+00:38:17,750 --> 00:38:26,750
+az önce söylediğim anımsatıcıları biraz öyle yapmışlar bak mesela Yiğit dediğim gibi biz baya talihliyiz eee Mac OS Tahoe 26'da bu yoktu Bora
+
+597
+00:38:26,750 --> 00:38:31,750
+27'de mesela anımsatıcıları senin biraz istediğin tarza biraz benzetmişler çünkü artık
+
+598
+00:38:31,750 --> 00:38:35,750
+bence var ya ara yüzden yalıtmayı unutmuşlar abi
+
+599
+00:38:35,750 --> 00:38:39,750
+bak o konuda dürüst olalım bence onu yalıtmayı unutmuşlar
+
+600
+00:38:39,750 --> 00:38:44,750
+yani ağaçta kaldığı gibi sen grupla etkileşimle girince o butonları görüyorum çünkü var artık o butonlar
+
+601
+00:38:44,750 --> 00:38:49,750
+evet o butonları normalde gizlemeyi unutmuşlar bence birkaç güncellemede giderse üzülme
+
+602
+00:38:49,750 --> 00:38:51,750
+peki anladın mı ama
+
+603
+00:38:51,750 --> 00:38:57,750
+hani burası çok kalabalık oldu baba deyip bir kör geri bildirim verdiğinde bir sonraki küçük güncellemede o şatalaş diye gidebilir
+
+604
+00:38:57,750 --> 00:39:02,750
+bak bu arada bir şey söyleyeceğim genelde verilecek geri bildirim de bu bu arada çünkü eee şimdi Wo
+
+605
+00:39:02,750 --> 00:39:03,750
+kültür bu
+
+606
+00:39:03,750 --> 00:39:08,750
+Wo'nun içinde grubun içinde bir daha grup yapmak can sıkıcı olabileceği için bu fazla hiyerarşik oldu
+
+607
+00:39:08,750 --> 00:39:12,750
+şurayı eyleme yani buradaki etkileşimi eylemlere versin
+
+608
+00:39:12,750 --> 00:39:15,750
+lan zaten eylemde var niye bunun düğmeleri var diye bilirmiş
+
+609
+00:39:15,750 --> 00:39:19,750
+evet onu demek istiyorum yani bu işte mesela bir geliştirici kültürü de gerektiriyor
+
+610
+00:39:19,750 --> 00:39:24,750
+bunlar tabii konuşulmuyor bu arada yani mesela bak biz bunu Windows'da şimdi konuşacağız mesela pencereden menüler
+
+611
+00:39:24,750 --> 00:39:29,750
+ve Sizer'larını konuşurken ama inan bana bunlar çok konuşulan şeyler değil
+
+612
+00:39:29,750 --> 00:39:30,750
+değil
+
+613
+00:39:30,750 --> 00:39:31,750
+peki
+
+614
+00:39:31,750 --> 00:39:32,750
+seni ikna ettim mi onu söylesem
+
+615
+00:39:32,750 --> 00:39:33,750
+kısmen
+
+616
+00:39:33,750 --> 00:39:34,750
+hadi oradan be
+
+617
+00:39:34,750 --> 00:39:35,750
+kısmen
+
+618
+00:39:35,750 --> 00:39:36,750
+kısmen
+
+619
+00:39:36,750 --> 00:39:37,750
+bak niye kısmen biliyor musun bak kabul ediyorum sen mühendislik olarak
+
+620
+00:39:37,750 --> 00:39:38,750
+niye
+
+621
+00:39:38,750 --> 00:39:40,750
+ama bu arada sonuçta bütün erişiyle birlik bir yalıtma ya
+
+622
+00:39:40,750 --> 00:39:42,750
+yani hangi yalıtmanın pratik
+
+623
+00:39:42,750 --> 00:39:45,750
+sen bunu öğenden özelliği olduğunu savunuyorsun baba bana
+
+624
+00:39:45,750 --> 00:39:48,750
+ya çünkü öğede gördüğün şey o ya bu arada sürekli göreceğin şey o ya
+
+625
+00:39:48,750 --> 00:39:53,750
+yani sen bir kere zaten yalıtılmış bir arayüzde niye görenin bunu nasıl gördüğünü takasın ki
+
+626
+00:39:53,750 --> 00:39:54,750
+kodumuz o ama
+
+627
+00:39:54,750 --> 00:39:55,750
+kodumuz o
+
+628
+00:39:55,750 --> 00:39:57,750
+ya işte bunu şeyde konuşalım mı bara
+
+629
+00:39:57,750 --> 00:39:59,750
+ekran okuyucular sizi kandırıyor olabilir
+
+630
+00:39:59,750 --> 00:40:00,750
+bak demiştim
+
+631
+00:40:00,750 --> 00:40:03,750
+sen benim bir elimi sık elimi öp de
+
+632
+00:40:03,750 --> 00:40:05,750
+bunu tabii ki konuşuruz
+
+633
+00:40:05,750 --> 00:40:06,750
+bak niye kodumuz o
+
+634
+00:40:06,750 --> 00:40:08,750
+niye mesela niye kodumuz o diye düşünüyorsun
+
+635
+00:40:08,750 --> 00:40:09,750
+normalde
+
+636
+00:40:09,750 --> 00:40:14,750
+görene de aynı arayüzü yani görene de arayüzü bir soyutlamadan bir yanılgıyı da vermiyor mu
+
+637
+00:40:14,750 --> 00:40:15,750
+ya veriyor o
+
+638
+00:40:15,750 --> 00:40:16,750
+evet ama
+
+639
+00:40:16,750 --> 00:40:18,750
+seni de görenlerden ayıran bir ek katman var
+
+640
+00:40:18,750 --> 00:40:21,750
+ama o yani bu olmasaydı da olacak bir şey
+
+641
+00:40:21,750 --> 00:40:27,750
+yani galiba birbirimizin için mesela ben bu komponentin bir özelliği derken ne kastettiğimi
+
+642
+00:40:27,750 --> 00:40:28,750
+belki çok iyi ifade edemiyorum
+
+643
+00:40:28,750 --> 00:40:33,750
+yani bu komponentin arayüzden niye yalıtık olduğunu düşüneyim ben öyle sorayım sana o zaman
+
+644
+00:40:33,750 --> 00:40:35,750
+niye arayüzden arayüzden yalıtık olduğunu düşünme
+
+645
+00:40:35,750 --> 00:40:45,750
+sadece görenin birden çok yöntemli etkileşime girdiği komponentle sen daha rahat etkileşime gir diye yapılmış erişilebilirlik geliştirmesi
+
+646
+00:40:45,750 --> 00:40:47,750
+tamam orada bir şey yok orada bir problem yok da
+
+647
+00:40:47,750 --> 00:40:50,750
+bu zaten erişilebilirliği en başta yalıtmış ya
+
+648
+00:40:50,750 --> 00:40:52,750
+Apple Bora en etkileşim düzeyinde
+
+649
+00:40:52,750 --> 00:40:54,750
+yani bu zaten bunu başlangıçta biliyorum ya
+
+650
+00:40:54,750 --> 00:40:56,750
+yani arayüz bana dürüst yani
+
+651
+00:40:56,750 --> 00:40:58,750
+niye ben arkasında bunu arayayım onu demeye çalıştım
+
+652
+00:40:58,750 --> 00:41:00,750
+arayüz sana dürüst değil işte
+
+653
+00:41:00,750 --> 00:41:05,750
+senin anlamadığın o kültürel ekosistemin içinde olduğun için kavrayamadığın şey o
+
+654
+00:41:05,750 --> 00:41:06,750
+arayüz sana dürüst değil
+
+655
+00:41:06,750 --> 00:41:10,750
+çünkü normalde o arayüzün o liste elemanının öyle bir eylemi yok ulan
+
+656
+00:41:10,750 --> 00:41:15,750
+yani normalde bir gören atıyorum o elemana bir kere tıklayıp
+
+657
+00:41:15,750 --> 00:41:19,750
+klavyesinden bir hareketle ya da mouse'un tekerleğiyle o eylemleri göremiyor ki
+
+658
+00:41:19,750 --> 00:41:20,750
+bu ara göremediğini biliyorum
+
+659
+00:41:20,750 --> 00:41:21,750
+bu kapalı iken
+
+660
+00:41:21,750 --> 00:41:22,750
+bak bir şey anlatamıyorum ama
+
+661
+00:41:22,750 --> 00:41:23,750
+yani arayüz
+
+662
+00:41:23,750 --> 00:41:24,750
+görene de arayüz
+
+663
+00:41:24,750 --> 00:41:25,750
+bana da arayüz ya
+
+664
+00:41:25,750 --> 00:41:26,750
+arayüz ya sonuçta
+
+665
+00:41:26,750 --> 00:41:27,750
+arayüz olduğu için
+
+666
+00:41:27,750 --> 00:41:28,750
+ama
+
+667
+00:41:28,750 --> 00:41:29,750
+bir soyutlama veriyor ya
+
+668
+00:41:29,750 --> 00:41:31,750
+ama soyutlamanın katmanı önemli
+
+669
+00:41:31,750 --> 00:41:32,750
+layer önemli burada
+
+670
+00:41:32,750 --> 00:41:35,750
+sen burada daha derin bir layer'da kalıyorsun diyorsun öyle mi?
+
+671
+00:41:35,750 --> 00:41:38,750
+evet sen bir tık daha bir kat daha aşağıda kalıyorsun
+
+672
+00:41:38,750 --> 00:41:43,750
+normalde senin şu anda anımsatıcılar uygulamandaki o hani içine odaklanabiliyorum dedin ya
+
+673
+00:41:43,750 --> 00:41:45,750
+bak seni görenle aynı katmanla tutmuş onu
+
+674
+00:41:45,750 --> 00:41:47,750
+ama seni düşürecek
+
+675
+00:41:47,750 --> 00:41:50,750
+bak bir şey söyleyeceğim ben demek istediğim anlatabildim değil mi Bora
+
+676
+00:41:50,750 --> 00:41:51,750
+yani niye böyle
+
+677
+00:41:51,750 --> 00:41:52,750
+yani niye şimdi
+
+678
+00:41:52,750 --> 00:41:54,750
+Biki sen bunun kültürel bir
+
+679
+00:41:54,750 --> 00:41:55,750
+uzlaşma
+
+680
+00:41:55,750 --> 00:41:57,750
+geliştirme kültürü olduğunu düşünüyorsun
+
+681
+00:41:57,750 --> 00:41:58,750
+başından beri
+
+682
+00:41:58,750 --> 00:42:00,750
+Apple tarafında böyle bir geliştirme kültürü oluştuğunu
+
+683
+00:42:00,750 --> 00:42:01,750
+ve bunun
+
+684
+00:42:01,750 --> 00:42:04,750
+öğrenme eğrimizin başından beri içinde olduğunu düşünüyorsun
+
+685
+00:42:04,750 --> 00:42:05,750
+çünkü eylem yok
+
+686
+00:42:05,750 --> 00:42:06,750
+bu konuda haklısın
+
+687
+00:42:06,750 --> 00:42:07,750
+bu sıkıntı değil
+
+688
+00:42:07,750 --> 00:42:08,750
+ama senin
+
+689
+00:42:08,750 --> 00:42:12,750
+farklı bir katmanda değerlendirildiğin gerçeğini değiştirmiyor bu durum
+
+690
+00:42:12,750 --> 00:42:14,750
+buna benzer bir şey şey vardı
+
+691
+00:42:14,750 --> 00:42:17,750
+nvd'de joseph lee diye bir herif var nvd geliştirme ekibinde
+
+692
+00:42:17,750 --> 00:42:21,750
+aha biliyorum ben onun evde eğitimi dinlemiştim ilk evde geçtiğimde
+
+693
+00:42:21,750 --> 00:42:23,750
+bir tane zip vardı onu bulmuyor
+
+694
+00:42:23,750 --> 00:42:24,750
+Koreli mi bu adam
+
+695
+00:42:24,750 --> 00:42:25,750
+bu nereli
+
+696
+00:42:25,750 --> 00:42:26,750
+Koreli galiba
+
+697
+00:42:26,750 --> 00:42:27,750
+nereli bu adam
+
+698
+00:42:27,750 --> 00:42:28,750
+bilmiyorum
+
+699
+00:42:28,750 --> 00:42:29,750
+Koreli diye hatırlıyorum niye böyle hatırlıyorsam
+
+700
+00:42:29,750 --> 00:42:32,750
+bir ekran kuyucunun eposta dizisi yazmıştı
+
+701
+00:42:32,750 --> 00:42:34,750
+bir epostanın başında diyor ki
+
+702
+00:42:34,750 --> 00:42:36,750
+yani ister ister kabul etsek de etmesek de
+
+703
+00:42:36,750 --> 00:42:38,750
+ekran kuyucular erişilebilirlik
+
+704
+00:42:38,750 --> 00:42:41,750
+bir tür yama yani daha doğrusu bir ikinci katmandır diye
+
+705
+00:42:41,750 --> 00:42:42,750
+layer ek bile
+
+706
+00:42:42,750 --> 00:42:43,750
+ben de bunu savunuyorum zaten
+
+707
+00:42:43,750 --> 00:42:44,750
+ek bir layer'dır diyor
+
+708
+00:42:44,750 --> 00:42:48,750
+şimdi ben de şöyle sorayım şimdi ben sorumu şöyle sorayım
+
+709
+00:42:48,750 --> 00:42:51,750
+şimdi biz şey üzerinden eylemler üzerinden konuştuğumuz için
+
+710
+00:42:51,750 --> 00:42:53,750
+yani eylemlerin ek bir layer olarak
+
+711
+00:42:53,750 --> 00:42:58,750
+yani normalde olmayan bir yalıtma getirdiğinin üzerine bir fazla bir savunma yapmış olabilirim de
+
+712
+00:42:58,750 --> 00:43:03,750
+sen genel olarak bütün ekran kuyucu deneyimin de böyle bir ek layer olarak mı görüyorsun?
+
+713
+00:43:03,750 --> 00:43:05,750
+abi zaten mecburen layer olacak
+
+714
+00:43:05,750 --> 00:43:07,750
+bak neden layer biliyor musun?
+
+715
+00:43:07,750 --> 00:43:08,750
+hemen ispatlayayım sana
+
+716
+00:43:08,750 --> 00:43:13,750
+dandik bir web arayüzünde tamam iptaller div ise sen o işin dışındasın
+
+717
+00:43:13,750 --> 00:43:15,750
+butonsa görenlerle eş değersin
+
+718
+00:43:15,750 --> 00:43:19,750
+ama bir div'e rol eşittir buton deniyorsa bir layer daha aşağıdasın
+
+719
+00:43:19,750 --> 00:43:20,750
+tamam anladın mı?
+
+720
+00:43:20,750 --> 00:43:21,750
+anladın mı?
+
+721
+00:43:21,750 --> 00:43:23,750
+bu demek istediğini aldım şu kod üzerinde anladım bak bunu anladım
+
+722
+00:43:23,750 --> 00:43:27,750
+peki ben benim burada kültür olarak benim buradaki itirazıma biraz daha tekrar
+
+723
+00:43:27,750 --> 00:43:30,750
+değilmiş ona göre en azından bir netliğe varalım
+
+724
+00:43:30,750 --> 00:43:38,750
+yani Bora bu mühendislikteki bu soyutlama farkı bizi kültürel olarak da bu katmanı vurgulamaya itiyor mu?
+
+725
+00:43:38,750 --> 00:43:41,750
+öyle soruyor çünkü sen bunu vurgulamayı önemli görüyorsun
+
+726
+00:43:41,750 --> 00:43:43,750
+vurgulamayı önemli görüyorum neden biliyor musun?
+
+727
+00:43:43,750 --> 00:43:44,750
+onu söyle bana
+
+728
+00:43:44,750 --> 00:43:46,750
+bu katmanı vurgulamaya itiyor bu arada
+
+729
+00:43:46,750 --> 00:43:47,750
+onu söyle işte bana
+
+730
+00:43:47,750 --> 00:43:51,750
+çünkü bir körün arayüz farkındalığı kazanmasını ekran okuyucusuyla
+
+731
+00:43:51,750 --> 00:43:56,750
+uygulamalarla etkileşime girmek için neler yapması gerektiğini bilmesini savunuyorsak
+
+732
+00:43:56,750 --> 00:44:03,750
+bunu öğrenmesi gerektiğini bunu bir deneyimden ziyade bir kültürel farkındalık haline getirmesi gerektiğini savunuyorsak
+
+733
+00:44:03,750 --> 00:44:08,750
+bir kere bunu vurgulamamız lazım ekran okuyucu için bir şeyler bir kat daha derinde
+
+734
+00:44:08,750 --> 00:44:11,750
+çünkü böyle olması bunun doğasında olan bir şey
+
+735
+00:44:11,750 --> 00:44:15,750
+çünkü arayüzler her yeni yazılım kiti güncellemesiyle
+
+736
+00:44:15,750 --> 00:44:19,750
+yazılım geliştirme kiti değişikliğiyle farklılaşabilir
+
+737
+00:44:19,750 --> 00:44:21,750
+bu durumda ekran okuyucunun yeni bir savaşı başlıyor
+
+738
+00:44:21,750 --> 00:44:26,750
+o gelen yeni komponente gelen yeni ekran öğesini o bileşeni yeniden tanımlaması gerekiyor
+
+739
+00:44:26,750 --> 00:44:29,750
+bu tanımlama zaten doğası gereği ayrı bir katman
+
+740
+00:44:29,750 --> 00:44:35,750
+neden ekran okuyucuda geçen yayında baktık 100 küsur tane mesela komponent çeşidi tanıyor
+
+741
+00:44:35,750 --> 00:44:38,750
+panosu tanıyor onay kutusu tanıyor bilmem nesi tanıyor
+
+742
+00:44:38,750 --> 00:44:40,750
+işte gridi tanıyor onu tanıyor bunu tanıyor
+
+743
+00:44:40,750 --> 00:44:44,750
+şimdi bu neden bu bir katman ve senin bu katmanda rahat edebilmen için
+
+744
+00:44:44,750 --> 00:44:48,750
+sana bütün elemanları kendi içerisinde açıklamak zorunda kalıyor
+
+745
+00:44:48,750 --> 00:44:50,750
+şimdi biz körlere burada ne düşüyor
+
+746
+00:44:50,750 --> 00:44:53,750
+bir ekran okuyucunun bir ekranı nasıl algıladığını
+
+747
+00:44:53,750 --> 00:44:55,750
+iki dolaşımı nasıl yönettiğini
+
+748
+00:44:55,750 --> 00:45:01,750
+üç bize bu arayüzü nasıl sunduğunu ve onunla neler yapabileceğimizi bilmemiz gerekiyor
+
+749
+00:45:01,750 --> 00:45:04,750
+o yüzden bizim öncelikle bunun bir katman olduğunu
+
+750
+00:45:04,750 --> 00:45:09,750
+erişilebilirlik dediğimiz şeyin aslında o Joseph Lee'nin de senin söylediğin mailde söylediği gibi
+
+751
+00:45:09,750 --> 00:45:13,750
+ayrı bir layer olduğunu bir katman olduğunu bir kere kabul etmemiz gerekiyor
+
+752
+00:45:13,750 --> 00:45:16,750
+ister voiceover kullan ister talkback kullan ister orca kullan
+
+753
+00:45:16,750 --> 00:45:21,750
+bu bir katman çünkü ekran okuyucu bununla etkileşime girebilmek için kendi yöntemlerini geliştiriyor
+
+754
+00:45:21,750 --> 00:45:23,750
+bak Apple'ın voiceover geliştirmesi önemli değil
+
+755
+00:45:23,750 --> 00:45:26,750
+çünkü Apple voiceover geliştirirken de bunun için yöntemler geliştiriyor
+
+756
+00:45:26,750 --> 00:45:28,750
+tabii sonuçta metodu
+
+757
+00:45:28,750 --> 00:45:30,750
+kendi arayüzü olduğu için dilediğini yapabiliyor
+
+758
+00:45:30,750 --> 00:45:33,750
+tabii orada bir kendi ekosistemini getiriyor
+
+759
+00:45:33,750 --> 00:45:35,750
+orada bir çerçeve getiriyor bu işlere
+
+760
+00:45:35,750 --> 00:45:38,750
+Windows tarafında JAWS ayrı bir yöntem benimsiyor
+
+761
+00:45:38,750 --> 00:45:39,750
+onun kültürü farklı
+
+762
+00:45:39,750 --> 00:45:41,750
+NVDA ayrı bir yöntem benimsiyor
+
+763
+00:45:41,750 --> 00:45:42,750
+onun kültürüne taparım
+
+764
+00:45:42,750 --> 00:45:47,750
+yani bu bizi şunu öğrenmek bunu algılamak zorunda olduğumuz konusuna getiriyor
+
+765
+00:45:47,750 --> 00:45:50,750
+ekran okuyucularla etkileşime girmek ayrı bir katmandır
+
+766
+00:45:50,750 --> 00:45:56,750
+bir körüm bilgisayar telefon gibi donanımlarla etkileşim kurmak konusunda kaliteli bir şeyler yapmak istiyorsa
+
+767
+00:45:56,750 --> 00:45:58,750
+bu etkileşimin kaliteli olmasını istiyorsa
+
+768
+00:45:58,750 --> 00:46:00,750
+önce bunu kabul etmesi gerektiğini düşünüyorum
+
+769
+00:46:00,750 --> 00:46:05,750
+çünkü bizim önce ekran okuyucumuzun bilgisayarına baktığı kadarız abi
+
+770
+00:46:05,750 --> 00:46:06,750
+bunu bir kabul etmek
+
+771
+00:46:06,750 --> 00:46:08,750
+tabii buna hiçbir itirazım yok ki
+
+772
+00:46:08,750 --> 00:46:10,750
+zaten bunun neyini itiraz edeceğim
+
+773
+00:46:10,750 --> 00:46:11,750
+bu zaten böyle yani
+
+774
+00:46:11,750 --> 00:46:14,750
+bizim masaya otururken başlangıcımızda da bu var yani
+
+775
+00:46:14,750 --> 00:46:20,750
+gözünde erişilebilir olan ama ekran okuyucuyu tanıyamadığı için uygulamalara erişilebilir değil
+
+776
+00:46:20,750 --> 00:46:23,750
+bir olarak etiketleyen körlerin de problemi bu aslında
+
+777
+00:46:23,750 --> 00:46:28,750
+yani buradaki problem tamamen ekran okuyucunun yaklaşımına o katmanı bilmemekten kaynaklanıyor
+
+778
+00:46:28,750 --> 00:46:34,750
+yani senin baktığın yerden mühendislik yüzeyinin bir kültürel olarak oyalı tıktığın tekrar vurgulanması gerekiyor
+
+779
+00:46:34,750 --> 00:46:38,750
+ben de biraz şey bakıyorum yani nasıl ifade etsem
+
+780
+00:46:38,750 --> 00:46:42,750
+yani hani konuştuğunuz seviye diye bir şey var ya mesela
+
+781
+00:46:42,750 --> 00:46:45,750
+mesela bir kontrolün ekran okuyucuyla nasıl etkileşime girdiğini konuşurken
+
+782
+00:46:45,750 --> 00:46:49,750
+evet böyle yapalım ama ortada bir arayüz kültürü oluştuğunda
+
+783
+00:46:49,750 --> 00:46:51,750
+biraz bunu kültür olarak kabul etmek gerekiyor
+
+784
+00:46:51,750 --> 00:46:54,750
+mesela macOS'da olduğu için biraz özgüvenli
+
+785
+00:46:54,750 --> 00:46:56,750
+ama abi ocağınleşmiş bir şey
+
+786
+00:46:56,750 --> 00:46:59,750
+ama Windows'da da olsaydı bak şuna inanıyorum Bora
+
+787
+00:46:59,750 --> 00:47:03,750
+Windows'da da bu 30'lık sene içerisinde bu işler bu kadar dağınık olmasaydı
+
+788
+00:47:03,750 --> 00:47:07,750
+mesela insanlar bu kadar yani tetikte yani proaktif diyeyim ben buna
+
+789
+00:47:07,750 --> 00:47:09,750
+bak sürekli bu kadar tetikte olmazlardı
+
+790
+00:47:09,750 --> 00:47:11,750
+sen şimdi niye mesela bu kadar tetiklesin
+
+791
+00:47:11,750 --> 00:47:16,750
+çünkü bir şey kaçtığı zaman kesin olarak bütün ipin ucunun kaçacağını biliyorsun yani
+
+792
+00:47:16,750 --> 00:47:18,750
+kaçmış ya daha önce
+
+793
+00:47:18,750 --> 00:47:19,750
+hep kaçtı
+
+794
+00:47:19,750 --> 00:47:20,750
+hep kaçtı
+
+795
+00:47:20,750 --> 00:47:21,750
+hep kaçtı
+
+796
+00:47:21,750 --> 00:47:23,750
+tarayıcı güncellendi kaçtı
+
+797
+00:47:23,750 --> 00:47:24,750
+tamam
+
+798
+00:47:24,750 --> 00:47:26,750
+kullandığımız uygulama güncellendi kaçtı bunun ipucu
+
+799
+00:47:26,750 --> 00:47:28,750
+tamam yani ben onu kastediyorum
+
+800
+00:47:28,750 --> 00:47:30,750
+bütünüyle de hani meselenin başından beri
+
+801
+00:47:30,750 --> 00:47:32,750
+bunu bir arayüz yalıtıklı
+
+802
+00:47:32,750 --> 00:47:33,750
+şey özür dilerim
+
+803
+00:47:33,750 --> 00:47:36,750
+etkileşim yalıtıklığı olarak yani daha düşük seviyede
+
+804
+00:47:36,750 --> 00:47:39,750
+kabul ediyorum derken de onu kastediyorum aslında
+
+805
+00:47:39,750 --> 00:47:40,750
+yani
+
+806
+00:47:40,750 --> 00:47:42,750
+buradaki suç işletim sistemi geliştiricisinden
+
+807
+00:47:42,750 --> 00:47:43,750
+ona katılıyorum bak ona katılıyorum Bora
+
+808
+00:47:43,750 --> 00:47:46,750
+yani mesela biz bunu şimdi burada Windows için söyleyeceğiz mesela
+
+809
+00:47:46,750 --> 00:47:50,750
+yani sekmelerde gruplarda falan ekran okuyuculara çok yardım etmiyorlar
+
+810
+00:47:50,750 --> 00:47:51,750
+etmiyor Windows diye
+
+811
+00:47:51,750 --> 00:47:52,750
+ona katılıyorum ama
+
+812
+00:47:52,750 --> 00:47:57,750
+yani dediğim gibi hani bir tık böyle kültürel şey patenleri yani hani kültür patenlerini de
+
+813
+00:47:57,750 --> 00:48:00,750
+yani çünkü bu körlerin de şeye ihtiyacı var tamam mı yani
+
+814
+00:48:00,750 --> 00:48:03,750
+biraz arayüzden zevk almaya ihtiyacı var tamam mı yani
+
+815
+00:48:03,750 --> 00:48:04,750
+o duygu
+
+816
+00:48:04,750 --> 00:48:05,750
+Mac'te biraz var tamam mı Bora
+
+817
+00:48:05,750 --> 00:48:07,750
+onu nasıl ifade edebilirim işte
+
+818
+00:48:07,750 --> 00:48:08,750
+yani hani nasıl
+
+819
+00:48:08,750 --> 00:48:10,750
+mesela Windows kullanırken ne hissediyorsun
+
+820
+00:48:10,750 --> 00:48:13,750
+Nvidia resmen işletim sistemiyle kavga ediyor yani bunu biliyorsun yani
+
+821
+00:48:13,750 --> 00:48:15,750
+hissediyorsun fark ediyorsun
+
+822
+00:48:15,750 --> 00:48:16,750
+almak için ihtiyacı olan şeyi
+
+823
+00:48:16,750 --> 00:48:17,750
+o duygu mesela Mac'te yok
+
+824
+00:48:17,750 --> 00:48:18,750
+ya işte o duygu
+
+825
+00:48:18,750 --> 00:48:22,750
+Ben mesela senin bu hissettiği yani işletim sistemiyle kavga
+
+826
+00:48:22,750 --> 00:48:24,750
+ben onu Jaws'ta hissediyorum mesela
+
+827
+00:48:24,750 --> 00:48:26,750
+Nvidia'da hissetmiyorum ben onu
+
+828
+00:48:26,750 --> 00:48:28,750
+şimdi Jaws'ta onu hissediyor olmanı sevişiyor
+
+829
+00:48:28,750 --> 00:48:30,750
+yani Jaws'ta
+
+830
+00:48:30,750 --> 00:48:32,750
+benim onu Nvidia'da hissetmem
+
+831
+00:48:32,750 --> 00:48:34,750
+çünkü Nvidia işletim sisteminin
+
+832
+00:48:34,750 --> 00:48:38,750
+kullanıcıya layık gördüğünü biraz daha farklı tarzında yapmak istiyor onu
+
+833
+00:48:38,750 --> 00:48:41,750
+ama Jaws kendi kararlarını aldığı için başlangıçta
+
+834
+00:48:41,750 --> 00:48:44,750
+o daha müdahaleci olduğu için sana öyle geleceğiz
+
+835
+00:48:44,750 --> 00:48:45,750
+daha müdahaleci yani şeye
+
+836
+00:48:45,750 --> 00:48:50,750
+ama Nvidia'da müdahale etmiyorsa da yorumlamada işletim sisteminin ona verdiğinden
+
+837
+00:48:50,750 --> 00:48:52,750
+fazlasını yapmaya çalışıyor
+
+838
+00:48:52,750 --> 00:48:53,750
+o kovma alanında söyledim
+
+839
+00:48:53,750 --> 00:48:54,750
+ama o Apple'da mesela
+
+840
+00:48:54,750 --> 00:48:55,750
+Apple ekosisteminde
+
+841
+00:48:55,750 --> 00:48:56,750
+yani bu duygu var yani bu arada
+
+842
+00:48:56,750 --> 00:48:57,750
+pürüzsüzlük
+
+843
+00:48:57,750 --> 00:48:58,750
+yani bak tekrar söylüyorum
+
+844
+00:48:58,750 --> 00:48:59,750
+mühendisliğe yaşlendi
+
+845
+00:48:59,750 --> 00:49:00,750
+sonuçta yalıtık bir şey
+
+846
+00:49:00,750 --> 00:49:04,750
+zaten bunun en taşıması sonuçta bir action listesi var yani ki bu
+
+847
+00:49:04,750 --> 00:49:05,750
+işte açıkça şey diyorlar
+
+848
+00:49:05,750 --> 00:49:06,750
+bir stringdir bu diyorlar
+
+849
+00:49:06,750 --> 00:49:08,750
+dictionary gibidir diyorlar
+
+850
+00:49:08,750 --> 00:49:10,750
+evet sözlük zaten şey anahtar
+
+851
+00:49:10,750 --> 00:49:12,750
+fonksiyon ismi
+
+852
+00:49:12,750 --> 00:49:14,750
+key kısmı da süpürdüğünde o tek parmağında
+
+853
+00:49:14,750 --> 00:49:15,750
+yorumlamada gördüğün adı
+
+854
+00:49:15,750 --> 00:49:16,750
+aynen öyle
+
+855
+00:49:16,750 --> 00:49:17,750
+o kadar aslında basit bir şey
+
+856
+00:49:17,750 --> 00:49:18,750
+yani baktığında
+
+857
+00:49:18,750 --> 00:49:20,750
+ama çok güzel bir organikliği var
+
+858
+00:49:20,750 --> 00:49:21,750
+işte ara yüzünde
+
+859
+00:49:21,750 --> 00:49:22,750
+yani bunu
+
+860
+00:49:22,750 --> 00:49:23,750
+onu sana hissettiren
+
+861
+00:49:23,750 --> 00:49:24,750
+Apple abi
+
+862
+00:49:24,750 --> 00:49:25,750
+o konuda tebrik edeyim
+
+863
+00:49:25,750 --> 00:49:26,750
+tekrar tebrik edeyim
+
+864
+00:49:26,750 --> 00:49:27,750
+onu sana hissettiren Apple
+
+865
+00:49:27,750 --> 00:49:28,750
+tamam
+
+866
+00:49:28,750 --> 00:49:29,750
+peki
+
+867
+00:49:29,750 --> 00:49:30,750
+bunu şeyde devam edelim bak
+
+868
+00:49:30,750 --> 00:49:31,750
+yani ekran okuyucular
+
+869
+00:49:31,750 --> 00:49:32,750
+bizi kandırıyor olabilir
+
+870
+00:49:32,750 --> 00:49:33,750
+mi ki
+
+871
+00:49:33,750 --> 00:49:34,750
+burada herhalde şey konuşacağız
+
+872
+00:49:34,750 --> 00:49:35,750
+yani kandırsın kardeşim
+
+873
+00:49:35,750 --> 00:49:36,750
+kandırsa iyi olur
+
+874
+00:49:36,750 --> 00:49:37,750
+böyle iyidir ya da
+
+875
+00:49:37,750 --> 00:49:38,750
+kaliteli kandırır
+
+876
+00:49:38,750 --> 00:49:39,750
+kaliteli kandırılmak
+
+877
+00:49:39,750 --> 00:49:41,750
+bizi dandik kandırmasın
+
+878
+00:49:41,750 --> 00:49:42,750
+evet
+
+879
+00:49:42,750 --> 00:49:44,750
+kandırdığını da bu kadar belli etmesini konuşacağız
+
+880
+00:49:44,750 --> 00:49:45,750
+evet
+
+881
+00:49:45,750 --> 00:49:47,750
+şimdi ana konumuza geri dön
+
+882
+00:49:47,750 --> 00:49:48,750
+Allah'tan konuları tekrar böldük
+
+883
+00:49:48,750 --> 00:49:51,750
+çünkü ben bu tartışmanın bu kadar uzayacağını biliyordum
+
+884
+00:49:51,750 --> 00:49:53,750
+konuşulacak önemli bir konudur çünkü bu
+
+885
+00:49:53,750 --> 00:49:54,750
+evet
+
+886
+00:49:54,750 --> 00:49:55,750
+şey söyleyeyim yalnız
+
+887
+00:49:55,750 --> 00:49:56,750
+arkadaşlar bu doğal ya
+
+888
+00:49:56,750 --> 00:49:59,750
+yani bizim bunun üzerinde herhangi bir kontrolümüz yok
+
+889
+00:49:59,750 --> 00:50:00,750
+onu söyleyeyim
+
+890
+00:50:00,750 --> 00:50:02,750
+yani bunun böyle planlanmış kontrol edilmiş bir şey yok
+
+891
+00:50:02,750 --> 00:50:04,750
+bunu tekrar söylemek gereği duyuyorum
+
+892
+00:50:04,750 --> 00:50:07,750
+çünkü hazırlık yaptığımızı düşünmenizi istemem
+
+893
+00:50:07,750 --> 00:50:08,750
+çünkü yapmadık ya
+
+894
+00:50:08,750 --> 00:50:09,750
+o tartışmalar falan gayet doğal
+
+895
+00:50:09,750 --> 00:50:11,750
+bir onca işin arasında ne hazırlığı be
+
+896
+00:50:11,750 --> 00:50:14,750
+hani kim uğraşacak oturup hazırlanmaya
+
+897
+00:50:14,750 --> 00:50:15,750
+daha da iyi oldu işte tekrar yani
+
+898
+00:50:15,750 --> 00:50:16,750
+çünkü
+
+899
+00:50:16,750 --> 00:50:18,750
+ya bir şey eklemeyi unutuyorum ama
+
+900
+00:50:18,750 --> 00:50:20,750
+onu söyleyeyim ondan sonra geçelim
+
+901
+00:50:20,750 --> 00:50:21,750
+bak bir şey fark ettik ya
+
+902
+00:50:21,750 --> 00:50:23,750
+şimdi iki yayındır mesela
+
+903
+00:50:23,750 --> 00:50:26,750
+JAWS, NVDA, VoiceOver konuştuk ya
+
+904
+00:50:26,750 --> 00:50:27,750
+bak çok önemli bir şey
+
+905
+00:50:27,750 --> 00:50:29,750
+eğitimini de konuşacağız tekrar ama
+
+906
+00:50:29,750 --> 00:50:30,750
+bir işletim sistemi eğitimi
+
+907
+00:50:30,750 --> 00:50:33,750
+JAWS, NVDA ya da VoiceOver, MacDoval olarak
+
+908
+00:50:33,750 --> 00:50:34,750
+VoiceOver tabanlı verilecek de
+
+909
+00:50:34,750 --> 00:50:37,750
+yani bu ekran okuyuculardan hangisi merkeze alınmışsa
+
+910
+00:50:37,750 --> 00:50:39,750
+o ekran okuyucunun
+
+911
+00:50:39,750 --> 00:50:40,750
+öyle yorumlama tarzının
+
+912
+00:50:40,750 --> 00:50:44,750
+kesinlikle eğitici tarafından referans olarak alınması lazım
+
+913
+00:50:44,750 --> 00:50:46,750
+mesela JAWS anlatıyorsan
+
+914
+00:50:46,750 --> 00:50:47,750
+JAWS ile anlatıyorsan bunu
+
+915
+00:50:47,750 --> 00:50:49,750
+diyeceksin ki kontrol tipleri sınırlıdır
+
+916
+00:50:49,750 --> 00:50:51,750
+bunların durumları çoktur
+
+917
+00:50:51,750 --> 00:50:52,750
+bu durumlara göre ayırıyorum
+
+918
+00:50:52,750 --> 00:50:54,750
+yani önce kontrol standart kontrol
+
+919
+00:50:54,750 --> 00:50:55,750
+ya bunu eğitime yedirmesi lazım
+
+920
+00:50:55,750 --> 00:50:56,750
+yedirmesi lazım
+
+921
+00:50:56,750 --> 00:50:57,750
+teknik konuşması
+
+922
+00:50:57,750 --> 00:50:58,750
+hani kimse eğitimi dinlemez ama
+
+923
+00:50:58,750 --> 00:51:01,750
+bunu uygulama esnasında deneyim olarak sunması gerekiyor
+
+924
+00:51:01,750 --> 00:51:02,750
+sunması lazım
+
+925
+00:51:02,750 --> 00:51:03,750
+NVDA'yı anlatıyorsan
+
+926
+00:51:03,750 --> 00:51:05,750
+bak bu kontrollerle durumlar arasındaki değişmeyi
+
+927
+00:51:05,750 --> 00:51:08,750
+her birine ayrı bir kontrol deneyimi olarak ele alıp
+
+928
+00:51:08,750 --> 00:51:09,750
+öyle vermen lazım
+
+929
+00:51:09,750 --> 00:51:10,750
+var anlatıyorsan
+
+930
+00:51:10,750 --> 00:51:11,750
+var anlatıyorsan
+
+931
+00:51:11,750 --> 00:51:12,750
+kenar çubuğu
+
+932
+00:51:12,750 --> 00:51:13,750
+araç çubuğu
+
+933
+00:51:13,750 --> 00:51:14,750
+işte arama alanları gibi
+
+934
+00:51:14,750 --> 00:51:15,750
+arama çubukları gibi
+
+935
+00:51:15,750 --> 00:51:18,750
+konteynerların bu arayüzlerde neden hayati olduğunu
+
+936
+00:51:18,750 --> 00:51:19,750
+konteyner mantığı anlaşılmazsa
+
+937
+00:51:19,750 --> 00:51:20,750
+yani
+
+938
+00:51:20,750 --> 00:51:21,750
+voice over
+
+939
+00:51:21,750 --> 00:51:22,750
+ne kullanılamayacağını
+
+940
+00:51:22,750 --> 00:51:23,750
+çok iyi anlatman lazım
+
+941
+00:51:23,750 --> 00:51:24,750
+temelinde vermen lazım
+
+942
+00:51:24,750 --> 00:51:25,750
+bak
+
+943
+00:51:25,750 --> 00:51:26,750
+yani biz iki yayındır ki
+
+944
+00:51:26,750 --> 00:51:27,750
+normalde
+
+945
+00:51:27,750 --> 00:51:29,750
+çok da fazla ön hazırlığı
+
+946
+00:51:29,750 --> 00:51:30,750
+yani ön
+
+947
+00:51:30,750 --> 00:51:31,750
+nasıl ifade edeyim
+
+948
+00:51:31,750 --> 00:51:32,750
+bagajımız olmasına rağmen
+
+949
+00:51:32,750 --> 00:51:34,750
+bir bagajımız olmasına rağmen
+
+950
+00:51:34,750 --> 00:51:36,750
+iki yayında ancak bir yere yelebiliyor
+
+951
+00:51:36,750 --> 00:51:37,750
+yani
+
+952
+00:51:37,750 --> 00:51:38,750
+dolayısıyla bu işlerin
+
+953
+00:51:38,750 --> 00:51:39,750
+ya benim arkadaşlar
+
+954
+00:51:39,750 --> 00:51:40,750
+ben size şimdi bir şey anlatayım
+
+955
+00:51:40,750 --> 00:51:42,750
+sadece şu konuyu size anlatayım
+
+956
+00:51:42,750 --> 00:51:43,750
+bu böyle yapılamayacağını
+
+957
+00:51:43,750 --> 00:51:45,750
+eğitim yayınlarında söyleyeceğiz ama
+
+958
+00:51:45,750 --> 00:51:47,750
+tekrar burada söylemiş olalım
+
+959
+00:51:47,750 --> 00:51:48,750
+yani Bora
+
+960
+00:51:48,750 --> 00:51:49,750
+gerçekten bu meseleler
+
+961
+00:51:49,750 --> 00:51:50,750
+profesyonel mesele
+
+962
+00:51:50,750 --> 00:51:52,750
+yani profesyonel olarak ele alınması gereken
+
+963
+00:51:52,750 --> 00:51:53,750
+şeylerdir
+
+964
+00:51:53,750 --> 00:51:55,750
+ve kararların sebep ve sonuçları vardır
+
+965
+00:51:55,750 --> 00:51:57,750
+yani nasıl niye böyle
+
+966
+00:51:57,750 --> 00:51:58,750
+bu sırayla konuları anlatıyoruz
+
+967
+00:51:58,750 --> 00:52:00,750
+kararlarının sebepleri ve sonuçları
+
+968
+00:52:00,750 --> 00:52:01,750
+etkileri olur
+
+969
+00:52:01,750 --> 00:52:03,750
+bu yüzden bu yayınları
+
+970
+00:52:03,750 --> 00:52:04,750
+büyük bir gayretle
+
+971
+00:52:04,750 --> 00:52:05,750
+ve üstelik fedakarlıkla
+
+972
+00:52:05,750 --> 00:52:07,750
+sürdürmeye çalışıyoruz arkadaşlar
+
+973
+00:52:07,750 --> 00:52:09,750
+ve gerektiğinde tartışıyoruz da üstelik
+
+974
+00:52:09,750 --> 00:52:10,750
+yani birbirimizin üzerine geliyoruz
+
+975
+00:52:10,750 --> 00:52:11,750
+değil mi Bora
+
+976
+00:52:11,750 --> 00:52:13,750
+bu kadar üzerime gelmeseydin iyiydi
+
+977
+00:52:13,750 --> 00:52:14,750
+üzdüm beni Umar'a
+
+978
+00:52:14,750 --> 00:52:15,750
+kalbim kırıldı
+
+979
+00:52:15,750 --> 00:52:16,750
+gidiyorum ben
+
+980
+00:52:16,750 --> 00:52:17,750
+çekicem artık orada
+
+981
+00:52:17,750 --> 00:52:18,750
+bitti benim için
+
+982
+00:52:18,750 --> 00:52:20,750
+artık sen de program yapmam ben tamam mı
+
+983
+00:52:20,750 --> 00:52:21,750
+tamam
+
+984
+00:52:21,750 --> 00:52:22,750
+istemiyoruz
+
+985
+00:52:22,750 --> 00:52:23,750
+işte
+
+986
+00:52:23,750 --> 00:52:24,750
+yani o yüzden
+
+987
+00:52:24,750 --> 00:52:26,750
+yani bunlar ne konuşuyorlar falan diye
+
+988
+00:52:26,750 --> 00:52:27,750
+elbette düşünebilir insanlar
+
+989
+00:52:27,750 --> 00:52:28,750
+fakat gerçekten
+
+990
+00:52:28,750 --> 00:52:29,750
+konuştuğumuz şeylerin
+
+991
+00:52:29,750 --> 00:52:31,750
+kendi yayınlarımıza bile
+
+992
+00:52:31,750 --> 00:52:32,750
+baktığımızda
+
+993
+00:52:32,750 --> 00:52:34,750
+bir mutluluk verdiğini söylemem lazım
+
+994
+00:52:34,750 --> 00:52:35,750
+yani gerçekten
+
+995
+00:52:35,750 --> 00:52:36,750
+evet ben de ara sıra bakıp eğleniyorum
+
+996
+00:52:36,750 --> 00:52:37,750
+evet
+
+997
+00:52:37,750 --> 00:52:38,750
+peki
+
+998
+00:52:38,750 --> 00:52:39,750
+geçelim artık şimdi
+
+999
+00:52:39,750 --> 00:52:40,750
+konumuza geri dönelim
+
+1000
+00:52:40,750 --> 00:52:41,750
+biz ne konuşuyorduk Mustafa abi
+
+1001
+00:52:41,750 --> 00:52:42,750
+sen ince dağıttın kafanı ya
+
+1002
+00:52:42,750 --> 00:52:43,750
+evet abi
+
+1003
+00:52:43,750 --> 00:52:44,750
+ee
+
+1004
+00:52:44,750 --> 00:52:45,750
+toplam şöyle bir kendine gel
+
+1005
+00:52:45,750 --> 00:52:46,750
+böyle bir çay mı
+
+1006
+00:52:46,750 --> 00:52:47,750
+çay da yok
+
+1007
+00:52:47,750 --> 00:52:48,750
+çay da yok
+
+1008
+00:52:48,750 --> 00:52:50,750
+bizim gazımız bize yeter
+
+1009
+00:52:50,750 --> 00:52:51,750
+ekstra bir şey istiyor
+
+1010
+00:52:51,750 --> 00:52:52,750
+açıkçası yok
+
+1011
+00:52:52,750 --> 00:52:53,880
+yani
+
+1012
+00:52:53,880 --> 00:52:55,880
+şimdi biz bugün de konuşacağız
+
+1013
+00:52:55,880 --> 00:52:56,880
+arkadaşlar geçen yayında
+
+1014
+00:52:56,880 --> 00:52:58,880
+yani ekran okuyucuların yani
+
+1015
+00:52:58,880 --> 00:52:59,880
+cevabısını
+
+1016
+00:52:59,880 --> 00:53:01,880
+nvd yayın ve bu yayına sarkan kısmıyla
+
+1017
+00:53:01,880 --> 00:53:03,880
+boy savurun bu işlerin niye bu kadar farklı
+
+1018
+00:53:03,880 --> 00:53:05,880
+el aldığını konuştuk ama
+
+1019
+00:53:05,880 --> 00:53:09,880
+artık sıra tek tek öğelerin anlam ve işlev olarak ne olduğunu
+
+1020
+00:53:09,880 --> 00:53:11,880
+tek tek derken hepsini konuşmayacağız tabi ama
+
+1021
+00:53:11,880 --> 00:53:14,880
+bir çerçeve bir şey vermek istiyorum
+
+1022
+00:53:14,880 --> 00:53:15,880
+sizi bir yere kadar getireceğiz
+
+1023
+00:53:15,880 --> 00:53:16,880
+bir yere kadar getireceğiz yani
+
+1024
+00:53:16,880 --> 00:53:19,880
+çünkü böyle genel olarak konuşmak bir yerden sonra yetmiyor
+
+1025
+00:53:19,880 --> 00:53:20,880
+biz ne dedik
+
+1026
+00:53:20,880 --> 00:53:22,880
+arayüzde nesneler anlam ve işlev üretirler
+
+1027
+00:53:22,880 --> 00:53:23,880
+yedi bu nesneler neler
+
+1028
+00:53:23,880 --> 00:53:26,880
+yani farklı nesneler kullanmak
+
+1029
+00:53:26,880 --> 00:53:28,880
+bize arayüzde farklı ne söylüyor
+
+1030
+00:53:28,880 --> 00:53:30,880
+yani o arayüzün deklarasyonunu bize
+
+1031
+00:53:30,880 --> 00:53:32,880
+bildirdiği bilgiyi verdiği sunduğu bilgiyi
+
+1032
+00:53:32,880 --> 00:53:34,880
+nasıl değiştiriyor
+
+1033
+00:53:34,880 --> 00:53:35,880
+bunu anlayabilmemiz için
+
+1034
+00:53:35,880 --> 00:53:36,880
+bu nesneleri yani az buçuk
+
+1035
+00:53:36,880 --> 00:53:37,880
+burada anlatacağız
+
+1036
+00:53:37,880 --> 00:53:38,880
+bunlar eğitim meselesi normalde
+
+1037
+00:53:38,880 --> 00:53:40,880
+hani bahsetmiş eğitim konularının
+
+1038
+00:53:40,880 --> 00:53:41,880
+içerisinde olması gereken şeyler
+
+1039
+00:53:41,880 --> 00:53:43,880
+fakat anlam ve işlev ürettiklerini
+
+1040
+00:53:43,880 --> 00:53:45,880
+arayüz nesnelerinin gösterebilmek için
+
+1041
+00:53:45,880 --> 00:53:48,880
+bu arayüz nesnelerini size tanıtabilmemiz lazım
+
+1042
+00:53:48,880 --> 00:53:49,880
+belli ölçülerde
+
+1043
+00:53:49,880 --> 00:53:50,880
+yani en azından belli sınıflar altında
+
+1044
+00:53:50,880 --> 00:53:51,880
+buna da iş
+
+1045
+00:53:51,880 --> 00:53:53,880
+en azından arayüzü nasıl zihninizde
+
+1046
+00:53:53,880 --> 00:53:56,880
+canlandırmanız gerektiğini size deklar etmemiz lazım
+
+1047
+00:53:56,880 --> 00:53:58,880
+çünkü bak çok uzun yıllardır
+
+1048
+00:53:58,880 --> 00:54:00,880
+bilgisayar kullanan bilgisi olarak söylüyorum
+
+1049
+00:54:00,880 --> 00:54:03,880
+arayüzü zihninde canlandırabiliyor olmak
+
+1050
+00:54:03,880 --> 00:54:04,880
+bir arayüzü
+
+1051
+00:54:04,880 --> 00:54:05,880
+bir pencere açıldığında
+
+1052
+00:54:05,880 --> 00:54:07,880
+ne bileyim onu bir nesnim neçile gezdiğiniz
+
+1053
+00:54:07,880 --> 00:54:08,880
+ya da ekran okuyucunun
+
+1054
+00:54:08,880 --> 00:54:09,880
+sadece okumasıyla bile
+
+1055
+00:54:09,880 --> 00:54:11,880
+bir şeyler zihninizde canlanabiliyorsa
+
+1056
+00:54:11,880 --> 00:54:14,880
+uygulama kullanımının yüzde ellisini
+
+1057
+00:54:14,880 --> 00:54:15,880
+çözmüşsünüz demek
+
+1058
+00:54:15,880 --> 00:54:16,880
+bak bu kadar net söylüyorum
+
+1059
+00:54:16,880 --> 00:54:19,880
+şahsi tecrübelerime dayanarak söylüyorum bunu
+
+1060
+00:54:19,880 --> 00:54:21,880
+çünkü uygulama dediğimiz şey aslında
+
+1061
+00:54:21,880 --> 00:54:22,880
+arayüzlerden ibaret zaten
+
+1062
+00:54:22,880 --> 00:54:26,880
+yani o arayüzleri size verdiği fonksiyonellikten ibaret
+
+1063
+00:54:26,880 --> 00:54:28,880
+bir arayüzü anladığınızda
+
+1064
+00:54:28,880 --> 00:54:30,880
+geriye kalan tek şey deneyim oluyor
+
+1065
+00:54:30,880 --> 00:54:32,880
+o da geriye kalan yüzde ellisini temsil ediyor zaten
+
+1066
+00:54:32,880 --> 00:54:33,880
+evet
+
+1067
+00:54:33,880 --> 00:54:35,880
+o yüzden biz bu bölümde sizlere
+
+1068
+00:54:35,880 --> 00:54:36,880
+belli bir ölçüde
+
+1069
+00:54:36,880 --> 00:54:37,880
+iki yayında
+
+1070
+00:54:37,880 --> 00:54:38,880
+yani bu yayında
+
+1071
+00:54:38,880 --> 00:54:39,880
+devamı olacak
+
+1072
+00:54:39,880 --> 00:54:40,880
+evet
+
+1073
+00:54:40,880 --> 00:54:41,880
+tabii ki
+
+1074
+00:54:41,880 --> 00:54:42,880
+ama bu bölümde sizlere temel olarak
+
+1075
+00:54:42,880 --> 00:54:44,880
+arayüzün iskeletini zihninizde canlandırıp
+
+1076
+00:54:44,880 --> 00:54:45,880
+öyle bırakırız
+
+1077
+00:54:45,880 --> 00:54:46,880
+öyle kalın
+
+1078
+00:54:46,880 --> 00:54:48,880
+haftaya da kaldığınız yerden
+
+1079
+00:54:48,880 --> 00:54:49,880
+sizi alıp götüreceğiz
+
+1080
+00:54:49,880 --> 00:54:50,880
+değişik yerlere götüreceğiz
+
+1081
+00:54:50,880 --> 00:54:51,880
+hani gezi var
+
+1082
+00:54:51,880 --> 00:54:52,880
+gezdireceğiz
+
+1083
+00:54:52,880 --> 00:54:53,880
+bugün müzeyi gidiyoruz
+
+1084
+00:54:53,880 --> 00:54:54,880
+yani bu
+
+1085
+00:54:54,880 --> 00:54:55,880
+cinsel bir tura çıkıyoruz arkadaşlar
+
+1086
+00:54:55,880 --> 00:54:56,880
+peki
+
+1087
+00:54:56,880 --> 00:54:57,880
+brain tool
+
+1088
+00:54:57,880 --> 00:54:58,880
+brain tool
+
+1089
+00:54:59,880 --> 00:55:00,880
+şimdi
+
+1090
+00:55:00,880 --> 00:55:01,880
+tabii önce şey
+
+1091
+00:55:01,880 --> 00:55:03,880
+abi senle konuşunca benim İngilizcem bozuluyor
+
+1092
+00:55:03,880 --> 00:55:04,880
+değil mi değil mi
+
+1093
+00:55:04,880 --> 00:55:05,880
+şimdi
+
+1094
+00:55:05,880 --> 00:55:06,880
+konuşurken
+
+1095
+00:55:06,880 --> 00:55:08,880
+sırayla gidelim istiyorum
+
+1096
+00:55:08,880 --> 00:55:10,880
+aslında arayüz nesnelerinin taşındığı
+
+1097
+00:55:10,880 --> 00:55:11,880
+yani
+
+1098
+00:55:11,880 --> 00:55:12,880
+konteyn edildiği yerlerden
+
+1099
+00:55:12,880 --> 00:55:13,880
+pencerelerden
+
+1100
+00:55:13,880 --> 00:55:14,880
+başlamak istiyorum
+
+1101
+00:55:14,880 --> 00:55:15,880
+Bora
+
+1102
+00:55:15,880 --> 00:55:16,880
+mesela
+
+1103
+00:55:16,880 --> 00:55:17,880
+önce şunu ben açıklayayım abi
+
+1104
+00:55:17,880 --> 00:55:18,880
+konteyn etmek ne demek
+
+1105
+00:55:18,880 --> 00:55:19,880
+benim bunu bir açıklamaya
+
+1106
+00:55:19,880 --> 00:55:21,880
+ihtiyacımız olduğunu düşünmem gerekiyor
+
+1107
+00:55:21,880 --> 00:55:22,880
+kesinlikle evet
+
+1108
+00:55:22,880 --> 00:55:23,880
+ve benim bunu açıklamam gerekiyor
+
+1109
+00:55:23,880 --> 00:55:24,880
+ben bunu açıklayayım
+
+1110
+00:55:24,880 --> 00:55:25,880
+arkadaşlar şimdi biz
+
+1111
+00:55:25,880 --> 00:55:26,880
+birazdan sizlere
+
+1112
+00:55:26,880 --> 00:55:27,880
+zihinsel olarak
+
+1113
+00:55:27,880 --> 00:55:28,880
+pencerelerin nasıl çizildiğini
+
+1114
+00:55:28,880 --> 00:55:29,880
+anlatacağız
+
+1115
+00:55:29,880 --> 00:55:30,880
+ve bunun hiyerarşik olarak
+
+1116
+00:55:30,880 --> 00:55:31,880
+nasıl konumlandırıldığını
+
+1117
+00:55:31,880 --> 00:55:32,880
+anlatacağız ama
+
+1118
+00:55:32,880 --> 00:55:33,880
+konteyn etmek
+
+1119
+00:55:33,880 --> 00:55:34,880
+yani bir şeyin taşıyıcısı
+
+1120
+00:55:34,880 --> 00:55:35,880
+olmak ne demek
+
+1121
+00:55:35,880 --> 00:55:37,880
+kapsayıcısı
+
+1122
+00:55:37,880 --> 00:55:38,880
+olmak ne demek
+
+1123
+00:55:38,880 --> 00:55:39,880
+bunu anlatmak istiyorum sizlere
+
+1124
+00:55:39,880 --> 00:55:40,880
+günlük hayattan
+
+1125
+00:55:40,880 --> 00:55:41,880
+bir örnekle
+
+1126
+00:55:41,880 --> 00:55:42,880
+şimdi biz birkaç yayın önce
+
+1127
+00:55:42,880 --> 00:55:43,880
+hatırlarsanız
+
+1128
+00:55:43,880 --> 00:55:44,880
+nesneler üzerinde
+
+1129
+00:55:44,880 --> 00:55:45,880
+bir konuşma yapmıştık
+
+1130
+00:55:45,880 --> 00:55:46,880
+ikinci yayında
+
+1131
+00:55:46,880 --> 00:55:47,880
+yanlış hatırlamıyorsam
+
+1132
+00:55:47,880 --> 00:55:48,880
+gider bakarsınız
+
+1133
+00:55:48,880 --> 00:55:49,880
+dinlemeyen varsa gitsin dinlesin
+
+1134
+00:55:49,880 --> 00:55:50,880
+ikinci yayında biz
+
+1135
+00:55:50,880 --> 00:55:51,880
+yanlış hatırlamıyorsam
+
+1136
+00:55:51,880 --> 00:55:52,880
+sizlere
+
+1137
+00:55:52,880 --> 00:55:53,880
+ebeveyn çocuk ilişkisinden
+
+1138
+00:55:53,880 --> 00:55:54,880
+bahsetmiştik
+
+1139
+00:55:54,880 --> 00:55:55,880
+işte bir araç çubuğunun
+
+1140
+00:55:55,880 --> 00:55:56,880
+ebeveyn olduğunu
+
+1141
+00:55:56,880 --> 00:55:57,880
+ve içindeki düğmelerin
+
+1142
+00:55:57,880 --> 00:55:59,880
+onun çocukları olduğunu
+
+1143
+00:55:59,880 --> 00:56:00,880
+ve her bir düğmenin
+
+1144
+00:56:00,880 --> 00:56:01,880
+yanındaki düğmeyle
+
+1145
+00:56:01,880 --> 00:56:02,880
+sibling yani
+
+1146
+00:56:02,880 --> 00:56:03,880
+kardeş olduğunu
+
+1147
+00:56:03,880 --> 00:56:04,880
+açıklamıştık
+
+1148
+00:56:04,880 --> 00:56:05,880
+ama bu zihnimizde
+
+1149
+00:56:05,880 --> 00:56:06,880
+ağaç görünümü
+
+1150
+00:56:06,880 --> 00:56:07,880
+hiyerarşisiyle
+
+1151
+00:56:07,880 --> 00:56:08,880
+çok rahat
+
+1152
+00:56:08,880 --> 00:56:09,880
+canlandırabileceğimiz bir şey
+
+1153
+00:56:09,880 --> 00:56:10,880
+ama arayüz
+
+1154
+00:56:10,880 --> 00:56:11,880
+tek boyutlu bir şey
+
+1155
+00:56:11,880 --> 00:56:12,880
+değil arkadaşlar
+
+1156
+00:56:12,880 --> 00:56:13,880
+arayüz iki boyutlu bir şey
+
+1157
+00:56:13,880 --> 00:56:14,880
+hatta yerine göre
+
+1158
+00:56:14,880 --> 00:56:15,880
+bazen üç boyutlu da olabilir
+
+1159
+00:56:15,880 --> 00:56:17,880
+çünkü önüne modullar açılıyor
+
+1160
+00:56:17,880 --> 00:56:18,880
+bunları da konuşacağız
+
+1161
+00:56:18,880 --> 00:56:19,880
+önüne modullar açılıyor
+
+1162
+00:56:19,880 --> 00:56:20,880
+ne bileyim
+
+1163
+00:56:20,880 --> 00:56:21,880
+gelir gider
+
+1164
+00:56:21,880 --> 00:56:22,880
+kafası gidip
+
+1165
+00:56:22,880 --> 00:56:23,880
+paneller var
+
+1166
+00:56:23,880 --> 00:56:24,880
+gidiyor geliyor
+
+1167
+00:56:24,880 --> 00:56:25,880
+öyle şeyler olduğu için
+
+1168
+00:56:25,880 --> 00:56:26,880
+tabii
+
+1169
+00:56:26,880 --> 00:56:27,880
+yani bu
+
+1170
+00:56:27,880 --> 00:56:28,880
+üç boyutlu
+
+1171
+00:56:28,880 --> 00:56:29,880
+şeye de evriliyor
+
+1172
+00:56:29,880 --> 00:56:30,880
+bir evrene de evriliyor
+
+1173
+00:56:30,880 --> 00:56:31,880
+şimdi burada
+
+1174
+00:56:31,880 --> 00:56:32,880
+konteyn etmek
+
+1175
+00:56:32,880 --> 00:56:33,880
+kapsayıcı olmak
+
+1176
+00:56:33,880 --> 00:56:34,880
+ne demek arkadaşlar
+
+1177
+00:56:34,880 --> 00:56:35,880
+şimdi biz
+
+1178
+00:56:35,880 --> 00:56:36,880
+bunu zihnimizde
+
+1179
+00:56:36,880 --> 00:56:37,880
+canlandırabilmek için
+
+1180
+00:56:37,880 --> 00:56:38,880
+gerçek hayattan örnekler
+
+1181
+00:56:38,880 --> 00:56:39,880
+üzerinden konuşmak
+
+1182
+00:56:39,880 --> 00:56:40,880
+zorundayız
+
+1183
+00:56:40,880 --> 00:56:41,880
+şimdi yine
+
+1184
+00:56:41,880 --> 00:56:42,880
+o videoda da örnek
+
+1185
+00:56:42,880 --> 00:56:43,880
+vermiştim
+
+1186
+00:56:43,880 --> 00:56:44,880
+önümdeki masadan örnek
+
+1187
+00:56:44,880 --> 00:56:46,880
+yine aynı şekilde devam edelim
+
+1188
+00:56:46,880 --> 00:56:47,880
+şimdi bir masa
+
+1189
+00:56:47,880 --> 00:56:48,880
+üzerindeki
+
+1190
+00:56:48,880 --> 00:56:49,880
+onun üzerinde duran
+
+1191
+00:56:49,880 --> 00:56:50,880
+her şeye sahip olan
+
+1192
+00:56:50,880 --> 00:56:51,880
+bir eşyadır
+
+1193
+00:56:51,880 --> 00:56:52,880
+bir nesnedir
+
+1194
+00:56:52,880 --> 00:56:53,880
+yani masa
+
+1195
+00:56:53,880 --> 00:56:54,880
+yanındakilerden
+
+1196
+00:56:54,880 --> 00:56:55,880
+sorumlu değildir
+
+1197
+00:56:55,880 --> 00:56:56,880
+ama üzerinde duran
+
+1198
+00:56:56,880 --> 00:56:57,880
+şeylerin
+
+1199
+00:56:57,880 --> 00:56:58,880
+bütün yükünü taşır
+
+1200
+00:56:58,880 --> 00:56:59,880
+onun üzerindeki
+
+1201
+00:56:59,880 --> 00:57:00,880
+her şeyin
+
+1202
+00:57:00,880 --> 00:57:01,880
+sorumluluğunu üstlenir
+
+1203
+00:57:01,880 --> 00:57:02,880
+yani masanın üzerinde
+
+1204
+00:57:02,880 --> 00:57:03,880
+benim şu anda laptopum var
+
+1205
+00:57:03,880 --> 00:57:04,880
+kablosuz klavyem var
+
+1206
+00:57:04,880 --> 00:57:06,880
+işte A3 tarayıcım var
+
+1207
+00:57:06,880 --> 00:57:07,880
+ne bileyim ses kartım var
+
+1208
+00:57:07,880 --> 00:57:08,880
+burada
+
+1209
+00:57:08,880 --> 00:57:10,880
+işte kablosuz mouseum var
+
+1210
+00:57:10,880 --> 00:57:11,880
+bir şeyler var
+
+1211
+00:57:11,880 --> 00:57:12,880
+burada ne bileyim bardak var
+
+1212
+00:57:12,880 --> 00:57:13,880
+bir şey var
+
+1213
+00:57:13,880 --> 00:57:14,880
+hani bütün bunların
+
+1214
+00:57:14,880 --> 00:57:16,880
+sorumluluğunu üstlenen şey
+
+1215
+00:57:16,880 --> 00:57:17,880
+masadır
+
+1216
+00:57:17,880 --> 00:57:18,880
+dolayısıyla
+
+1217
+00:57:18,880 --> 00:57:19,880
+masa gerçek hayatta
+
+1218
+00:57:19,880 --> 00:57:20,880
+bu masanın üzerindeki
+
+1219
+00:57:20,880 --> 00:57:21,880
+bütün eşyaların
+
+1220
+00:57:21,880 --> 00:57:22,880
+kapsayıcısı
+
+1221
+00:57:22,880 --> 00:57:23,880
+konumunda oluyor
+
+1222
+00:57:23,880 --> 00:57:24,880
+konteyneri
+
+1223
+00:57:24,880 --> 00:57:25,880
+tutucusu konumunda oluyor
+
+1224
+00:57:25,880 --> 00:57:28,880
+ben masayı nereye çekersem
+
+1225
+00:57:28,880 --> 00:57:29,880
+dolayısıyla
+
+1226
+00:57:29,880 --> 00:57:30,880
+beklenen şey nedir
+
+1227
+00:57:30,880 --> 00:57:31,880
+içindeki her şeyinde
+
+1228
+00:57:31,880 --> 00:57:33,880
+onunla beraber çekilmesidir
+
+1229
+00:57:33,880 --> 00:57:34,880
+üstündeki tarayıcı da
+
+1230
+00:57:34,880 --> 00:57:35,880
+hiç yerini kaybetmez
+
+1231
+00:57:35,880 --> 00:57:37,880
+ama masa nereye giderse
+
+1232
+00:57:37,880 --> 00:57:38,880
+tarayıcı da bilgisayarda
+
+1233
+00:57:38,880 --> 00:57:40,880
+onunla beraber gelmiş olur
+
+1234
+00:57:40,880 --> 00:57:42,880
+bu konteyner dediğimiz yapının
+
+1235
+00:57:42,880 --> 00:57:43,880
+gerçek doğasıdır
+
+1236
+00:57:43,880 --> 00:57:45,880
+bilgisayar dünyasında da
+
+1237
+00:57:45,880 --> 00:57:46,880
+bu böyledir
+
+1238
+00:57:46,880 --> 00:57:47,880
+yani siz
+
+1239
+00:57:47,880 --> 00:57:49,880
+önünüzde bir tane word belgesi olsun
+
+1240
+00:57:49,880 --> 00:57:50,880
+o word belgesinde
+
+1241
+00:57:50,880 --> 00:57:51,880
+metnin yazılı olduğu kısmın
+
+1242
+00:57:51,880 --> 00:57:53,880
+sonundan fare ile tutup
+
+1243
+00:57:53,880 --> 00:57:54,880
+onu yukarı doğru iterseniz
+
+1244
+00:57:54,880 --> 00:57:56,880
+içindeki metinler de
+
+1245
+00:57:56,880 --> 00:57:57,880
+onunla beraber
+
+1246
+00:57:57,880 --> 00:57:59,880
+yukarı doğru taşınmış olur
+
+1247
+00:57:59,880 --> 00:58:00,880
+mesela bir tablo ekliyorlar
+
+1248
+00:58:00,880 --> 00:58:01,880
+word abi
+
+1249
+00:58:01,880 --> 00:58:03,880
+adam tablonun sağ üstünden tutuyor
+
+1250
+00:58:03,880 --> 00:58:05,880
+tabloyu mesela yukarı doğru çekiyor
+
+1251
+00:58:05,880 --> 00:58:08,880
+tabloyu onun üstündeki metne biraz daha yaklaştırıyor
+
+1252
+00:58:08,880 --> 00:58:12,880
+ama tablonun şekli içindeki sütunlar satırlar bozulmuyor
+
+1253
+00:58:12,880 --> 00:58:15,880
+komple hep beraber metne doğru yaklaşıyorlar
+
+1254
+00:58:15,880 --> 00:58:18,880
+şimdi bunu zihnimizde canlandırabilmek neden önemli
+
+1255
+00:58:18,880 --> 00:58:21,880
+birincisi arayüzü kavramak için önemli
+
+1256
+00:58:21,880 --> 00:58:24,880
+ikincisi hani biz hep şeyden korkuyoruz ya abi
+
+1257
+00:58:24,880 --> 00:58:25,880
+işte elimde bir belge var
+
+1258
+00:58:25,880 --> 00:58:29,880
+ben bunun kağıdın üzerinde nasıl yerleştiğini zihnimde canlandıracağım
+
+1259
+00:58:29,880 --> 00:58:33,880
+nasıl görsel olarak bunun tatmin edici görünebildiğini yöneteceğim
+
+1260
+00:58:33,880 --> 00:58:36,880
+işte markdown'la ya da ne bileyim
+
+1261
+00:58:36,880 --> 00:58:39,880
+typist ile ben pdf formu hazırlarken
+
+1262
+00:58:39,880 --> 00:58:44,880
+metinler arasındaki düzeni o boşlukları çekilen çizgiyi nasıl düzenleyeceğim
+
+1263
+00:58:44,880 --> 00:58:48,880
+aslında bunu yapabilmenin sırrı tam olarak burada yatıyor
+
+1264
+00:58:48,880 --> 00:58:54,880
+yani bir şeylerin bir şeyleri contain ettiğini taşıdığını ona sahip olduğunu anlamaktan yatıyor
+
+1265
+00:58:54,880 --> 00:58:58,880
+şimdi bizde size temelde windows yetim sistemi üzerinde konuşacağız bugün
+
+1266
+00:58:58,880 --> 00:59:05,880
+bu windows yetim sistemi üzerinde pencerelerin arayüzün nasıl birbirlerini taşıdıkları üzerinden ilerleyeceğiz
+
+1267
+00:59:05,880 --> 00:59:08,880
+sonra gideceğiz ve Mustafa abiye sözü şöyle bırakacağım Mustafa abi
+
+1268
+00:59:08,880 --> 00:59:14,880
+neden her bir haltı kapsayan şey masaüstüdür diyorum topu sana bırakıyorum ben gidiyordum
+
+1269
+00:59:14,880 --> 00:59:22,880
+şimdi normalde önce şeyi söyleyeyim bir şeyi contain ettiğini düşündüğün taşıdığını düşündüğün şeyin taşıdığı şeyle mutlaka bir ilişkisi vardır
+
+1270
+00:59:22,880 --> 00:59:29,880
+sakız kutularını düşünün böyle dört köşe alırsınız ve içinde o kutuyu onun sakız kutusu olduğunu bildiğiniz sürece
+
+1271
+00:59:29,880 --> 00:59:33,880
+çünkü şeklini de bilirsiniz daha önce almışsınızdır benziyordur birbiri
+
+1272
+00:59:33,880 --> 00:59:40,880
+daha önce aldığınızda aynı tarz olarak bilirsiniz ki bunun içinde sakız var ya da böyle küçük çikolata kutuları oluyor Bora
+
+1273
+00:59:40,880 --> 00:59:43,880
+hani böyle böyle ince çikolata kutuları olur küçük
+
+1274
+00:59:43,880 --> 00:59:48,880
+tüp çikolatayı diyorsun abi evet tüp çikolata diyorum şey bu kare kare küçük çikolatalar oluyor
+
+1275
+00:59:48,880 --> 00:59:49,880
+evet evet aşırı tadı
+
+1276
+00:59:49,880 --> 00:59:50,880
+biliyorum şekmeceli çikolata
+
+1277
+00:59:50,880 --> 00:59:52,880
+şekmeceli evet çok severdim ben onları
+
+1278
+00:59:52,880 --> 00:59:53,880
+biz hala yiyoruz abi
+
+1279
+00:59:53,880 --> 00:59:56,880
+evet çok güzel çok güzel bir çikolatadır mesela
+
+1280
+00:59:56,880 --> 00:59:57,880
+kahve yanı iyi gidiyor
+
+1281
+00:59:57,880 --> 01:00:01,880
+bu mesela şimdi sen o kutuya baktığında içindeki çikolata aklına gelir değil mi?
+
+1282
+01:00:01,880 --> 01:00:02,880
+evet
+
+1283
+01:00:02,880 --> 01:00:06,880
+işte o yüzden container dediğin şey aslında içindeki şeyi aklına getirendir
+
+1284
+01:00:06,880 --> 01:00:12,880
+biz şimdi burada göstereceğiz yani araç çubuğu ne bileyim kenar çubuğu menü vurm çubuğu ne anlama geliyor diye
+
+1285
+01:00:12,880 --> 01:00:16,880
+ama gösterdiğimizde fark edeceğiz ki aslında bunlar çok standart deklarasyonlar
+
+1286
+01:00:16,880 --> 01:00:21,880
+sadece hani bize çok iyi anlatılmadığı için bizim kafamızda aşırı karmaşık salt görselmiş gibi zannediliyor
+
+1287
+01:00:21,880 --> 01:00:26,880
+ama aslında bir container kendi içindeki şeyi tanıtan onu deklare eden bir şeydir
+
+1288
+01:00:26,880 --> 01:00:28,880
+onu beklersin çünkü onun içinde olmasın onu beklersin
+
+1289
+01:00:28,880 --> 01:00:30,880
+şimdi masa üstüne bağlayacağız
+
+1290
+01:00:30,880 --> 01:00:35,880
+arkadaşlar normalde bir pencere mesela Mac'te de Windows'ta da böyledir
+
+1291
+01:00:35,880 --> 01:00:43,880
+herhalde Windows yani bu host ana sahip olan pencereyi başlarken hiyerarşi en tepede masa üstü olur
+
+1292
+01:00:43,880 --> 01:00:44,880
+çünkü neden?
+
+1293
+01:00:44,880 --> 01:00:46,880
+çünkü görev çubuğu masa üstünde değil mi Bora?
+
+1294
+01:00:46,880 --> 01:00:47,880
+evet
+
+1295
+01:00:47,880 --> 01:00:50,880
+yani bütün işletim sisteminin etkileşimine sen nerede başlıyorsun?
+
+1296
+01:00:50,880 --> 01:00:51,880
+masa üstünde başlıyorsun
+
+1297
+01:00:51,880 --> 01:00:57,880
+masa üstü olmasaydı yani masa üstü olmasaydı derken elbette başka tip etkileşim yaratılabilirdi
+
+1298
+01:00:57,880 --> 01:01:00,880
+fakat mesela Mac'te de Windows'ta da Linux'ta da öyle herhalde değil mi?
+
+1299
+01:01:00,880 --> 01:01:03,880
+evet evet onlarda da bir masa üstü şey var
+
+1300
+01:01:03,880 --> 01:01:04,880
+terminolojisi var
+
+1301
+01:01:04,880 --> 01:01:09,880
+çünkü masa üstü ne kadar eskimiş bir fikir de olsa senin masanın üstüdür
+
+1302
+01:01:09,880 --> 01:01:12,880
+ana konteynerın yani ana taşıyıcı olan şeydir
+
+1303
+01:01:12,880 --> 01:01:14,880
+ve bu masa üstünde sadece kısa yollar durmaz
+
+1304
+01:01:14,880 --> 01:01:16,880
+görev çubuğu gibi işte sistem tepsisi gibi
+
+1305
+01:01:16,880 --> 01:01:18,880
+DAC gibi işte ne bileyim Apple menü çubuğu gibi
+
+1306
+01:01:18,880 --> 01:01:21,880
+başlat menüsü gibi işte bunların hepsi masa üstünde çünkü
+
+1307
+01:01:21,880 --> 01:01:26,880
+gibi şeyler senin merkezi olarak işletim sistemin yolculuğuna başladığın yerdir
+
+1308
+01:01:26,880 --> 01:01:31,880
+mesela önceden özellikle bu Windows 95 98'de bu öğeleri daha da görsel yapıyorlar
+
+1309
+01:01:31,880 --> 01:01:33,880
+işte geri dönüşüm kutusu evrak çantası
+
+1310
+01:01:33,880 --> 01:01:37,880
+bunlar çok net olarak masanın üstündeki klasörler çöp sepeti gibi dururdu
+
+1311
+01:01:37,880 --> 01:01:43,880
+şimdi de masa üstü bilgisayar yani grafik arayüz etkileşiminin başladığı
+
+1312
+01:01:43,880 --> 01:01:48,880
+o etkileşimin hani düşün yer çekimi gibi düşünün arkadaşlar
+
+1313
+01:01:48,880 --> 01:01:50,880
+hani eğer bir yer çekimi olmasaydı
+
+1314
+01:01:50,880 --> 01:01:54,880
+öğelerin bir yerde sabitlenmesini mümkün olmaz dünyada yer çekimi olmasın
+
+1315
+01:01:54,880 --> 01:01:56,880
+öyle bir avantajı var değil mi?
+
+1316
+01:01:56,880 --> 01:01:57,880
+yer çekimi olan şeyler için
+
+1317
+01:01:57,880 --> 01:01:58,880
+belli bir hiyerarşi belirtiyor
+
+1318
+01:01:58,880 --> 01:02:01,880
+evet işte masa üstünü bir tür yer çekimi gibi düşünün
+
+1319
+01:02:01,880 --> 01:02:04,880
+o yer çekiminin kuvvetini de o masa üstünün yetenekleri gibi düşünün
+
+1320
+01:02:04,880 --> 01:02:08,880
+yani görev çubuğu işte başlat menüsü işte Mac'de DAC
+
+1321
+01:02:08,880 --> 01:02:11,880
+bak bilmiyorum işte nom da nasıl plazma da falan nasıl
+
+1322
+01:02:11,880 --> 01:02:15,880
+abi mesela Gnome'de da şey var masa üstünde öğeler var
+
+1323
+01:02:15,880 --> 01:02:19,880
+üst araç çubuğu, alt araç çubuğu, sol araç çubuğu, sağ araç çubuğu var
+
+1324
+01:02:19,880 --> 01:02:21,880
+orada dört tarafı da kullanabiliyorsun
+
+1325
+01:02:21,880 --> 01:02:24,880
+mesela sen üst araç çubuğuna başlat menüsü gibi o menüyü koyup
+
+1326
+01:02:24,880 --> 01:02:27,880
+sol araç çubuğuna en sık kullandığın 4-5 uygulama yerleştirip
+
+1327
+01:02:27,880 --> 01:02:30,880
+sağ araç çubuğuna bilgisayarı kapatma özelliğini koyup
+
+1328
+01:02:30,880 --> 01:02:33,880
+alt araç çubuğuna da saati, tarihi, bataryayı, pili falan yerleştirebiliyorsun
+
+1329
+01:02:33,880 --> 01:02:37,880
+Mac'de de mesela orada da masaüstü var, altta uygulamalar var
+
+1330
+01:02:37,880 --> 01:02:41,880
+üstte, sol üstte de şey var menü çubuğu, onun sağ üstünde şey var
+
+1331
+01:02:41,880 --> 01:02:45,880
+durum menüleri var ama hemen hemen ekran kuyucuyla bu hiyerarşi de görmüyorsun
+
+1332
+01:02:45,880 --> 01:02:46,880
+yani orada bir yalıtıklık var
+
+1333
+01:02:46,880 --> 01:02:48,880
+mesela Windows'da da bence var o yalıtıklıkta
+
+1334
+01:02:48,880 --> 01:02:49,880
+o kötü bir şey
+
+1335
+01:02:49,880 --> 01:02:52,880
+hatta insanların ekran kuyucu nesneyim nesneylerine falan
+
+1336
+01:02:52,880 --> 01:02:55,880
+aşina olmakla zorlamaların sebebi de masaüstünün
+
+1337
+01:02:55,880 --> 01:02:57,880
+sistemimleci seviyesinde biraz yalıtık olması işte
+
+1338
+01:02:57,880 --> 01:03:00,880
+masaüstü normalde bizim işte o yerçekimli alanımızdır
+
+1339
+01:03:00,880 --> 01:03:05,880
+yani öğelerle, uygulamalarla etkileşim kurmamızı sağlayan referans zemin masaüstüdür
+
+1340
+01:03:05,880 --> 01:03:09,880
+bunu Mac OS'de Windows'da işte Linux'de farklı kullanırsın
+
+1341
+01:03:09,880 --> 01:03:10,880
+mesela Bora şeydekini anlatır
+
+1342
+01:03:10,880 --> 01:03:13,880
+ya aslında abi masaüstü masaüstü diyoruz ya
+
+1343
+01:03:13,880 --> 01:03:16,880
+bunu ziyanında canlandırmak için çok fazla örnek verebiliriz
+
+1344
+01:03:16,880 --> 01:03:20,880
+ama şunu düşünmemiz bence masaüstünü anlamamız için yeterli
+
+1345
+01:03:20,880 --> 01:03:23,880
+şimdi neden her şeyin üstünde masaüstü var?
+
+1346
+01:03:23,880 --> 01:03:26,880
+bilgisayarı kullanmak için bir görenin neye ihtiyacı var?
+
+1347
+01:03:26,880 --> 01:03:27,880
+ekrana ihtiyacı var değil mi?
+
+1348
+01:03:27,880 --> 01:03:28,880
+her şeyden önce
+
+1349
+01:03:28,880 --> 01:03:29,880
+evet
+
+1350
+01:03:29,880 --> 01:03:30,880
+yani mouse'u klavye'yi geçtim
+
+1351
+01:03:30,880 --> 01:03:31,880
+bir ekran lazım
+
+1352
+01:03:31,880 --> 01:03:34,880
+bu adamlar ekran olmadı mı kullanamıyorlar bu cihazı sonuçta
+
+1353
+01:03:34,880 --> 01:03:35,880
+evet
+
+1354
+01:03:35,880 --> 01:03:36,880
+o ekran ne yapıyor?
+
+1355
+01:03:36,880 --> 01:03:38,880
+pencereleri gösteren bir şey değil mi?
+
+1356
+01:03:38,880 --> 01:03:41,880
+yani her açılan pencere aslında o ekranda açılıyor
+
+1357
+01:03:41,880 --> 01:03:46,880
+ama bu ekranı temsil eden bir standart kapsayıcı pencereye ihtiyaç var
+
+1358
+01:03:46,880 --> 01:03:48,880
+ekranın boyutlarını sınırlandıran
+
+1359
+01:03:48,880 --> 01:03:50,880
+neyin nerede duracağına karar veren
+
+1360
+01:03:50,880 --> 01:03:54,880
+bir üst penceresi açıldığında o pencerenin boyutlarını sınırlandıracak
+
+1361
+01:03:54,880 --> 01:03:56,880
+köşelerini belirleyecek
+
+1362
+01:03:56,880 --> 01:03:58,880
+ya da o pencerelerle etkileşime girdiğinde
+
+1363
+01:03:58,880 --> 01:04:01,880
+o pencerenin ekranın neresinden nasıl davranacağını belirleyecek
+
+1364
+01:04:01,880 --> 01:04:04,880
+bir kapsayıcıya ihtiyacı duruyor
+
+1365
+01:04:04,880 --> 01:04:07,880
+işte o masaüstü dediğimizde bilgisayarın ana ekranı
+
+1366
+01:04:07,880 --> 01:04:09,880
+telefonlarda da mesela ana ekranları bu
+
+1367
+01:04:09,880 --> 01:04:10,880
+launcher'dır
+
+1368
+01:04:10,880 --> 01:04:13,880
+çünkü bir telefon açıldığı zaman ilk açılan şey launcher'dır aslında
+
+1369
+01:04:13,880 --> 01:04:15,880
+yani o başlatıcı uygulamasıdır
+
+1370
+01:04:15,880 --> 01:04:18,880
+bütün tıklayarak açtığınız uygulamalar
+
+1371
+01:04:18,880 --> 01:04:20,880
+özünde bu ekran okuyucu diyorum
+
+1372
+01:04:20,880 --> 01:04:23,880
+özünde bu launcher'ın üzerine açılırlar
+
+1373
+01:04:23,880 --> 01:04:25,880
+hatta launcher'ın özelliği de
+
+1374
+01:04:25,880 --> 01:04:27,880
+Android tarafında iOS tarafında şudur
+
+1375
+01:04:27,880 --> 01:04:30,880
+her zaman yukarı tarafta bir bildirim bölümü gösterir
+
+1376
+01:04:30,880 --> 01:04:33,880
+Android'de de alt tarafta her zaman bir geri bilmem ne düğmesi
+
+1377
+01:04:33,880 --> 01:04:35,880
+ya da kaydırılabilir bir panel gösterir
+
+1378
+01:04:35,880 --> 01:04:38,880
+uygulamada geri gel çıkış yap ya da son uygulamaları göster gibi
+
+1379
+01:04:38,880 --> 01:04:43,880
+eylemler için bütün uygulamalarda ortak işlevleri yerine getirebilecek
+
+1380
+01:04:43,880 --> 01:04:45,880
+bir kapsayıcı görevi görür masaüstü
+
+1381
+01:04:45,880 --> 01:04:48,880
+o yüzden en tepe hiyerarşi masaüstüdür
+
+1382
+01:04:48,880 --> 01:04:50,880
+her şey masaüstünün altında açılır
+
+1383
+01:04:50,880 --> 01:04:52,880
+görev çubuğu da masaüstünün altında açılır
+
+1384
+01:04:52,880 --> 01:04:53,880
+masaüstü öğeleri de
+
+1385
+01:04:53,880 --> 01:04:56,880
+bu listede masaüstü penceresinin altında açılır
+
+1386
+01:04:56,880 --> 01:04:58,880
+hatta başka pencereler açtığımızda da
+
+1387
+01:04:58,880 --> 01:05:02,880
+bu masaüstünün üzerinde açık olan pencere listesine yeni bir öğe olarak eklenir
+
+1388
+01:05:02,880 --> 01:05:04,880
+o yüzden masaüstü kapsayıcıdır
+
+1389
+01:05:04,880 --> 01:05:08,880
+ve neveda şift yukarı oklu ya da nevedenumlok 8 ile en tepeye çıktığınızda
+
+1390
+01:05:08,880 --> 01:05:10,880
+en son masaüstünü duyarsınız
+
+1391
+01:05:10,880 --> 01:05:12,880
+masaüstü pencere bir daha yukarı çıktığınızda
+
+1392
+01:05:12,880 --> 01:05:14,880
+üst nesne yok hatasını alırsınız
+
+1393
+01:05:14,880 --> 01:05:15,880
+çünkü yok
+
+1394
+01:05:15,880 --> 01:05:17,880
+bunun sebebi gerçekten de yoktur yani
+
+1395
+01:05:17,880 --> 01:05:18,880
+yani üst nesnesi
+
+1396
+01:05:18,880 --> 01:05:19,880
+masaüstünün üst nesnesi olamaz
+
+1397
+01:05:19,880 --> 01:05:20,880
+pencerelerin tanrısı
+
+1398
+01:05:20,880 --> 01:05:21,880
+pencerelerin şey
+
+1399
+01:05:21,880 --> 01:05:24,880
+çünkü tabi burada bir dezavantaj onu kısa söylemiştik tekrar bu bugün
+
+1400
+01:05:24,880 --> 01:05:30,880
+ekran okuyucuların maalesef masaüstü soyutlama yani sistem ince seviyesinde deneyimleri zayıftı yani işletim sistemleri gereği
+
+1401
+01:05:30,880 --> 01:05:36,880
+çünkü tabla gidiyorsun ya mesela düşün ki başlat işte ne bileyim sistem tepsisi
+
+1402
+01:05:36,880 --> 01:05:42,880
+işte ne bileyim windows b ile sistem tepsisine geldin windows tabla görev çubuğuna düştün
+
+1403
+01:05:42,880 --> 01:05:49,880
+windows d ya da m ile masaüstünü bütün hepsini küçülterek geldin ya da masaüstü öğelerine geldin
+
+1404
+01:05:49,880 --> 01:05:53,880
+bunlar biraz maalesef şey o masaüstü duygusunu yalıtıyor tamam mı
+
+1405
+01:05:53,880 --> 01:05:58,880
+yani körlerin genel olarak görev çubuğu duyguları biraz da problemli olduğu düşünüldüğü için
+
+1406
+01:05:58,880 --> 01:06:02,880
+ya bu işte şeyde söyleyeceğiz bunu mesela ekran okuyucu yardım sistemlerinde
+
+1407
+01:06:02,880 --> 01:06:06,880
+yani windows görev bu yeni windows notisyonları
+
+1408
+01:06:06,880 --> 01:06:10,880
+niye ekran okuyucu kullanıcısına iyi anlatılamıyor diye anlatacağız
+
+1409
+01:06:10,880 --> 01:06:13,880
+dolayısıyla o masaüstü duygusu biraz zayıf olduğu için
+
+1410
+01:06:13,880 --> 01:06:16,880
+yani masaüstünün en tepe hiyerarşi duygusu biraz zayıf olduğu için
+
+1411
+01:06:16,880 --> 01:06:18,880
+ve yalıtık navigasyon olduğu için biraz
+
+1412
+01:06:18,880 --> 01:06:20,880
+mesela biz bunu az önce bile tartıştık aslında
+
+1413
+01:06:20,880 --> 01:06:22,880
+şeyde macOS eylemleri üzerine
+
+1414
+01:06:22,880 --> 01:06:24,880
+yani ister istemez kullanıcı şey diye düşünüyor Bora
+
+1415
+01:06:24,880 --> 01:06:26,880
+yani ne alakası var
+
+1416
+01:06:26,880 --> 01:06:30,880
+yani tarayıcımın üstünde nasıl masaüstü olabilir
+
+1417
+01:06:30,880 --> 01:06:32,880
+çünkü masaüstü onun gözünde başka bir şey
+
+1418
+01:06:32,880 --> 01:06:34,880
+navigası
+
+1419
+01:06:34,880 --> 01:06:36,880
+onun gözünde aslında alttaplarda gözükmeyen ama
+
+1420
+01:06:36,880 --> 01:06:38,880
+windows mail açabildiği bir pencere
+
+1421
+01:06:38,880 --> 01:06:40,880
+evet pencere zayıf
+
+1422
+01:06:40,880 --> 01:06:42,880
+yani o yüzden o duygu biraz zayıf olduğu için oluyor arkadaşlar
+
+1423
+01:06:42,880 --> 01:06:46,880
+yani burada nvidia yani böyle bir şey uydurmuyor yani tam tersi
+
+1424
+01:06:46,880 --> 01:06:50,880
+işin doğasında olan şeyi nesnenin necinde temsil ediyor
+
+1425
+01:06:50,880 --> 01:06:52,880
+hatta daha ilginç bir örnek vereceğim
+
+1426
+01:06:52,880 --> 01:06:54,880
+Bora keyiflenecek bu örneği şey yapınca
+
+1427
+01:06:54,880 --> 01:06:58,880
+arkadaşlar Mac'te masaüstü öğeleri
+
+1428
+01:06:58,880 --> 01:07:00,880
+duck ve menü çubuğu
+
+1429
+01:07:00,880 --> 01:07:02,880
+apple menü çubuğu ayrı roller
+
+1430
+01:07:02,880 --> 01:07:04,880
+bizzat ayrı kontrol olarak tanımlanmışlardır
+
+1431
+01:07:04,880 --> 01:07:06,880
+o kadar yalıtılmışlardır yani
+
+1432
+01:07:06,880 --> 01:07:10,880
+yani Bora'nın argümanını destekleyecek bir şey olduğunu düşünüyorum
+
+1433
+01:07:10,880 --> 01:07:13,880
+Bora keyiflenecektir mesela bu en temel navigasyon bile
+
+1434
+01:07:13,880 --> 01:07:17,880
+Mac'te ayrı bir rol olarak tanımlanmıştır erişilebilirlikte
+
+1435
+01:07:17,880 --> 01:07:21,880
+Windows'da bu işin ne kadar dandik olduğunu şöyle söylemişim
+
+1436
+01:07:21,880 --> 01:07:24,880
+ben nevada shift yukarı oklarla üst nesne yok diye çıktım ya
+
+1437
+01:07:24,880 --> 01:07:25,880
+nevada aşağı ok yaptığım zaman
+
+1438
+01:07:25,880 --> 01:07:27,880
+benim şunu görmem gerekiyor
+
+1439
+01:07:27,880 --> 01:07:29,880
+görev çubuğu
+
+1440
+01:07:29,880 --> 01:07:31,880
+nedir mesela bunun adı
+
+1441
+01:07:31,880 --> 01:07:33,880
+görev görünümü muhabbeti var ya
+
+1442
+01:07:33,880 --> 01:07:35,880
+şey masaüstü ile birleştiriyor evet
+
+1443
+01:07:35,880 --> 01:07:36,880
+misal alması üstü
+
+1444
+01:07:36,880 --> 01:07:38,880
+bunların hepsini tek bir hiyerarşide gösteriyor
+
+1445
+01:07:38,880 --> 01:07:40,880
+ben şunu görmek isterdim
+
+1446
+01:07:40,880 --> 01:07:43,880
+nevada shift aşağı okla en üst pencereden aşağıya indiğim zaman
+
+1447
+01:07:43,880 --> 01:07:46,880
+atıyorum buna başlat çubuğu desin tamam mı
+
+1448
+01:07:46,880 --> 01:07:48,880
+sabit uygulamalar çubuğu desin
+
+1449
+01:07:48,880 --> 01:07:50,880
+masaüstü liste desin
+
+1450
+01:07:50,880 --> 01:07:51,880
+burada bir sürü şey gözüküyor bak
+
+1451
+01:07:51,880 --> 01:07:53,880
+nevada highlighter window var
+
+1452
+01:07:53,880 --> 01:07:55,880
+Windows giriş deneyimi var
+
+1453
+01:07:55,880 --> 01:07:56,880
+başlat geçiş düğmesi var
+
+1454
+01:07:56,880 --> 01:07:58,880
+ara geçiş düğmesi görev görünümü
+
+1455
+01:07:58,880 --> 01:08:00,880
+burada benim uygulamalarım başlıyor
+
+1456
+01:08:00,880 --> 01:08:01,880
+unigramla başlayıp
+
+1457
+01:08:01,880 --> 01:08:02,880
+whatsapp işte miniflux
+
+1458
+01:08:02,880 --> 01:08:04,880
+bimayaize devam eden uygulama listem var
+
+1459
+01:08:04,880 --> 01:08:06,880
+gizli simgeleri göstergize düğmesi var
+
+1460
+01:08:06,880 --> 01:08:08,880
+ondan sonra şeyler başlıyor
+
+1461
+01:08:08,880 --> 01:08:10,880
+sağ alttaki durum göstergeleri başlıyor
+
+1462
+01:08:10,880 --> 01:08:11,880
+OneDrive oturum açılmadı diyor
+
+1463
+01:08:11,880 --> 01:08:13,880
+güncelleştirmeleri yapın diyor
+
+1464
+01:08:13,880 --> 01:08:15,880
+işte wifi gözüküyor
+
+1465
+01:08:15,880 --> 01:08:17,880
+ses kartının yüksekliği gözüküyor
+
+1466
+01:08:17,880 --> 01:08:18,880
+pil durumu gözüküyor
+
+1467
+01:08:18,880 --> 01:08:19,880
+gidiyorum gidiyorum
+
+1468
+01:08:19,880 --> 01:08:20,880
+bildirim çubuğu gözüküyor
+
+1469
+01:08:20,880 --> 01:08:21,880
+en sonda
+
+1470
+01:08:21,880 --> 01:08:23,880
+masaüstü listesi gözüküyor
+
+1471
+01:08:23,880 --> 01:08:24,880
+iyi de abi
+
+1472
+01:08:24,880 --> 01:08:27,880
+bak bu işin hiyerarşik yapısı bu değil
+
+1473
+01:08:27,880 --> 01:08:29,880
+normalde uygulamalar çubuğu
+
+1474
+01:08:29,880 --> 01:08:31,880
+Windows T ile gittiğimiz uygulamalar çubuğunun
+
+1475
+01:08:31,880 --> 01:08:33,880
+kendi içinde bir konteynerı var
+
+1476
+01:08:33,880 --> 01:08:35,880
+sabit uygulamalarımın o Windows T'deki
+
+1477
+01:08:35,880 --> 01:08:37,880
+Windows B ile gittiğinde
+
+1478
+01:08:37,880 --> 01:08:39,880
+bildirim kısmını gördüğün
+
+1479
+01:08:39,880 --> 01:08:41,880
+ayrı bir görevi var
+
+1480
+01:08:41,880 --> 01:08:43,880
+ben niye bunları tek tek ekrana dökülmüş
+
+1481
+01:08:43,880 --> 01:08:45,880
+bir şekilde görüyorum mesela
+
+1482
+01:08:45,880 --> 01:08:46,880
+buradaki normalde mesela
+
+1483
+01:08:46,880 --> 01:08:48,880
+tablarla gittiğimde ben sadece şunu duymalıyım
+
+1484
+01:08:48,880 --> 01:08:49,880
+masaüstüne geldim ya
+
+1485
+01:08:49,880 --> 01:08:50,880
+tab yaptım
+
+1486
+01:08:50,880 --> 01:08:51,880
+alt araç çubuğu
+
+1487
+01:08:51,880 --> 01:08:53,880
+masaüstünü göster diyor mesela dedi
+
+1488
+01:08:53,880 --> 01:08:55,880
+bir daha tab yaptığım zaman
+
+1489
+01:08:55,880 --> 01:08:56,880
+işte sabit uygulamalar
+
+1490
+01:08:56,880 --> 01:08:57,880
+bir daha tab yaptığım zaman
+
+1491
+01:08:57,880 --> 01:08:58,880
+benim masaüstüne geri dönmem lazım
+
+1492
+01:08:58,880 --> 01:08:59,880
+anladın mı
+
+1493
+01:08:59,880 --> 01:09:00,880
+ben sen anladım
+
+1494
+01:09:00,880 --> 01:09:02,880
+hatta bu işin tablarla değil
+
+1495
+01:09:02,880 --> 01:09:03,880
+F6'larla Windows kültürel olarak
+
+1496
+01:09:03,880 --> 01:09:05,880
+F6 ile yapılması lazım
+
+1497
+01:09:05,880 --> 01:09:07,880
+ben masaüstü listesindeyken
+
+1498
+01:09:07,880 --> 01:09:09,880
+tablarla bir yere gidemiyor olmam lazım
+
+1499
+01:09:09,880 --> 01:09:10,880
+çünkü tab nedir
+
+1500
+01:09:10,880 --> 01:09:12,880
+o hiyerarşideki bir sonraki
+
+1501
+01:09:12,880 --> 01:09:13,880
+kadranlar gibi düşünüyorsun değil mi bunu
+
+1502
+01:09:13,880 --> 01:09:15,880
+evet abi kadranlar gibi değil
+
+1503
+01:09:15,880 --> 01:09:16,880
+bunlar bambaşka şeyler zaten
+
+1504
+01:09:16,880 --> 01:09:17,880
+şimdi bak bu çok önemli
+
+1505
+01:09:17,880 --> 01:09:19,880
+çünkü Windows da şey
+
+1506
+01:09:19,880 --> 01:09:20,880
+bu kültürel eksiklik
+
+1507
+01:09:20,880 --> 01:09:21,880
+Windows tarafında
+
+1508
+01:09:21,880 --> 01:09:22,880
+ekran okuyucunun
+
+1509
+01:09:22,880 --> 01:09:23,880
+bizde yaratması gereken
+
+1510
+01:09:23,880 --> 01:09:25,880
+algının yaratılamamasına sebep oluyor
+
+1511
+01:09:25,880 --> 01:09:26,880
+tabi ki işte
+
+1512
+01:09:26,880 --> 01:09:27,880
+bak ona katılıyorum bana çünkü
+
+1513
+01:09:27,880 --> 01:09:29,880
+bilgisayarda belli bir seviyeye gelene kadar
+
+1514
+01:09:29,880 --> 01:09:30,880
+bunun mantığı
+
+1515
+01:09:30,880 --> 01:09:31,880
+bir gün böyle aniden oturuyor
+
+1516
+01:09:31,880 --> 01:09:33,880
+heee diyorsun
+
+1517
+01:09:33,880 --> 01:09:34,880
+ama o gün gelene kadar
+
+1518
+01:09:34,880 --> 01:09:36,880
+senin için masaüstü
+
+1519
+01:09:36,880 --> 01:09:37,880
+Windows D ile gösterilip
+
+1520
+01:09:37,880 --> 01:09:38,880
+gizlenebilen
+
+1521
+01:09:38,880 --> 01:09:39,880
+Windows May ile
+
+1522
+01:09:39,880 --> 01:09:40,880
+sabit olarak açılabilen
+
+1523
+01:09:40,880 --> 01:09:41,880
+bir pencere olarak kalıyor
+
+1524
+01:09:41,880 --> 01:09:42,880
+evet çünkü
+
+1525
+01:09:42,880 --> 01:09:43,880
+Windows
+
+1526
+01:09:43,880 --> 01:09:44,880
+ya da sinir bozucu bir şey
+
+1527
+01:09:44,880 --> 01:09:45,880
+masaüstünde çok fazla şey yapıyor
+
+1528
+01:09:45,880 --> 01:09:46,880
+bana ve
+
+1529
+01:09:46,880 --> 01:09:47,880
+onu Mac'ten ve Linux'ten
+
+1530
+01:09:47,880 --> 01:09:48,880
+farklı olarak
+
+1531
+01:09:48,880 --> 01:09:49,880
+hemen hemen sezgisel
+
+1532
+01:09:49,880 --> 01:09:50,880
+bak bunu gerçekten
+
+1533
+01:09:50,880 --> 01:09:51,880
+söylemek lazım
+
+1534
+01:09:51,880 --> 01:09:52,880
+masaüstü
+
+1535
+01:09:52,880 --> 01:09:53,880
+normalde
+
+1536
+01:09:53,880 --> 01:09:54,880
+eğitim
+
+1537
+01:09:54,880 --> 01:09:55,880
+yani eğitim materyali
+
+1538
+01:09:55,880 --> 01:09:56,880
+olmaksızın
+
+1539
+01:09:56,880 --> 01:09:57,880
+kesinlikle
+
+1540
+01:09:57,880 --> 01:09:58,880
+ekran okuyucu kullanıcısı için
+
+1541
+01:09:58,880 --> 01:09:59,880
+bu ne yapıyor
+
+1542
+01:09:59,880 --> 01:10:00,880
+görev çubuğu ne yapıyor
+
+1543
+01:10:00,880 --> 01:10:01,880
+kısmı sezgisel bir şey değil
+
+1544
+01:10:01,880 --> 01:10:02,880
+yani mesela sen
+
+1545
+01:10:02,880 --> 01:10:04,880
+Windows 1 2 3 4 ile gidiyorsun ya
+
+1546
+01:10:04,880 --> 01:10:05,880
+mesela görev çubuğu
+
+1547
+01:10:05,880 --> 01:10:06,880
+sen bunu bir uygulama listesi falan
+
+1548
+01:10:06,880 --> 01:10:07,880
+ya da
+
+1549
+01:10:07,880 --> 01:10:08,880
+işte bir uygulama switcher
+
+1550
+01:10:08,880 --> 01:10:09,880
+gibi falan düşünebilirsin
+
+1551
+01:10:09,880 --> 01:10:10,880
+yani normalde
+
+1552
+01:10:10,880 --> 01:10:11,880
+halbuki
+
+1553
+01:10:11,880 --> 01:10:12,880
+görev çubuğunda önceki uygulamayı
+
+1554
+01:10:12,880 --> 01:10:13,880
+sonraki uygulamayı
+
+1555
+01:10:13,880 --> 01:10:14,880
+işte geçiş
+
+1556
+01:10:14,880 --> 01:10:15,880
+ya da
+
+1557
+01:10:15,880 --> 01:10:16,880
+mesela 5 pencereli bir pencerede
+
+1558
+01:10:16,880 --> 01:10:17,880
+4. pencereye tıkladın
+
+1559
+01:10:17,880 --> 01:10:18,880
+diyelim ki
+
+1560
+01:10:18,880 --> 01:10:19,880
+birden onu
+
+1561
+01:10:19,880 --> 01:10:20,880
+1. pencerenin önüne atıyor
+
+1562
+01:10:20,880 --> 01:10:21,880
+tekrar o pencereleri
+
+1563
+01:10:21,880 --> 01:10:22,880
+sarılıyor mesela görev çubuğu
+
+1564
+01:10:22,880 --> 01:10:23,880
+tamam mı
+
+1565
+01:10:23,880 --> 01:10:24,880
+sen bunu duyguyu
+
+1566
+01:10:24,880 --> 01:10:25,880
+ekran okuyucu ile
+
+1567
+01:10:25,880 --> 01:10:26,880
+alamazsın Windows'ı
+
+1568
+01:10:26,880 --> 01:10:27,880
+mümkün de değil
+
+1569
+01:10:27,880 --> 01:10:28,880
+çünkü
+
+1570
+01:10:28,880 --> 01:10:29,880
+sistem tepsisi ayrı bir şey yapıyor
+
+1571
+01:10:29,880 --> 01:10:30,880
+görev çubuğu ayrı bir şey
+
+1572
+01:10:30,880 --> 01:10:31,880
+mesela görev çubuğu ile
+
+1573
+01:10:31,880 --> 01:10:32,880
+görev görünümü
+
+1574
+01:10:32,880 --> 01:10:33,880
+bile farklı bir şey
+
+1575
+01:10:33,880 --> 01:10:34,880
+masa üstleriyle
+
+1576
+01:10:34,880 --> 01:10:36,880
+çünkü birden çok masa üstü
+
+1577
+01:10:36,880 --> 01:10:37,880
+kullanabiliyorsun ya artık
+
+1578
+01:10:37,880 --> 01:10:38,880
+native olarak
+
+1579
+01:10:38,880 --> 01:10:39,880
+Windows 10 ile birlikte
+
+1580
+01:10:39,880 --> 01:10:40,880
+şimdi sen uygulamaları
+
+1581
+01:10:40,880 --> 01:10:41,880
+masa üstleri ile
+
+1582
+01:10:41,880 --> 01:10:42,880
+masa üstleri arasında
+
+1583
+01:10:42,880 --> 01:10:43,880
+taşıyorsun
+
+1584
+01:10:43,880 --> 01:10:44,880
+bir de masa üstlerinin
+
+1585
+01:10:44,880 --> 01:10:45,880
+görünümlerini ve o
+
+1586
+01:10:45,880 --> 01:10:46,880
+ön izlemelerini görüyorsun ya
+
+1587
+01:10:46,880 --> 01:10:47,880
+o görev görünümünde
+
+1588
+01:10:47,880 --> 01:10:48,880
+o görünümle
+
+1589
+01:10:48,880 --> 01:10:49,880
+Windows görev çubuğu
+
+1590
+01:10:49,880 --> 01:10:50,880
+deneyimi bile
+
+1591
+01:10:50,880 --> 01:10:51,880
+birbirinden farklı
+
+1592
+01:10:51,880 --> 01:10:52,880
+halbuki ekran okuyucu
+
+1593
+01:10:52,880 --> 01:10:53,880
+kullanıcısı için
+
+1594
+01:10:53,880 --> 01:10:54,880
+gerçekten kolay anlaşılabilir
+
+1595
+01:10:54,880 --> 01:10:55,880
+bir şey değil bu
+
+1596
+01:10:55,880 --> 01:10:56,880
+hatta daha da ileri gidi
+
+1597
+01:10:56,880 --> 01:10:57,880
+Mac'te de böyle
+
+1598
+01:10:57,880 --> 01:10:58,880
+mission control
+
+1599
+01:10:58,880 --> 01:10:59,880
+başka bir şey yapıyor
+
+1600
+01:10:59,880 --> 01:11:00,880
+stage manager
+
+1601
+01:11:00,880 --> 01:11:01,880
+sahne yöneticisi
+
+1602
+01:11:01,880 --> 01:11:02,880
+dolayısıyla maalesef
+
+1603
+01:11:02,880 --> 01:11:03,880
+o masa üstü deneyimi
+
+1604
+01:11:03,880 --> 01:11:04,880
+Windows'da daha kötü
+
+1605
+01:11:04,880 --> 01:11:05,880
+olmakla birlikte
+
+1606
+01:11:05,880 --> 01:11:06,880
+şey yani
+
+1607
+01:11:06,880 --> 01:11:07,880
+o yalıtıklık yüzünden
+
+1608
+01:11:07,880 --> 01:11:08,880
+her zaman
+
+1609
+01:11:08,880 --> 01:11:09,880
+ekran okuyucu
+
+1610
+01:11:09,880 --> 01:11:10,880
+kullanıcısı için
+
+1611
+01:11:10,880 --> 01:11:11,880
+kullanıcısı için
+
+1612
+01:11:11,880 --> 01:11:12,880
+bir eğitim konusu
+
+1613
+01:11:12,880 --> 01:11:13,880
+olmak zorunda
+
+1614
+01:11:13,880 --> 01:11:14,880
+yani hani biz
+
+1615
+01:11:14,880 --> 01:11:15,880
+konuşuyoruz ya
+
+1616
+01:11:15,880 --> 01:11:16,880
+ekran okuyucu eğitimlerinin
+
+1617
+01:11:16,880 --> 01:11:17,880
+önemli bir kısmı
+
+1618
+01:11:17,880 --> 01:11:18,880
+arayüz şeyine ayrılmaları
+
+1619
+01:11:18,880 --> 01:11:19,880
+öyle ne
+
+1620
+01:11:19,880 --> 01:11:20,880
+ben mesela kendi verdiğim
+
+1621
+01:11:20,880 --> 01:11:21,880
+eğitimlerle
+
+1622
+01:11:21,880 --> 01:11:22,880
+bu yalıtıklığı
+
+1623
+01:11:22,880 --> 01:11:23,880
+aşmak için
+
+1624
+01:11:23,880 --> 01:11:24,880
+genelde klavye kısıyorlar
+
+1625
+01:11:24,880 --> 01:11:25,880
+üzerinden bir mentalite
+
+1626
+01:11:25,880 --> 01:11:26,880
+kurmaya çalışıyorum
+
+1627
+01:11:26,880 --> 01:11:27,880
+çünkü arayüzde
+
+1628
+01:11:27,880 --> 01:11:28,880
+standart bir yalıtıklık
+
+1629
+01:11:28,880 --> 01:11:29,880
+yok ki
+
+1630
+01:11:29,880 --> 01:11:30,880
+Windows B ile gittiğinin
+
+1631
+01:11:30,880 --> 01:11:32,880
+amacı başka diyorum ben
+
+1632
+01:11:32,880 --> 01:11:33,880
+Windows Top ile
+
+1633
+01:11:33,880 --> 01:11:34,880
+açtığın pencerenin
+
+1634
+01:11:34,880 --> 01:11:35,880
+bunlarla hiçbir alakası yok
+
+1635
+01:11:35,880 --> 01:11:36,880
+Alt Top sana
+
+1636
+01:11:36,880 --> 01:11:37,880
+her zaman
+
+1637
+01:11:37,880 --> 01:11:38,880
+doğru hiyerarşik vermez
+
+1638
+01:11:38,880 --> 01:11:39,880
+çünkü başka
+
+1639
+01:11:39,880 --> 01:11:40,880
+masa üstünde olabilir bu
+
+1640
+01:11:40,880 --> 01:11:41,880
+buradaki önemli
+
+1641
+01:11:41,880 --> 01:11:42,880
+Alt Top'dan
+
+1642
+01:11:42,880 --> 01:11:43,880
+daha önemli
+
+1643
+01:11:43,880 --> 01:11:44,880
+hiyerarşik olarak
+
+1644
+01:11:44,880 --> 01:11:45,880
+Windows Top var
+
+1645
+01:11:45,880 --> 01:11:46,880
+çünkü orada sanal masaüstüne
+
+1646
+01:11:46,880 --> 01:11:47,880
+atılabiliyor
+
+1647
+01:11:47,880 --> 01:11:48,880
+o pencere
+
+1648
+01:11:48,880 --> 01:11:49,880
+diye
+
+1649
+01:11:49,880 --> 01:11:50,880
+burada
+
+1650
+01:11:50,880 --> 01:11:51,880
+masaüstü
+
+1651
+01:11:51,880 --> 01:11:52,880
+zaten muhtemelen
+
+1652
+01:11:52,880 --> 01:11:53,880
+bu video
+
+1653
+01:11:53,880 --> 01:11:54,880
+masaüstünü tanıttıktan sonra
+
+1654
+01:11:54,880 --> 01:11:55,880
+bitecek
+
+1655
+01:11:55,880 --> 01:11:56,880
+çünkü bayağı uzun uzun
+
+1656
+01:11:56,880 --> 01:11:57,880
+biz pencereleri galiba
+
+1657
+01:11:57,880 --> 01:11:58,880
+öbür yayına alacağız
+
+1658
+01:11:58,880 --> 01:12:00,880
+şunu da söyleyeyim
+
+1659
+01:12:00,880 --> 01:12:01,880
+masaüstü olarak
+
+1660
+01:12:01,880 --> 01:12:02,880
+şimdi masaüstü
+
+1661
+01:12:02,880 --> 01:12:03,880
+kültürü aşılanamayınca
+
+1662
+01:12:03,880 --> 01:12:04,880
+biz körlere
+
+1663
+01:12:04,880 --> 01:12:05,880
+şurada yanılıyoruz
+
+1664
+01:12:05,880 --> 01:12:06,880
+uygulamalarla
+
+1665
+01:12:06,880 --> 01:12:07,880
+etkileşim girerken
+
+1666
+01:12:07,880 --> 01:12:09,880
+o uygulama sırasının
+
+1667
+01:12:09,880 --> 01:12:10,880
+kontrolünü
+
+1668
+01:12:10,880 --> 01:12:11,880
+elimize alamıyoruz
+
+1669
+01:12:11,880 --> 01:12:12,880
+biz ve alt taplarda
+
+1670
+01:12:12,880 --> 01:12:13,880
+kayboluyoruz
+
+1671
+01:12:13,880 --> 01:12:14,880
+kayboluyoruz yani
+
+1672
+01:12:14,880 --> 01:12:16,880
+bak bir çok körle
+
+1673
+01:12:16,880 --> 01:12:17,880
+etkileşimli olarak
+
+1674
+01:12:17,880 --> 01:12:18,880
+çalışma fırsatım oldu
+
+1675
+01:12:18,880 --> 01:12:20,880
+ve gördüğüm ortak
+
+1676
+01:12:20,880 --> 01:12:21,880
+nokta şu
+
+1677
+01:12:21,880 --> 01:12:23,880
+arkadaş zirilyon tane
+
+1678
+01:12:23,880 --> 01:12:24,880
+uygulama açık körlerde
+
+1679
+01:12:24,880 --> 01:12:25,880
+bak alt tapla geziyorsun
+
+1680
+01:12:25,880 --> 01:12:26,880
+hatta bazen
+
+1681
+01:12:26,880 --> 01:12:27,880
+uygulamayı açıp
+
+1682
+01:12:27,880 --> 01:12:28,880
+açmadan da unutmuş
+
+1683
+01:12:28,880 --> 01:12:29,880
+mesela bir web sayfası
+
+1684
+01:12:29,880 --> 01:12:30,880
+açmış tamam mı
+
+1685
+01:12:30,880 --> 01:12:31,880
+sekmelerde açmış onu
+
+1686
+01:12:31,880 --> 01:12:32,880
+alt taplarla o kadar
+
+1687
+01:12:32,880 --> 01:12:33,880
+çok gezmiş
+
+1688
+01:12:33,880 --> 01:12:34,880
+karmaşıklaşmış ki
+
+1689
+01:12:34,880 --> 01:12:35,880
+sıra bulamamış
+
+1690
+01:12:35,880 --> 01:12:36,880
+gidip bir daha açmış
+
+1691
+01:12:36,880 --> 01:12:37,880
+aynı sekneyi
+
+1692
+01:12:37,880 --> 01:12:38,880
+masaüstünden
+
+1693
+01:12:38,880 --> 01:12:39,880
+kırımı açmış
+
+1694
+01:12:39,880 --> 01:12:40,880
+gidip tekrar o sayfaya
+
+1695
+01:12:40,880 --> 01:12:41,880
+tekrar gitmiş
+
+1696
+01:12:41,880 --> 01:12:42,880
+yani iki tane
+
+1697
+01:12:42,880 --> 01:12:43,880
+google dokümanlar açmış
+
+1698
+01:12:43,880 --> 01:12:44,880
+aynı belge
+
+1699
+01:12:44,880 --> 01:12:45,880
+iki sekmede açık
+
+1700
+01:12:45,880 --> 01:12:46,880
+önüne gelen ne
+
+1701
+01:12:46,880 --> 01:12:47,880
+düzenliyor falan
+
+1702
+01:12:47,880 --> 01:12:48,880
+hani bu
+
+1703
+01:12:48,880 --> 01:12:49,880
+bizim tamamen
+
+1704
+01:12:49,880 --> 01:12:50,880
+bu masaüstü
+
+1705
+01:12:50,880 --> 01:12:51,880
+algımız yüzünden
+
+1706
+01:12:51,880 --> 01:12:52,880
+arkadaşlar
+
+1707
+01:12:52,880 --> 01:12:53,880
+bu bir aslında
+
+1708
+01:12:53,880 --> 01:12:54,880
+hata ya da bir dandi
+
+1709
+01:12:54,880 --> 01:12:55,880
+kullanım örneği değil
+
+1710
+01:12:55,880 --> 01:12:56,880
+bu maalesef
+
+1711
+01:12:56,880 --> 01:12:57,880
+bu kültüre
+
+1712
+01:12:57,880 --> 01:12:58,880
+yerleşemediğimizin
+
+1713
+01:12:58,880 --> 01:12:59,880
+bir doğal sonucu
+
+1714
+01:12:59,880 --> 01:13:00,880
+bu mecbur böyle oluyor
+
+1715
+01:13:00,880 --> 01:13:01,880
+ne zaman bu problem
+
+1716
+01:13:01,880 --> 01:13:02,880
+ortadan kalkıyor
+
+1717
+01:13:02,880 --> 01:13:03,880
+adam bir makalede
+
+1718
+01:13:03,880 --> 01:13:04,880
+ya bir videoda
+
+1719
+01:13:04,880 --> 01:13:05,880
+ya bir şeyde
+
+1720
+01:13:05,880 --> 01:13:06,880
+masaüstüyle alakalı
+
+1721
+01:13:06,880 --> 01:13:07,880
+küçük bir farkındalık
+
+1722
+01:13:07,880 --> 01:13:08,880
+kazanıyor
+
+1723
+01:13:08,880 --> 01:13:09,880
+haa diyor o da
+
+1724
+01:13:09,880 --> 01:13:10,880
+ben bu kadar karmaşık
+
+1725
+01:13:10,880 --> 01:13:11,880
+yapacağım alttaplarda
+
+1726
+01:13:11,880 --> 01:13:12,880
+belgelerle alakalı
+
+1727
+01:13:12,880 --> 01:13:13,880
+pencereleri bir masaüstüne
+
+1728
+01:13:13,880 --> 01:13:14,880
+koyarım
+
+1729
+01:13:14,880 --> 01:13:15,880
+ne bileyim notlarımla
+
+1730
+01:13:15,880 --> 01:13:16,880
+alakalı pencereleri bir
+
+1731
+01:13:16,880 --> 01:13:17,880
+masaüstüne koyarım
+
+1732
+01:13:17,880 --> 01:13:18,880
+tarayıcılar bir masaüstüne
+
+1733
+01:13:18,880 --> 01:13:19,880
+koyarım
+
+1734
+01:13:19,880 --> 01:13:20,880
+diyor adamın zihni rahat
+
+1735
+01:13:20,880 --> 01:13:21,880
+bir de üstelik canım
+
+1736
+01:13:21,880 --> 01:13:22,880
+canım öyle istedi
+
+1737
+01:13:22,880 --> 01:13:23,880
+dekoratif olsun
+
+1738
+01:13:23,880 --> 01:13:24,880
+masaüstünün ismi veririm
+
+1739
+01:13:24,880 --> 01:13:25,880
+mesela 3. sanal masaüstü
+
+1740
+01:13:25,880 --> 01:13:26,880
+ne bileyim
+
+1741
+01:13:26,880 --> 01:13:27,880
+hatta hatırlatmak için
+
+1742
+01:13:27,880 --> 01:13:28,880
+yapıyor bunu
+
+1743
+01:13:28,880 --> 01:13:29,880
+yani tarayıcılar
+
+1744
+01:13:29,880 --> 01:13:30,880
+masaüstü diyor
+
+1745
+01:13:30,880 --> 01:13:31,880
+işte ne bileyim
+
+1746
+01:13:31,880 --> 01:13:32,880
+belgeler masaüstü
+
+1747
+01:13:32,880 --> 01:13:33,880
+birden çok masası oluyor
+
+1748
+01:13:33,880 --> 01:13:34,880
+adamın
+
+1749
+01:13:34,880 --> 01:13:35,880
+ondan sonra verimli
+
+1750
+01:13:35,880 --> 01:13:36,880
+çalışmaya başlıyor
+
+1751
+01:13:36,880 --> 01:13:37,880
+şey yani
+
+1752
+01:13:37,880 --> 01:13:38,880
+pencere de bilinmediği için
+
+1753
+01:13:38,880 --> 01:13:39,880
+mesela ileriki yerinde söyleyeceğiz
+
+1754
+01:13:39,880 --> 01:13:40,880
+hani sekme
+
+1755
+01:13:40,880 --> 01:13:41,880
+mesela bu uygulamanın
+
+1756
+01:13:41,880 --> 01:13:42,880
+sekmeleri olmasıyla
+
+1757
+01:13:42,880 --> 01:13:43,880
+pencereleri bağımsız
+
+1758
+01:13:43,880 --> 01:13:44,880
+alttap sırasına giren
+
+1759
+01:13:44,880 --> 01:13:45,880
+pencereleri olması arasındaki
+
+1760
+01:13:45,880 --> 01:13:46,880
+fark da çok iyi bilinmiyor
+
+1761
+01:13:46,880 --> 01:13:47,880
+normalde
+
+1762
+01:13:47,880 --> 01:13:48,880
+evet
+
+1763
+01:13:48,880 --> 01:13:49,880
+sekme mantığında konuşacağız
+
+1764
+01:13:49,880 --> 01:13:50,880
+evet
+
+1765
+01:13:50,880 --> 01:13:51,880
+çünkü her krom
+
+1766
+01:13:51,880 --> 01:13:52,880
+yine bir pencere açıyor
+
+1767
+01:13:52,880 --> 01:13:54,880
+ama o pencerenin içerisinde
+
+1768
+01:13:54,880 --> 01:13:56,880
+aynı mantığa sahip
+
+1769
+01:13:56,880 --> 01:13:57,880
+birden çok sekme açılıp
+
+1770
+01:13:57,880 --> 01:13:59,880
+alttaptaki pencere karmaşası da
+
+1771
+01:13:59,880 --> 01:14:00,880
+önlenebilir
+
+1772
+01:14:00,880 --> 01:14:01,880
+önlenebilir ha
+
+1773
+01:14:01,880 --> 01:14:02,880
+o orada herhalde şey yani
+
+1774
+01:14:02,880 --> 01:14:03,880
+ama bu Linux'taki şeyi
+
+1775
+01:14:03,880 --> 01:14:04,880
+biraz anlatmanı
+
+1776
+01:14:04,880 --> 01:14:05,880
+yayının sonuna geldik gibi
+
+1777
+01:14:05,880 --> 01:14:07,880
+gözüküyor biraz da
+
+1778
+01:14:07,880 --> 01:14:08,880
+şeyi biraz anlatmanı istiyorum
+
+1779
+01:14:08,880 --> 01:14:09,880
+hoşuma gitti
+
+1780
+01:14:09,880 --> 01:14:10,880
+çünkü böyle saat kadranı
+
+1781
+01:14:10,880 --> 01:14:11,880
+hissi verdi bana
+
+1782
+01:14:11,880 --> 01:14:12,880
+bu Linux'taki
+
+1783
+01:14:12,880 --> 01:14:13,880
+NOM'daki şey
+
+1784
+01:14:13,880 --> 01:14:14,880
+yani bu böyle
+
+1785
+01:14:14,880 --> 01:14:15,880
+alanı dörde beşe mi
+
+1786
+01:14:15,880 --> 01:14:16,880
+bölüyor mesela
+
+1787
+01:14:16,880 --> 01:14:17,880
+sağ üst araçç
+
+1788
+01:14:17,880 --> 01:14:18,880
+dışarı dracağını
+
+1789
+01:14:18,880 --> 01:14:19,880
+nasıl oluyor
+
+1790
+01:14:19,880 --> 01:14:20,920
+abi dörde beşa böyle
+
+1791
+01:14:20,920 --> 01:14:22,120
+nasıl mesela windowsda
+
+1792
+01:14:22,120 --> 01:14:23,320
+ana şerit aşağıda
+
+1793
+01:14:23,320 --> 01:14:24,320
+soldan sağa doğru
+
+1794
+01:14:24,320 --> 01:14:25,840
+böyle bir çubuk gibi
+
+1795
+01:14:26,580 --> 01:14:27,100
+Linux'te
+
+1796
+01:14:27,100 --> 01:14:28,100
+ekranın 4 bir yanında
+
+1797
+01:14:28,100 --> 01:14:29,680
+, böyle bir çubuk var
+
+1798
+01:14:29,680 --> 01:14:30,700
+sol tarafta yukarıdan aşağı doğru
+
+1799
+01:14:30,700 --> 01:14:31,620
+dikey bir çubuk var
+
+1800
+01:14:31,680 --> 01:14:32,020
+sağ tarafta
+
+1801
+01:14:32,040 --> 01:14:32,760
+yukarıdan aşağı doğru
+
+1802
+01:14:32,760 --> 01:14:34,460
+dikey bir çubuk var
+
+1803
+01:14:34,460 --> 01:14:34,680
+iç tarafta da
+
+1804
+01:14:34,680 --> 01:14:36,080
+soldan sağa doğru
+
+1805
+01:14:36,080 --> 01:14:36,640
+dikey bir çubuk var
+
+1806
+01:14:36,640 --> 01:14:37,580
+sen bu çubuklara
+
+1807
+01:14:37,580 --> 01:14:38,580
+dilediğin şeyleri
+
+1808
+01:14:38,580 --> 01:14:39,620
+yerleştirebiliyorsun
+
+1809
+01:14:39,620 --> 01:14:40,660
+işletim sisteminin
+
+1810
+01:14:40,660 --> 01:14:41,400
+özelliklerini de
+
+1811
+01:14:41,400 --> 01:14:42,240
+yerleştirebiliyorsun
+
+1812
+01:14:42,240 --> 01:14:42,820
+bu arada
+
+1813
+01:14:42,900 --> 01:14:43,380
+yani mesela
+
+1814
+01:14:43,380 --> 01:14:45,140
+atıyorum sol araç çubuğuna
+
+1815
+01:14:45,140 --> 01:14:45,720
+koyu açık
+
+1816
+01:14:45,720 --> 01:14:47,120
+mod düğmesini de
+
+1817
+01:14:47,120 --> 01:14:50,720
+tıkladığında kullanıcı değiştirebileceğin pencereyi de koyabiliyorsun.
+
+1818
+01:14:50,720 --> 01:14:53,720
+Bu Linux tarafında işler biraz daha güzel aslında.
+
+1819
+01:14:53,720 --> 01:14:55,720
+Sana mesela hiç konuşmadığımız bir şey soracağım.
+
+1820
+01:14:55,720 --> 01:14:57,720
+Bak bunu daha önce arkadaşlar hiç konuşmadık.
+
+1821
+01:14:57,720 --> 01:15:02,120
+Mesela bizim çünkü yayınlar öncesi konuştuğumuz yani bir yayın planı çıkardığımız şeyler var.
+
+1822
+01:15:02,120 --> 01:15:06,320
+Bir de böyle hiç konuşmadığımız yayın içinde yani bize doğaçlama gelen şeyler var.
+
+1823
+01:15:06,320 --> 01:15:10,420
+Şimdi Windows'da masaüstünde şey jargonu vardır, varabilirsin.
+
+1824
+01:15:10,420 --> 01:15:11,420
+Kısa yola doldurma.
+
+1825
+01:15:11,420 --> 01:15:14,920
+Yani böyle ortalama bir kullanıcının yani standart bir kullanıcı diyelim.
+
+1826
+01:15:14,920 --> 01:15:18,420
+Hani çok böyle bir ise arası olmayan bir kullanıcı tipi varsayıyorum şu anda.
+
+1827
+01:15:18,420 --> 01:15:20,420
+Bu adamın masaüstünde hep kısa yol vardır bu arada.
+
+1828
+01:15:20,420 --> 01:15:22,720
+Yani içteki uygulama kısa yolları çoktur.
+
+1829
+01:15:22,720 --> 01:15:23,820
+Şimdi artık azaldı biraz.
+
+1830
+01:15:23,820 --> 01:15:26,820
+Uygulamalar artık masaüstünde eskisi kadar kısa yol koymuyorlar da.
+
+1831
+01:15:26,820 --> 01:15:27,920
+Öğe koyar mesela.
+
+1832
+01:15:27,920 --> 01:15:31,420
+Daha kolay bulayım diye hani şey dosyalarını, belgelerini falan.
+
+1833
+01:15:31,420 --> 01:15:32,920
+Beni tarif ediyorsun şu an.
+
+1834
+01:15:32,920 --> 01:15:33,420
+Efendim?
+
+1835
+01:15:33,420 --> 01:15:34,420
+Beni tarif ediyorsun şu an.
+
+1836
+01:15:34,420 --> 01:15:34,920
+Ben de yapıyorum.
+
+1837
+01:15:34,920 --> 01:15:35,920
+Artık yapmıyorum.
+
+1838
+01:15:35,920 --> 01:15:39,920
+Çok bu mesela bunu anlatacağım Mac beni adam etti diyeceğim şimdi.
+
+1839
+01:15:39,920 --> 01:15:40,920
+Bak şimdi.
+
+1840
+01:15:40,920 --> 01:15:42,920
+Mac'i elinden alacağım senin ha.
+
+1841
+01:15:42,920 --> 01:15:46,920
+Bu Windows'da mesela bu vardır böyle 50-60 ötesi vardır bu adam.
+
+1842
+01:15:46,920 --> 01:15:47,920
+Benim de oldu yani.
+
+1843
+01:15:47,920 --> 01:15:49,920
+Yani ben direkt bunu masaüstüne koyayım.
+
+1844
+01:15:49,920 --> 01:15:52,920
+Sonra uygun bir yere koyarım bunu hani çalıştıktan sonra üzerinde.
+
+1845
+01:15:52,920 --> 01:15:54,920
+Uygun bir klasöre kaldırırım diye düşüncesi.
+
+1846
+01:15:54,920 --> 01:15:56,920
+Bak Mac'te de şey var.
+
+1847
+01:15:56,920 --> 01:15:58,920
+Mac'te de dikkatimi hiçbir şey çekiyor.
+
+1848
+01:15:58,920 --> 01:16:00,920
+İnsanların masaüstleri Mac'te çok temiz.
+
+1849
+01:16:00,920 --> 01:16:02,920
+Çünkü neden?
+
+1850
+01:16:02,920 --> 01:16:05,920
+Uygulama kısa yolu olabilecek şeyler sürekli duck'ta duruyor tamam mı?
+
+1851
+01:16:05,920 --> 01:16:08,920
+Eskiden launcher vardı şimdi uygulama arşivi direkt açılıyor.
+
+1852
+01:16:08,920 --> 01:16:12,920
+Onlar yani uygulamanın masaüstünü kirletmesinin başta önüne geçiyor ya.
+
+1853
+01:16:12,920 --> 01:16:15,920
+Ortadaki masaüstüne de artık belgeler otomatik olarak gruplarıyor.
+
+1854
+01:16:15,920 --> 01:16:20,920
+Mesela Word belgelerini aynı böyle hani VOE etkileşimine girebilecek şekilde belge grubu yapıyor.
+
+1855
+01:16:20,920 --> 01:16:22,920
+Ne bileyim videoların bir belge grubu oluyor.
+
+1856
+01:16:22,920 --> 01:16:25,920
+Dolayısıyla ben de onu hiç sevmiyorum ya.
+
+1857
+01:16:25,920 --> 01:16:26,920
+Alıştım.
+
+1858
+01:16:26,920 --> 01:16:28,920
+Ama orada şey var tabi.
+
+1859
+01:16:28,920 --> 01:16:32,920
+Masaüstüne bir belge grubu aldığı zaman kesinlikle o belgeyi bir yere masaüstünden
+
+1860
+01:16:32,920 --> 01:16:39,920
+yani uygun bir Macintosh HD üzerindeki o harddisk üzerine doğru bir yere taşıyacağın duygusuna edinmiş olman lazım.
+
+1861
+01:16:39,920 --> 01:16:41,920
+Yoksa masaüstü orada da şişiyor.
+
+1862
+01:16:41,920 --> 01:16:46,920
+Ama Mac masaüstleri her zaman bir tık daha az kalabalık gözüküyor Windows'ta.
+
+1863
+01:16:46,920 --> 01:16:49,920
+Peki Linux kullanıcıları masaüstlerini ne koyuyor abi?
+
+1864
+01:16:49,920 --> 01:16:50,920
+Ben de bunu merak ediyorum.
+
+1865
+01:16:50,920 --> 01:16:53,920
+Abi orada biraz Windows tarafına yakın bir kullanım var.
+
+1866
+01:16:53,920 --> 01:16:54,920
+Ama şöyle.
+
+1867
+01:16:54,920 --> 01:16:56,920
+Şimdi kullanıcı klasörü var.
+
+1868
+01:16:56,920 --> 01:16:58,920
+Home dizini mantığı var Linux'te biliyorsun.
+
+1869
+01:16:58,920 --> 01:17:00,920
+Her şeyin kökünde.
+
+1870
+01:17:00,920 --> 01:17:03,920
+Normalde masaüstüne şunu getiriyor abi Linux.
+
+1871
+01:17:03,920 --> 01:17:05,920
+Bir flash bellek takıyorsun ya bilgisayara.
+
+1872
+01:17:05,920 --> 01:17:06,920
+Evet.
+
+1873
+01:17:06,920 --> 01:17:08,920
+Küt masaüstünde gözüküyor o.
+
+1874
+01:17:08,920 --> 01:17:11,920
+Masaüstü biraz daha gerçekten senin çalışma alanın gibi.
+
+1875
+01:17:11,920 --> 01:17:15,920
+Çünkü Linux tarafında pencere yönetimi mantığı çok güçlü.
+
+1876
+01:17:15,920 --> 01:17:16,920
+Tamam mı?
+
+1877
+01:17:16,920 --> 01:17:24,920
+Mesela bir klavye kısa oluyla önceki pencere hiyerarşisini geri getirebildiği için Linux'te de çok fazla öyle masaüstünü kalabalık etmem şey yoktur.
+
+1878
+01:17:24,920 --> 01:17:26,920
+Ama Windows'daki gibidir yani masaüstü.
+
+1879
+01:17:26,920 --> 01:17:29,920
+İstediğini koyarsın öyle gruplama gruplamasın yoktur.
+
+1880
+01:17:29,920 --> 01:17:34,920
+Ya işlerse kapatıyorsun Mac'e de ama seninle anlattığın Mac'e daha yakın geldi mesela benim baktığım yerlere.
+
+1881
+01:17:34,920 --> 01:17:38,920
+Burada biraz pencere yönetimine çok daha önem veriyor Linux kullanıcı.
+
+1882
+01:17:38,920 --> 01:17:39,920
+Linux ha.
+
+1883
+01:17:39,920 --> 01:17:42,920
+Yani biraz daha işleri pencerelerde tutmayı seviyorlar.
+
+1884
+01:17:42,920 --> 01:17:43,920
+Oradaki mantık o.
+
+1885
+01:17:43,920 --> 01:17:46,920
+Mesela bana sorarsan ben nasıl bir yöntem izliyorum.
+
+1886
+01:17:46,920 --> 01:17:55,920
+Benim ekran videolarımı izleyen arkadaşlar eğer az görenler varsa benim masaüstümün 70'ten fazla öğesi olduğunu görürler.
+
+1887
+01:17:55,920 --> 01:17:56,920
+Tamam mı?
+
+1888
+01:17:56,920 --> 01:17:58,920
+Ekranın yarısına kadar benim bir griddir o.
+
+1889
+01:17:58,920 --> 01:18:00,920
+Bir ızgaradır ve masaüstü öğelerim benim doludur.
+
+1890
+01:18:00,920 --> 01:18:02,920
+Şu an sayısını bile bilmiyorum.
+
+1891
+01:18:02,920 --> 01:18:05,920
+Ama benim de bunları yalıtmak için şöyle bir soyutlama katmanı var.
+
+1892
+01:18:05,920 --> 01:18:10,920
+Şey mi yapıyorsun Bora? İlk 25 ya da ilk işte 3 sütun şunlar şunlar falan gibi mi yapıyorsun?
+
+1893
+01:18:10,920 --> 01:18:11,920
+Hayır abi.
+
+1894
+01:18:11,920 --> 01:18:14,920
+Ben başlarına noktalama işaretleri koyarak çözüyorum.
+
+1895
+01:18:14,920 --> 01:18:16,920
+Mesela videolar çekiyorum ya ben devamlı.
+
+1896
+01:18:16,920 --> 01:18:21,920
+Çektiğim videolara ulaşmak için o videoları kısa yol aldım masaüstüne ama başına ünlem koydum.
+
+1897
+01:18:21,920 --> 01:18:25,920
+Tamam mı? Hani masaüstüne ünlem yaptığıma direkt o videolar klasörüne gelip enter'a basıyorum.
+
+1898
+01:18:25,920 --> 01:18:27,920
+Mesela masaüstünde atıyorum virgüle basayım.
+
+1899
+01:18:27,920 --> 01:18:28,920
+Obsidian geliyor.
+
+1900
+01:18:28,920 --> 01:18:29,920
+Virgülde bir tek o var mesela.
+
+1901
+01:18:29,920 --> 01:18:32,920
+Atıyorum tireye basayım gmail var.
+
+1902
+01:18:32,920 --> 01:18:33,920
+Tire gmail'de bir tek o var.
+
+1903
+01:18:33,920 --> 01:18:35,920
+Diğer öğelere ben harfleriyle ulaşıyorum.
+
+1904
+01:18:35,920 --> 01:18:36,920
+Peki sana bir soru.
+
+1905
+01:18:36,920 --> 01:18:39,920
+Sen Windows gezginini, File Explorer'ı bilen bir adamsın.
+
+1906
+01:18:39,920 --> 01:18:41,920
+Niye kitapta kullanmıyorsun da masaüstünde yapıyorsun?
+
+1907
+01:18:41,920 --> 01:18:42,920
+Bunu niye sordun biliyor musun?
+
+1908
+01:18:42,920 --> 01:18:44,920
+Yani bir çor olarak merak ediyorum bunu.
+
+1909
+01:18:44,920 --> 01:18:45,920
+Yani bu deneyim.
+
+1910
+01:18:45,920 --> 01:18:47,920
+Ben de kullanmıyorum da kitapta o yüzden soruyorum.
+
+1911
+01:18:47,920 --> 01:18:52,920
+Niye bunları kitapta farklı konumlardaki öğelerin ortak kitaplığı gibi Windows gezginini de kullanmıyorsun da masaüstünde?
+
+1912
+01:18:52,920 --> 01:18:53,920
+Deneyeyim misin?
+
+1913
+01:18:53,920 --> 01:18:56,920
+Abi bunları hazırlamak bir kere bana çok zor geliyor. Tamam mı?
+
+1914
+01:18:56,920 --> 01:18:59,920
+Hani başından bu kültüre sahip olmak gerekiyor.
+
+1915
+01:18:59,920 --> 01:19:06,920
+Mesela Windows'u kurduğumdan kullanmaya başladığından itibaren bunu belgeler kitaplığına alayım da şu benim kurulumlarım kitaplığımda olsun.
+
+1916
+01:19:06,920 --> 01:19:07,920
+Değil mi? Değil mi?
+
+1917
+01:19:07,920 --> 01:19:08,920
+Şöyle bir kitaplık yaratayım.
+
+1918
+01:19:08,920 --> 01:19:09,920
+He he.
+
+1919
+01:19:09,920 --> 01:19:10,920
+Kitaplığın içerisinden alayım.
+
+1920
+01:19:10,920 --> 01:19:13,920
+Konumdan bağımsız olarak masaüstünde kitaplıklarım olsun sadece.
+
+1921
+01:19:13,920 --> 01:19:14,920
+Hani bu şey gibi düşün.
+
+1922
+01:19:14,920 --> 01:19:18,920
+Odandaki rafları ama sen raf kültürüyle başlamamışsın ki bu işe.
+
+1923
+01:19:18,920 --> 01:19:20,920
+Evet biziz ağamızda kitaplık yoktu evet.
+
+1924
+01:19:20,920 --> 01:19:21,920
+Yoktu evet.
+
+1925
+01:19:21,920 --> 01:19:22,920
+Windows 7'de geldi.
+
+1926
+01:19:22,920 --> 01:19:23,920
+Ben XP ile başladım.
+
+1927
+01:19:23,920 --> 01:19:24,920
+Ben XP ile başladım.
+
+1928
+01:19:24,920 --> 01:19:25,920
+XP'de yoktu kitaptık evet.
+
+1929
+01:19:25,920 --> 01:19:26,920
+XP'de yoktu.
+
+1930
+01:19:26,920 --> 01:19:27,920
+Windows 7'de kitaplık da adam gibi çalışıyordu.
+
+1931
+01:19:27,920 --> 01:19:28,920
+Çalışmıyordu evet.
+
+1932
+01:19:28,920 --> 01:19:30,920
+Böyle dandik bir düzeni vardı.
+
+1933
+01:19:30,920 --> 01:19:31,920
+O yüzden bu yerleşmedi.
+
+1934
+01:19:31,920 --> 01:19:32,920
+Ben de kendimce.
+
+1935
+01:19:32,920 --> 01:19:35,920
+Bu arada benim masaüstümde çok fazla uygulama var.
+
+1936
+01:19:35,920 --> 01:19:39,920
+Ama bu uygulamaları genelde masaüstünden çok nadir çağırıyorum.
+
+1937
+01:19:39,920 --> 01:19:41,920
+Neden çok masaüstünde uygulama var?
+
+1938
+01:19:41,920 --> 01:19:43,920
+Ben masaüstünü biraz ön izleme penceresi gibi kullanıyorum.
+
+1939
+01:19:43,920 --> 01:19:45,920
+Hangi uygulamalarım varı görebilmek için.
+
+1940
+01:19:45,920 --> 01:19:48,920
+Şu Shell 2.3'de Apps Folder gibi kullanıyorum.
+
+1941
+01:19:48,920 --> 01:19:49,920
+Evet.
+
+1942
+01:19:49,920 --> 01:19:52,920
+Asıl kullandığım uygulamalar benim görev çubuğundadır.
+
+1943
+01:19:52,920 --> 01:19:54,920
+Ben orası görev çubuğunda 4. sıradadır.
+
+1944
+01:19:54,920 --> 01:19:56,920
+Windows 4 yaparım, 1.0 gelir.
+
+1945
+01:19:56,920 --> 01:19:57,920
+Sen onları sabitledin mi?
+
+1946
+01:19:57,920 --> 01:19:58,920
+Sabitledim.
+
+1947
+01:19:58,920 --> 01:19:59,920
+Kaç tane sabitliyorsun?
+
+1948
+01:19:59,920 --> 01:20:00,920
+Yani kaç tanesini sabitliyorsun?
+
+1949
+01:20:00,920 --> 01:20:01,920
+Sayalım.
+
+1950
+01:20:01,920 --> 01:20:02,920
+Kaç tanesini sabitliyorsun?
+
+1951
+01:20:02,920 --> 01:20:03,920
+Kaç tanesini dynamic navigasyonla buluyorsun?
+
+1952
+01:20:03,920 --> 01:20:05,920
+İstediğin kadar sabitliyorsun ama 9'a kadar olanlara klaviyat.
+
+1953
+01:20:05,920 --> 01:20:06,920
+Onu soruyorum ya işte.
+
+1954
+01:20:06,920 --> 01:20:07,920
+O yüzden soruyorum zaten.
+
+1955
+01:20:07,920 --> 01:20:08,920
+Yani hani.
+
+1956
+01:20:08,920 --> 01:20:10,920
+1, 2, 3, 4, 5.
+
+1957
+01:20:10,920 --> 01:20:11,920
+Yok 4 tane varmış abi.
+
+1958
+01:20:11,920 --> 01:20:12,920
+Çoklu masaüstü.
+
+1959
+01:20:12,920 --> 01:20:13,920
+1. sırada Unigram.
+
+1960
+01:20:13,920 --> 01:20:14,920
+2. sırada Whatsapp.
+
+1961
+01:20:14,920 --> 01:20:15,920
+3. sırada Miniflux.
+
+1962
+01:20:15,920 --> 01:20:16,920
+Bu şeye gidiyor.
+
+1963
+01:20:16,920 --> 01:20:17,920
+Benim RSS okuyucuma gidiyor.
+
+1964
+01:20:17,920 --> 01:20:19,920
+4. sırada bir My Eyes var.
+
+1965
+01:20:19,920 --> 01:20:20,920
+Tamam.
+
+1966
+01:20:20,920 --> 01:20:21,920
+Ben, ben, ben.
+
+1967
+01:20:21,920 --> 01:20:23,920
+Arkadaşlar bu arada bunları niye şu an konuşuyoruz?
+
+1968
+01:20:23,920 --> 01:20:25,920
+Biz bunları normalde görev çubuğu işte ne bileyim.
+
+1969
+01:20:25,920 --> 01:20:28,920
+Windows deneyimi falan gibi ayrı yayınlarda konuşamayacak gibiyiz.
+
+1970
+01:20:28,920 --> 01:20:33,920
+Bir yandan da insanların kendi deneyimleriyle mesela karşılaştırmasını istediğimiz için.
+
+1971
+01:20:33,920 --> 01:20:35,920
+Çünkü mesela bir şey dikkatinizi çekmesi lazım.
+
+1972
+01:20:35,920 --> 01:20:42,920
+Daha doğru bir yöntemin farkında olmamıza rağmen bazen o doğru yöntemi kullanmıyoruz deneyim gereği.
+
+1973
+01:20:42,920 --> 01:20:43,920
+Bak o dikkatinizi çekmeli.
+
+1974
+01:20:43,920 --> 01:20:45,920
+Yani özellikle soruyorum çünkü ya da Bora soruyorum.
+
+1975
+01:20:45,920 --> 01:20:46,920
+O kültür yok.
+
+1976
+01:20:46,920 --> 01:20:47,920
+Kültür yok çünkü.
+
+1977
+01:20:47,920 --> 01:20:51,920
+Çünkü bize biz ne kadar kendimizi power user olarak da tanımlasak.
+
+1978
+01:20:51,920 --> 01:20:56,920
+Biz şimdi başta bak bu yayının ortasında dedik ya masaüstü şey yani o gelen şey duygusu sonradan gelişti.
+
+1979
+01:20:56,920 --> 01:20:57,920
+Bakarak, okuyarak.
+
+1980
+01:20:57,920 --> 01:20:59,920
+Haa bu böyleymiş dedik değil mi Bora?
+
+1981
+01:20:59,920 --> 01:21:00,920
+O kültür olmadığı için.
+
+1982
+01:21:00,920 --> 01:21:01,920
+Tabii canım.
+
+1983
+01:21:01,920 --> 01:21:05,920
+Biz de bu görev çubuğu Windows gezgininin modern kültürleri Windows için söylüyorum bunu.
+
+1984
+01:21:05,920 --> 01:21:07,920
+Yani daha geriden geliyor.
+
+1985
+01:21:07,920 --> 01:21:15,920
+Üstelik çünkü biz eski yani XP mesela bugünkü bir sürü modern görev çubuğu Notion'u sanal masaüstü Notion'u
+
+1986
+01:21:15,920 --> 01:21:19,920
+ve Windows gezgini Notion'u Windows 7 hatta Windows 8 sonrasıdır.
+
+1987
+01:21:19,920 --> 01:21:20,920
+Ama biz böyle başlamadık ki.
+
+1988
+01:21:20,920 --> 01:21:25,920
+Mesela kimse efendim Windows'un standart belgeler klasörlerini kullanmıyor.
+
+1989
+01:21:25,920 --> 01:21:28,920
+Videolarını şurada toparlayayım da efendim dokümanlarımı burada toparlayayım diye.
+
+1990
+01:21:28,920 --> 01:21:30,920
+Benim her şeyim indirenlere bakıyorum.
+
+1991
+01:21:30,920 --> 01:21:32,920
+111 GB yani.
+
+1992
+01:21:32,920 --> 01:21:36,920
+Şey gibi biz de şey yaptım Bora ayıp olmasın diye.
+
+1993
+01:21:36,920 --> 01:21:42,920
+Hani bazen şu ayrıntı görünümünde türe göre şeye göre grupluyorsun ya değiştirme tarihine göre.
+
+1994
+01:21:42,920 --> 01:21:43,920
+Ben de onu kullanıyorum sadece.
+
+1995
+01:21:43,920 --> 01:21:45,920
+Öyle kombinasyonlarım var.
+
+1996
+01:21:45,920 --> 01:21:48,920
+Hani ayıp olmasın ama çok karışık olunca ne yaptığımı göreyim diye.
+
+1997
+01:21:48,920 --> 01:21:50,920
+Bak bir şeye dikkatinizi çekmeli.
+
+1998
+01:21:50,920 --> 01:21:51,920
+Doğrusunu biliyoruz.
+
+1999
+01:21:51,920 --> 01:21:53,920
+Yani daha nasıl ifade edeyim daha.
+
+2000
+01:21:53,920 --> 01:21:56,920
+Yani bu işin standartının farkındayız ama kullanacak şey yok bizde.
+
+2001
+01:21:56,920 --> 01:21:57,920
+Kullanmıyor.
+
+2002
+01:21:57,920 --> 01:21:58,920
+Neden?
+
+2003
+01:21:58,920 --> 01:21:59,920
+O kültür yok.
+
+2004
+01:21:59,920 --> 01:22:00,920
+Kültür yok.
+
+2005
+01:22:00,920 --> 01:22:03,920
+Çünkü yani bizim bunları ayrı yayınlarda konuşma şansımız maalesef olamayacak.
+
+2006
+01:22:03,920 --> 01:22:04,920
+Yani hani görev çubuğu.
+
+2007
+01:22:04,920 --> 01:22:07,920
+Çünkü böyle bunu yapsak 100 yayında toparlayamayız çünkü.
+
+2008
+01:22:07,920 --> 01:22:11,920
+Belki nasip olur ama hani en azından özel olarak görev çubuğu konuşalım.
+
+2009
+01:22:11,920 --> 01:22:14,920
+İşte başlatma nisiyonu konuşalım demedik daha önce.
+
+2010
+01:22:14,920 --> 01:22:16,920
+Son zamanlarda ne kullanmaya başladın biliyor musun Mustafa abi?
+
+2011
+01:22:16,920 --> 01:22:18,920
+O da Linux kullanmaya başladıktan sonra gelişen bir şey.
+
+2012
+01:22:18,920 --> 01:22:21,920
+Şu masa üstüne ben kendi kullanıcı dizinimi aldım tamam mı?
+
+2013
+01:22:21,920 --> 01:22:24,920
+Çalıştır'a cm'de yazıp enter'a basınca da o dizinde açılıyor ya her şey.
+
+2014
+01:22:24,920 --> 01:22:25,920
+Evet doğal olarak.
+
+2015
+01:22:25,920 --> 01:22:27,920
+C users borfil bora.
+
+2016
+01:22:27,920 --> 01:22:29,920
+Hani masa üstündeki bora flyer klasörünün yeri.
+
+2017
+01:22:29,920 --> 01:22:30,920
+Her şey.
+
+2018
+01:22:30,920 --> 01:22:31,920
+Yönetici olarak açmadığın sürece de.
+
+2019
+01:22:31,920 --> 01:22:33,920
+Aynen home dizinimi.
+
+2020
+01:22:33,920 --> 01:22:35,920
+Projelerimi burada klasörlendiriyorum.
+
+2021
+01:22:35,920 --> 01:22:38,920
+Mesela Markdown eğitimi işte HTML eğitimi, Python eğitimi.
+
+2022
+01:22:38,920 --> 01:22:41,920
+Hani bunları burada projelendiriyorum ki.
+
+2023
+01:22:41,920 --> 01:22:44,920
+Direkt o klasöre girdiğimde önüme gelsin.
+
+2024
+01:22:44,920 --> 01:22:47,920
+Çalıştır'dan direkt cd komutuyla o klasöre girebileyim diye.
+
+2025
+01:22:47,920 --> 01:22:49,920
+Onun dışında hiçbir düzenim yok.
+
+2026
+01:22:49,920 --> 01:22:53,920
+Ben halbuki Windows gezginin de bu düzenle ilgili bir sürü bilmem bıdı bıdı bıdı bıdı özellik var.
+
+2027
+01:22:53,920 --> 01:22:54,920
+Ama kullanmıyoruz yani.
+
+2028
+01:22:54,920 --> 01:22:55,920
+Bu arada.
+
+2029
+01:22:55,920 --> 01:22:58,920
+Kitaplıklar hep sol araç çubuğunda durur normalde.
+
+2030
+01:22:58,920 --> 01:22:59,920
+He.
+
+2031
+01:22:59,920 --> 01:23:00,920
+O şey.
+
+2032
+01:23:00,920 --> 01:23:01,920
+Ağaç görünümün içinde.
+
+2033
+01:23:01,920 --> 01:23:02,920
+Girişten başlayan evet.
+
+2034
+01:23:02,920 --> 01:23:03,920
+O mesela home'dan başlayan.
+
+2035
+01:23:03,920 --> 01:23:04,920
+Şimdi bak.
+
+2036
+01:23:04,920 --> 01:23:07,920
+Mesela Windows e sana doğrudan kitaplıklarını getirir normalde.
+
+2037
+01:23:07,920 --> 01:23:08,920
+He.
+
+2038
+01:23:08,920 --> 01:23:09,920
+Bakın zaman.
+
+2039
+01:23:09,920 --> 01:23:10,920
+Mesela bu.
+
+2040
+01:23:10,920 --> 01:23:12,920
+Bende de yok bu arada.
+
+2041
+01:23:12,920 --> 01:23:16,920
+Windows gezginin o saldığı o klasör aşırı organizasyon, üretkenlik düzeni bende de yok.
+
+2042
+01:23:16,920 --> 01:23:18,920
+Ama şöyle bir şey var.
+
+2043
+01:23:18,920 --> 01:23:21,920
+Bunun sebeplerinden bir tanesi de ya keşke konuşacak.
+
+2044
+01:23:21,920 --> 01:23:23,920
+Özel bir yayın olsa.
+
+2045
+01:23:23,920 --> 01:23:27,920
+Windows gezgininin de çok nasıl ifade edeyim.
+
+2046
+01:23:27,920 --> 01:23:29,920
+Kötü bir arayüzü olması yani baktığın zaman.
+
+2047
+01:23:29,920 --> 01:23:30,920
+Gerçekten kötü bir arayüzü var.
+
+2048
+01:23:30,920 --> 01:23:32,920
+Bak erişilebilir ama kötü bir arayüzü var.
+
+2049
+01:23:32,920 --> 01:23:33,920
+Ama işlevsel değil abi.
+
+2050
+01:23:33,920 --> 01:23:34,920
+İşlevseldi.
+
+2051
+01:23:34,920 --> 01:23:35,920
+Kötü bir arayüzü var.
+
+2052
+01:23:35,920 --> 01:23:37,920
+Biraz da sebeplerinden bir tanesi o.
+
+2053
+01:23:37,920 --> 01:23:38,920
+Ama keşke.
+
+2054
+01:23:38,920 --> 01:23:40,920
+Yani bunu eğitim yayınında konuşalım.
+
+2055
+01:23:40,920 --> 01:23:44,920
+Yani bu işlerin eğitimlerinin kapsamlı verilebileceği imkanlar olsa.
+
+2056
+01:23:44,920 --> 01:23:45,920
+İnanın bana.
+
+2057
+01:23:45,920 --> 01:23:46,920
+Yani işte JAWS'la mı anlatıyorsun?
+
+2058
+01:23:46,920 --> 01:23:47,920
+Nvidia'la mı anlatıyorsun?
+
+2059
+01:23:47,920 --> 01:23:48,920
+Voy'la mı anlatıyorsun?
+
+2060
+01:23:48,920 --> 01:23:49,920
+Neyse.
+
+2061
+01:23:49,920 --> 01:23:51,920
+Ya bir eğitim 150-200 saatin aşağısında olması.
+
+2062
+01:23:51,920 --> 01:23:53,920
+Yani bir işletim sistemi eğitimi.
+
+2063
+01:23:53,920 --> 01:23:55,920
+Buna çok ciddi emek vermek gerekir.
+
+2064
+01:23:55,920 --> 01:23:56,920
+Çünkü bu çok önemli bir konudur.
+
+2065
+01:23:56,920 --> 01:23:57,920
+200 saat.
+
+2066
+01:23:57,920 --> 01:23:58,920
+Hiç abartmıyorum.
+
+2067
+01:23:58,920 --> 01:24:01,920
+Yani burada şimdi hani böyle gaza geldim falan filan değil.
+
+2068
+01:24:01,920 --> 01:24:04,920
+Baya sertifikalandırılacak düzeyde bir eğitim lazım.
+
+2069
+01:24:04,920 --> 01:24:07,920
+Yani bu eğitimi alanın sertifikasının olması lazım.
+
+2070
+01:24:07,920 --> 01:24:10,920
+Yani baya yaygın öğrenim olması lazım.
+
+2071
+01:24:10,920 --> 01:24:12,920
+Öyle söyleyeyim.
+
+2072
+01:24:12,920 --> 01:24:16,920
+Çünkü bak burada mesela bizim şurada ucundan değindiğimiz bir sürü nosyon var.
+
+2073
+01:24:16,920 --> 01:24:19,920
+Ve bunlar birçok kör tarafından bilinmiyor.
+
+2074
+01:24:19,920 --> 01:24:23,920
+Bilenler de bak biz bile biz buna kötü örnek olmasak kullanmıyoruz diyoruz açıkça.
+
+2075
+01:24:23,920 --> 01:24:25,920
+Yani sevmiyoruz yani.
+
+2076
+01:24:25,920 --> 01:24:26,920
+Bu kültürle eğitilmedik.
+
+2077
+01:24:26,920 --> 01:24:28,920
+Aslında biz çok güzel örneğiz şu an.
+
+2078
+01:24:28,920 --> 01:24:29,920
+Tabii.
+
+2079
+01:24:29,920 --> 01:24:36,920
+Yani biz alaylı olarak bu işleri öğrenen ama geç öğrendiği için uygulamaya dahi tenezzül etmeyen insanlarız biz.
+
+2080
+01:24:36,920 --> 01:24:37,920
+Yani.
+
+2081
+01:24:37,920 --> 01:24:40,920
+Kullanmıyorum yani mesela Windows geziğinden özellikle ne bileyim.
+
+2082
+01:24:40,920 --> 01:24:43,920
+Düz kafayla çalıştıra yazıyorum falan.
+
+2083
+01:24:43,920 --> 01:24:48,920
+Aslında klasör klasör gezmektense ağaç görünümüne yürümek de çok mantıklı ama yapmıyorum abi.
+
+2084
+01:24:48,920 --> 01:24:49,920
+Evet.
+
+2085
+01:24:49,920 --> 01:24:50,920
+İlla o klasöreye itirleyeceğim ben yani.
+
+2086
+01:24:50,920 --> 01:24:52,920
+Oraya şey koysan mesela işte kitap şeylerini özel.
+
+2087
+01:24:52,920 --> 01:24:56,920
+Hani özel olarak mesela D-Y-M'ye de koyduysan oraya koy mesela.
+
+2088
+01:24:56,920 --> 01:24:57,920
+Öyle biliyorsun çünkü.
+
+2089
+01:24:57,920 --> 01:24:59,920
+Hiç D'ye girmezsin normalde.
+
+2090
+01:24:59,920 --> 01:25:00,920
+Normalde evet.
+
+2091
+01:25:00,920 --> 01:25:01,920
+İşin olmaz o.
+
+2092
+01:25:01,920 --> 01:25:04,920
+Hatta o kitapların içinde yarattığın direkt oraya senkronize oluyor zaten mantık olarak.
+
+2093
+01:25:04,920 --> 01:25:05,920
+Evet.
+
+2094
+01:25:05,920 --> 01:25:06,920
+Ama işim olmuyor.
+
+2095
+01:25:06,920 --> 01:25:07,920
+Kullanmıyorsun yani.
+
+2096
+01:25:07,920 --> 01:25:08,920
+Bana benim o D'ye girmem lazım.
+
+2097
+01:25:08,920 --> 01:25:10,920
+Benim o Google Drive G'ye girip onun içinde bir şey yapmam lazım.
+
+2098
+01:25:10,920 --> 01:25:11,920
+Evet.
+
+2099
+01:25:11,920 --> 01:25:13,920
+Yani bunları niye anlattık arkadaşlar?
+
+2100
+01:25:13,920 --> 01:25:14,920
+Biz.
+
+2101
+01:25:14,920 --> 01:25:15,920
+Canımız sıkılıyordu o yüzden.
+
+2102
+01:25:15,920 --> 01:25:16,920
+Evet.
+
+2103
+01:25:16,920 --> 01:25:20,920
+Biz yani biz şimdi oturup 150-200 saatlik böyle bir eğitim almış olsak.
+
+2104
+01:25:20,920 --> 01:25:22,920
+Yani lise çağında ya da üniversite çağında.
+
+2105
+01:25:22,920 --> 01:25:23,920
+Ortaokulda başlasa böyle ufakta.
+
+2106
+01:25:23,920 --> 01:25:24,920
+Başlasa.
+
+2107
+01:25:24,920 --> 01:25:25,920
+Hep hiç olmadı.
+
+2108
+01:25:25,920 --> 01:25:29,920
+İşimize, kariyerimize başladığımızda böyle bir eğitim müferadatını bizim önümüze
+
+2109
+01:25:29,920 --> 01:25:30,920
+koymuş olsa.
+
+2110
+01:25:30,920 --> 01:25:34,920
+Bunu izleyince bunu çalışınca A'dan Z'ye bu makineyi kullanabileceksiniz denmiş olsa
+
+2111
+01:25:34,920 --> 01:25:36,920
+farklı bakardı mesela.
+
+2112
+01:25:36,920 --> 01:25:40,920
+Şu anda yani lise öğrencisi bu eğitimi böyle bir eğitim önünde olsa farklı bakar.
+
+2113
+01:25:40,920 --> 01:25:41,920
+Bunu kastetmeye çalışıyoruz.
+
+2114
+01:25:41,920 --> 01:25:46,920
+O yüzden yani hani birbirimize bu tip sorular sorduk ki ya inanın bana mesela bunu planlamadık
+
+2115
+01:25:46,920 --> 01:25:47,920
+arkadaşlar.
+
+2116
+01:25:47,920 --> 01:25:49,920
+Biz normalde şu anda sekmelere kadar gelmiş olmamız lazım.
+
+2117
+01:25:49,920 --> 01:25:50,920
+Masa üstü ancak.
+
+2118
+01:25:50,920 --> 01:25:51,920
+Gelemeyiz abi.
+
+2119
+01:25:51,920 --> 01:25:52,920
+Biz bir şey çıkıyor.
+
+2120
+01:25:52,920 --> 01:25:53,920
+Biz konuştukça konu açılıyor.
+
+2121
+01:25:53,920 --> 01:25:54,920
+Evet.
+
+2122
+01:25:54,920 --> 01:25:55,920
+Bu da bizim programın doğal akışı oluyor.
+
+2123
+01:25:55,920 --> 01:25:56,920
+Doğal akışı oluyor.
+
+2124
+01:25:56,920 --> 01:26:01,920
+Arkadaşlar bugün de yine uzun güzel bir sohbet ettik Mustafa abiyle.
+
+2125
+01:26:01,920 --> 01:26:02,920
+Siz de katılın.
+
+2126
+01:26:02,920 --> 01:26:05,920
+Güzel yorumlar almaya başladık değil mi abi ufaktan ufaktan?
+
+2127
+01:26:05,920 --> 01:26:06,920
+Evet ufaktan.
+
+2128
+01:26:06,920 --> 01:26:07,920
+Bir şey söylemek lazım.
+
+2129
+01:26:07,920 --> 01:26:08,920
+Güzel yorumlar geliyor.
+
+2130
+01:26:08,920 --> 01:26:10,920
+Küçük de olsa bir şey söylemek lazım.
+
+2131
+01:26:10,920 --> 01:26:11,920
+Bunu daha önce de söylemiştim.
+
+2132
+01:26:11,920 --> 01:26:16,920
+Arkadaşlar yani işte bir şey yazarız da kendimizi böyle şey duruma düşürürüz.
+
+2133
+01:26:16,920 --> 01:26:17,920
+Yani eksik anlaşılırız.
+
+2134
+01:26:17,920 --> 01:26:21,920
+Biz de biz de çok fazla bilmediğinizi düşünürsünüz bu konuları.
+
+2135
+01:26:21,920 --> 01:26:22,920
+Yazmaktan çekinirsiniz.
+
+2136
+01:26:22,920 --> 01:26:23,920
+Bundan vazgeçin arkadaşlar.
+
+2137
+01:26:23,920 --> 01:26:24,920
+Bak biz bu yayında.
+
+2138
+01:26:24,920 --> 01:26:26,920
+Mesela bu en iyi örnek şu olsun.
+
+2139
+01:26:26,920 --> 01:26:29,920
+Mesela biz geçen yayının sonundan bu yayının ortasına kadar ne tartıştık?
+
+2140
+01:26:29,920 --> 01:26:30,920
+Aaa.
+
+2141
+01:26:30,920 --> 01:26:31,920
+Hiçbir şekilde.
+
+2142
+01:26:31,920 --> 01:26:33,920
+Mustafa abinin kıllığını tartışacak mı?
+
+2143
+01:26:33,920 --> 01:26:34,920
+Niye tartışacaksın?
+
+2144
+01:26:34,920 --> 01:26:35,920
+Tabii tabii tabii.
+
+2145
+01:26:35,920 --> 01:26:36,920
+Bora'nın.
+
+2146
+01:26:36,920 --> 01:26:37,920
+O meki alacağım elinden seni.
+
+2147
+01:26:37,920 --> 01:26:38,920
+Sen dur.
+
+2148
+01:26:38,920 --> 01:26:45,920
+Bora'nın aşırı mühendislik takıntı şeyiyle bu millete çektirdiği bu halka benim milletime var ya bu.
+
+2149
+01:26:45,920 --> 01:26:47,920
+Arıyor bu.
+
+2150
+01:26:47,920 --> 01:26:49,920
+Benim milletime çektirdiği eziyetleri.
+
+2151
+01:26:49,920 --> 01:26:50,920
+Şaka bir yana.
+
+2152
+01:26:50,920 --> 01:26:51,920
+Bak biz tartıştık değil mi bu ara?
+
+2153
+01:26:51,920 --> 01:26:53,920
+Biz gerçekten burada tartıştık.
+
+2154
+01:26:53,920 --> 01:26:55,920
+Ve tartışacak çok şeyimiz olacağını da düşünüyorum bu arada.
+
+2155
+01:26:55,920 --> 01:26:56,920
+Evet hala.
+
+2156
+01:26:56,920 --> 01:26:58,920
+Çünkü ben yazılım tarafından geliyorum.
+
+2157
+01:26:58,920 --> 01:26:59,920
+Sen son kullanıcı tarafından geliyorsun.
+
+2158
+01:26:59,920 --> 01:27:00,920
+Evet.
+
+2159
+01:27:00,920 --> 01:27:02,920
+Sırf bu konu yüzünden muhteşem bir ikili olduğumuzu düşünüyorum.
+
+2160
+01:27:02,920 --> 01:27:03,920
+Kesinlikle.
+
+2161
+01:27:03,920 --> 01:27:04,920
+Onu fark ettim zaten.
+
+2162
+01:27:04,920 --> 01:27:09,920
+Yani meselenin hani kültürel dokusuyla şey mühendislik dokusu arasında böyle tuhaf bir sentezimiz var.
+
+2163
+01:27:09,920 --> 01:27:11,920
+Ya biz tartışıyoruz değil mi arkadaşlar?
+
+2164
+01:27:11,920 --> 01:27:16,920
+Yani biz birbirimizi ya evet ya çok haklısın falan diye bir sırtımızı sıvazlamıyoruz değil mi?
+
+2165
+01:27:16,920 --> 01:27:17,920
+Yani olur mu ya öyle şey diye.
+
+2166
+01:27:17,920 --> 01:27:18,920
+Hatta yapmam.
+
+2167
+01:27:18,920 --> 01:27:19,920
+Ben haklıyım bir kere hiç öyle şey.
+
+2168
+01:27:19,920 --> 01:27:20,920
+Hiç.
+
+2169
+01:27:20,920 --> 01:27:22,920
+Ben de haklıyım.
+
+2170
+01:27:22,920 --> 01:27:24,920
+İşte ama şey tabii bir şey var.
+
+2171
+01:27:24,920 --> 01:27:26,920
+Yani arkadaşlar o yüzden siz de şey yapın.
+
+2172
+01:27:26,920 --> 01:27:29,920
+Ya siz böyle konuşuyorsunuz ama şurada haksızsınız deyin yani.
+
+2173
+01:27:29,920 --> 01:27:31,920
+Yani biz bunların ne işte rahatsız oluruz ne şey yapın.
+
+2174
+01:27:31,920 --> 01:27:35,920
+Ama belki de fark etmediğimiz yani bir şey ortaya çıkmış olur.
+
+2175
+01:27:35,920 --> 01:27:41,920
+Çünkü arkadaşlar dediğim gibi ya biz bu tartışmanın topluluğun kamusal malı olmasını istiyoruz bu tartışmanın.
+
+2176
+01:27:41,920 --> 01:27:45,920
+Yani bu arayla Mustafa'nın ya da yarın bir gün buraya gelecek gidecek insanların.
+
+2177
+01:27:45,920 --> 01:27:48,920
+Kişisel ego yani biz bu işi biliyoruz ha.
+
+2178
+01:27:48,920 --> 01:27:51,920
+Hani gördüğünüz gibi bir de şimdi çıktığımız kuleden şimdi size bir şeyler anlatıyoruz.
+
+2179
+01:27:51,920 --> 01:27:54,920
+Siz de izleyin falan motivasyonuyla oturmuyoruz masaya.
+
+2180
+01:27:54,920 --> 01:27:57,920
+O yüzden bu tartışmalara katılım gösteren arkadaşlar.
+
+2181
+01:27:57,920 --> 01:28:01,920
+Ve sonucunu görelim yani bakalım gittiği yere kadar gideceğiz değil mi?
+
+2182
+01:28:01,920 --> 01:28:03,920
+Ve güzel fikirlerimiz var arkadaşlar.
+
+2183
+01:28:03,920 --> 01:28:05,920
+Yazı yeri geldiğinde bunları da paylaşıyoruz.
+
+2184
+01:28:05,920 --> 01:28:07,920
+Şimdi bir şey söylemek istemiyorum ama.
+
+2185
+01:28:07,920 --> 01:28:11,920
+Yani kör camiasında bizim özellikle Türkiye'ye kör camiasını geçtim.
+
+2186
+01:28:11,920 --> 01:28:15,920
+Uluslararası anlamda yapılmamış bir şeyleri yapma hedefimiz var bizim.
+
+2187
+01:28:15,920 --> 01:28:19,920
+Farklı kültürden insanlarla da bir şeyler yapma hedefimiz var.
+
+2188
+01:28:19,920 --> 01:28:21,920
+Bu kadar söyleyeyim şimdilik.
+
+2189
+01:28:21,920 --> 01:28:22,920
+Bunda da kalsın.
+
+2190
+01:28:22,920 --> 01:28:23,920
+Öyle dursun bu.
+
+2191
+01:28:23,920 --> 01:28:26,920
+Mustafa abi yeni bir tartışma açmadan Allah aşkına şu programı kapatalım.
+
+2192
+01:28:26,920 --> 01:28:27,920
+Evet.
+
+2193
+01:28:27,920 --> 01:28:28,920
+Evet.
+
+2194
+01:28:28,920 --> 01:28:29,920
+Artık görmek istemiyorum ya.
+
+2195
+01:28:29,920 --> 01:28:30,920
+Bitti benim.
+
+2196
+01:28:30,920 --> 01:28:31,920
+Çık.
+
+2197
+01:28:31,920 --> 01:28:32,920
+Allah aşkına git ya.
+
+2198
+01:28:32,920 --> 01:28:33,920
+Arkadaşlar evet.
+
+2199
+01:28:33,920 --> 01:28:34,920
+Kendi gününde.
+
+2200
+01:28:34,920 --> 01:28:35,920
+Kapanışı sen yap artık.
+
+2201
+01:28:35,920 --> 01:28:36,920
+Allah aşkına yeter.
+
+2202
+01:28:36,920 --> 01:28:39,920
+Bu sefer hiç hazırlanmamıştım ama heyecanlandım.
+
+2203
+01:28:39,920 --> 01:28:41,920
+Ezildin ya sen tartışmayı kaybettin yani.
+
+2204
+01:28:41,920 --> 01:28:42,920
+Evet kaybettin.
+
+2205
+01:28:42,920 --> 01:28:43,920
+Sen kapat hadi kapat.
+
+2206
+01:28:43,920 --> 01:28:44,920
+Sen kapat sen kapat.
+
+2207
+01:28:44,920 --> 01:28:45,920
+Sen kapat.
+
+2208
+01:28:45,920 --> 01:28:51,920
+Şimdi arkadaşlar bir sonraki yayında kaldığımız yerden devam edeceğiz.
+
+2209
+01:28:51,920 --> 01:29:00,920
+O yayında da doğrudan pencere, sekme, panel, grup gibi taşıyıcı dediğimiz elementleri, kontrolleri konuşacağız.
+
+2210
+01:29:00,920 --> 01:29:02,920
+Bu yayında masaüstüyle bir giriş yapmış olduk.
+
+2211
+01:29:02,920 --> 01:29:04,920
+Ve tabii ki o yayın hangi saatte ve hangi...
+
+2212
+01:29:04,920 --> 01:29:06,920
+Arkadaş inade ettiği için zamanımız yetmedi.
+
+2213
+01:29:06,920 --> 01:29:07,920
+Evet.
+
+2214
+01:29:07,920 --> 01:29:10,920
+Hangi günde, hangi saatte olduğunu biliyorsunuz arkadaşlar.
+
+2215
+01:29:10,920 --> 01:29:11,920
+Pazartesi.
+
+2216
+01:29:11,920 --> 01:29:16,920
+Saati 20'de bu yayını her pazartesi 20'de yayınlarımızın yeni bölümlerini izleyebiliyorsunuz.
+
+2217
+01:29:16,920 --> 01:29:18,920
+Kendi gününde, kendi saatinde.
+
+2218
+01:29:18,920 --> 01:29:19,920
+Bizi bekleyin.
+
+2219
+01:29:19,920 --> 01:29:20,920
+Evet bizi bekleyin arkadaşlar.
+
+2220
+01:29:20,920 --> 01:29:21,920
+Kendinize iyi bakın.
+
+2221
+01:29:21,920 --> 01:29:24,920
+Yorumlarda da bize mutlaka sorularınızı, fikirlerinizi...
+
+2222
+01:29:24,920 --> 01:29:26,920
+İlla fikir olmak, soru olmak zorunda değil.
+
+2223
+01:29:26,920 --> 01:29:27,920
+Eleştiriniz varsa da yazın.
+
+2224
+01:29:27,920 --> 01:29:30,920
+Çünkü biz mutlaka bir şeyler çıkaracağımıza inanıyoruz.
+
+2225
+01:29:30,920 --> 01:29:31,920
+Sizlerle beraber devam edelim.
+
+2226
+01:29:31,920 --> 01:29:34,920
+İzlenme sayıları olarak bizi tatmin ediyor.
+
+2227
+01:29:34,920 --> 01:29:37,920
+Yani yeni program olmamıza rağmen izleniyor olmamız bu şekilde.
+
+2228
+01:29:37,920 --> 01:29:40,920
+Daha fazlası için lütfen etkileşim verelim.
+
+2229
+01:29:40,920 --> 01:29:41,920
+Bizleri burada bırakmayalım.
+
+2230
+01:29:41,920 --> 01:29:43,920
+Bizi burada şey yapmayalım.
+
+2231
+01:29:43,920 --> 01:29:44,920
+Günde Mustafa.
+
+2232
+01:29:44,920 --> 01:29:45,920
+Evet.
+
+2233
+01:29:45,920 --> 01:29:46,920
+Herkese...
+
+2234
+01:29:46,920 --> 01:29:47,920
+Bizi yalnız bırakmayın ne olur.
+
+2235
+01:29:47,920 --> 01:29:49,920
+Beni Bora'yla yalnız bırakmayın.
+
+2236
+01:29:49,920 --> 01:29:50,920
+Biz birbirimize giriyoruz.
+
+2237
+01:29:50,920 --> 01:29:52,920
+Mühendislik becerinle ben bunu yerim.
+
+2238
+01:29:52,920 --> 01:29:53,920
+Evet.
+
+2239
+01:29:53,920 --> 01:29:54,920
+Biz birbirimize giriyoruz.
+
+2240
+01:29:54,920 --> 01:29:55,920
+Bak yani...
+
+2241
+01:29:55,920 --> 01:29:56,920
+Dedeye sahip çıkalım.
+
+2242
+01:29:56,920 --> 01:29:57,920
+Dedeye sahip çıkalım.
+
+2243
+01:29:57,920 --> 01:29:58,920
+Yani...
+
+2244
+01:29:58,920 --> 01:29:59,920
+Biz birbirimize...
+
+2245
+01:29:59,920 --> 01:30:01,240
+Peki bu ara...
+
+2246
+01:30:01,240 --> 01:30:02,240
+Peki.
+
+2247
+01:30:02,240 --> 01:30:03,240
+Görüşürüz abi.
+
+2248
+01:30:03,240 --> 01:30:04,240
+Görüşürüz arkadaşlar.
+
+2249
+01:30:04,240 --> 01:30:05,240
+Görüşürüz.

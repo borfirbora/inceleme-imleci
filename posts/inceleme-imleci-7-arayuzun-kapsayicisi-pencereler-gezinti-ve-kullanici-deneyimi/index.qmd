@@ -1,0 +1,88 @@
+---
+title: 'İnceleme İmleci #7: Arayüzün Kapsayıcısı "Pencereler", Gezinti ve Kullanıcı Deneyimi'
+description: "Bora ve Mustafa, altıncı bölümde bıraktıkları masaüstü yalıtımı tartışmasını Windows, macOS ve Linux kıyaslamasıyla derinleştirdikten sonra grafik arayüzlerin temel taşıyıcısı olan pencere kavramını teknik ve pratik yönleriyle ele alıyor. Bölümde pencere bileşenleri, sistem menüsü, pencere türleri, varsayılan düğme mantığı, ekran yerleşimi ve açık kaynaklı erişilebilir topluluk araçları kapsamlı biçimde inceleniyor."
+categories: ["erişilebilirlik", "ekran-okuyucu", "pencereler", "arayüz", "kullanıcı-deneyimi"]
+draft: true
+---
+
+## Giriş
+
+*İnceleme İmleci*'nin yedinci bölümü, altıncı bölümde "tam masanın üstünde" bırakılan tartışmayı devralarak önce masaüstü yalıtımını ve işletim sistemlerinin bölge gezintisi kültürünü masaya yatırıyor. Bora ve Mustafa; Windows'ta `Tab` tuşunun masaüstü simgelerinden görev çubuğuna sızmasının yarattığı hiyerarşi bulanıklığını, macOS'ta kısayollarla ayrıştırılmış VoiceOver deneyimini ve Linux masaüstü ortamlarının panelleri keskin sınırlarla bölen yapısını karşılaştırarak arayüzde yön duygusunun nasıl kurulduğunu tartışıyor.
+
+Bölümün ana ekseninde ise grafik kullanıcı arayüzlerinin en temel kapsayıcısı olan **pencere (*window*)** kavramı yer alıyor. Pek çok ekran okuyucu kullanıcısının yalnızca `Alt+Tab` listesinde duyulan soyut bir etiket gibi algıladığı pencerelerin; aslında uygulama sınırlarını çizmekten klavye odağını yönetmeye, `Enter` ve `Esc` tuşlarının davranışını belirleyen pencere türlerinden gören kullanıcılarla verimli iş birliğine kadar günlük deneyimi nasıl şekillendirdiği ayrıntılı örneklerle ortaya konuluyor.
+
+## Öne Çıkan Başlıklar
+
+### 1. Masaüstü Yalıtımı ve İşletim Sistemlerinde Bölge Gezintisi
+
+1980'lerdeki ofis bilgisayarları kültüründen miras kalan masaüstü metaforu, tüm pencerelerin altında konumlandığı kök kapsayıcı olmayı yarım yüzyıla yakın süredir sürdürüyor. Ancak bu kök yapının ekran okuyucu kullanıcılarına nasıl sunulduğu işletim sistemine göre belirgin biçimde değişiyor:
+
+- **Windows ve `Tab` sızması sorunu:** Windows masaüstünde `Tab` tuşuyla ilerlerken odak yalnızca masaüstü simgeleri içinde kalmaz; *Başlat*, *Ara*, *Görev Görünümü*, görev çubuğuna sabitlenmiş uygulamalar (*Unigram*, *WhatsApp*, *Miniflux*, *Be My Eyes*) ve sistem tepsisi boyunca düz bir akışla dışarı taşar. Bora'ya göre masaüstü simgeleri ve görev çubuğu bölmeleri kendi içlerinde yalıtık olmalı, bölmeler arası geçiş ise Windows'un yerleşik panel gezinti kültürü olan `F6` / `Shift+F6` (bazı uygulamalarda `Ctrl+F6`) ile yapılmalıdır. Benzer biçimde `Windows+B` ile açılan gizli simgeler alanı görselde beş sütunlu bir ızgara (*grid*) barındıran açılır bir panel olmasına karşın ekran okuyucuda bu açılır–kapanır panel hissini vermez. Mustafa, Microsoft'un bu düz `Tab` akışını bilgisayara yeni başlayan kullanıcılara yalnızca `Tab` ve yön tuşlarıyla dolaşma kolaylığı sunmak için tercih etmiş olabileceğini; ancak bunun masaüstü hiyerarşisini sezdirmekte yetersiz kaldığını belirtir.
+- **macOS (VoiceOver) yaklaşımı:** macOS'ta masaüstü, *Dock*, üst menü çubuğu ve durum menüleri erişilebilirlik açısından daha yalıtıktır ve `VO+Shift+D`, `VO+D`, `VO+M` gibi ayrı kısayollarla çağrılır. Bu yapı kullanıcının masaüstünden kazara taşmasını engellese de bileşenlerin birbirine göre görsel konumunu kendiliğinden sezdirmez; kullanıcı bu düzeni platform kültürünü önceden bildiği için zihninde kurar.
+- **Linux'ta keskin bölme disiplini:** Bora, Fedora üzerindeki **MATE** ve **GNOME** gibi Linux masaüstü ortamlarının bu konuda çok daha tutarlı bir deneyim sunduğunu vurgular. Linux'ta `Tab` tuşuyla masaüstünden veya etkin panelden dışarı çıkılamaz; üst, alt, sol ve sağ paneller ile masaüstü arasında `Ctrl+Alt+Tab` ve `Ctrl+Alt+Shift+Tab` ile (veya doğrudan masaüstüne dönmek için `Ctrl+Alt+D` ile) geçilir. Kullanıcı bildirimlerini ve hatta yapılandırma dosyasıyla yerleşik hâle getirilen VPN anahtarını tek bir çubukta toplayabilir; uygulamaların hangi çalışma alanında (*workspace*) ve ekranın hangi köşesinde açılacağını kalıcı olarak kaydedebilir ve **Orca** ekran okuyucusuyla bu pencere düzenini takip edebilir.
+
+### 2. Pencere Nedir? Hem Kapsayıcı Hem Arayüz Denetimi
+
+Mustafa, pencere kavramının teknik temelini net bir tespitle özetler: **Pencere, diğer arayüz öğelerini barındıran üst düzey bir kapsayıcıdır; ancak ekran okuyucu ve erişilebilirlik ağacı açısından kendisi de tıpkı bir düğme gibi başlı başına bir denetimdir (*control*).** Taşınabilir, boyutlandırılabilir, kapatılabilir, bağımsız olarak açılabilir veya başka bir pencerenin içinde yer alabilir.
+
+Bora ise bu teknik tanımı günlük kullanım perspektifinden iki somut işleve indirger:
+
+1. **Çizim ve yerleşim sınırını belirlemek:** Bir masaüstü penceresi, ait olduğu uygulamanın ekranda kullanabileceği en geniş alanı X ve Y ekseninde sınırlandırır. Örneğin `1920×1200` çözünürlüklü bir ekranda `800×600` boyutunda tutulan bir tarayıcı penceresinin içindeki web sayfası (*VDO.Ninja* arayüzü, düğmeler, kaydırıcılar ve metinler) o sınırın dışına taşamaz. Tıpkı çalışma masasındaki kablosuz klavyeyi nereye taşırsanız taşıyın tuşların o gövde içinde kalması gibi, pencere taşındığında tüm alt bileşenler bütünlüğünü korur.
+2. **Girdi cihazlarını uygulamaya bağlamak (Odak yönetimi):** Ekran okuyucu kullanıcıları için pencerenin en kritik görevi, klavye ve fare girdilerinin hangi uygulamaya iletileceğini belirlemektir. Masaüstündeyken arka plandaki Chrome penceresine tarama kipi kısayolu gönderilemez. Benzer şekilde Windows'ta bir uygulama veya oyun başlatılırken kazara `Ctrl` tuşuna basılıp pencere görev çubuğuna küçültülmüş açıldığında oyunun müziği başlasa bile yön tuşları `Alt+Tab` ile pencereye odaklanılana kadar oyuna ulaşmaz.
+
+### 3. Pencere Anatomisi, Sistem Menüsü ve Kapatma Davranışları
+
+Standart bir işletim sistemi bileşeniyle üretilmiş her pencere, tutarlı bir başlık çubuğu mimarisi taşır:
+
+- **Sistem Menüsü (*System Menu*):** Windows'ta pencerenin sol üst köşesinde yer alır ve gören kullanıcıların fareyle yaptığı *Geri Yükle*, *Taşı*, *Boyut*, *Simge Durumuna Küçült*, *Ekranı Kapla* ve *Kapat* işlemlerini klavye menüsüne dönüştürür. Geleneksel kısayolu `Alt+Boşluk` olsa da güncel yapay zekâ uygulamaları ve yardımcı araçların bu tuş bileşimini sahiplenmesi nedeniyle sistem menüsü için `Alt+Shift+Boşluk` alternatifi öne çıkmaktadır.
+- **Başlık Çubuğu (*Title Bar*):** Sol üstteki sistem menüsü ile sağ üstteki kapat düğmesi arasındaki mesafe teknik olarak pencerenin genişliğini tanımlar. Başlık çubuğu yalnızca uygulamanın adını (`Google Chrome`) ya da etkin sekme/belge ile uygulama adını birlikte (`VDO.Ninja - Google Chrome`) gösterir. `NVDA+T` veya `JAWS+T` (`Insert+T` / `Caps Lock+T`) ile okunan bu bilgi sıradan bir metin etiketi (*label*) değil, erişilebilirlik ağacında (UIA / AX) özel bir pencere başlığı denetimidir.
+- **Üç Standart Düğme ve `Tab` Sırası:** Windows'ta sağ üstte (macOS'ta sol üstte) bulunan *Simge Durumuna Küçült*, *Ekranı Kapla* ve *Kapat* kontrolleri de ekran okuyucu tarafından düğme olarak duyurulsa da işletim sisteminin yönettiği özel denetimlerdir. Windows'ta bunların `Tab` döngüsüne girmemesinin iki nedeni vardır: Zaten yoğun olan klavye odak sırasını kalabalıklaştırmamak ve her uygulamada sabit kısayollara (`Windows+Yukarı Ok`, `Windows+D`, `Alt+F4`) sahip olmaları. macOS'ta VoiceOver imleci bu düğmeleri pencerenin en başında gösterir; Bora ise Windows ve NVDA nesne dolaşımında bu kontrollerin tıpkı bir numaratör (*spin button*) içindeki `+`/`-` düğmeleri gibi tek bir *"pencere başlık çubuğu"* kapsayıcısı altında gruplanmasının hiyerarşiyi çok daha berrak kılacağını savunur.
+- **Kapatma ve arka planda çalışma farkı:** Modern Windows uygulamalarının bir kısmı veri kaybını önlemek veya bildirim almayı sürdürmek için kapat düğmesine ya da `Alt+F4`'e basıldığında sonlanmak yerine yalnızca penceresini yok edip **sistem tepsisinde** çalışmaya devam eder. macOS'ta ise pencereyi kapatmak (`Command+W`) ile uygulamadan tamamen çıkmak (`Command+Q`) sistemin standart kuralıdır; bu ayrımı bilmek *"kapatmama rağmen uygulama neden hâlâ listede?"* karmaşasını ortadan kaldırır.
+
+### 4. Pencere Türleri ve Varsayılan Düğme (*Default Button*) Mantığı
+
+Ekran okuyucular bir pencere açıldığında türünü açıkça duyurur; ancak pek çok kullanıcı bu duyuruları dekoratif bir ön bilgi sayıp hızla `Tab` ile içeri atlar. Oysa pencere türünü tanımak, hangi tuşun ne yapacağını önceden bilmenin anahtarıdır:
+
+1. **Kalıcı Pencereler (*Ana Uygulama Pencereleri*):** Chrome, Dosya Gezgini, Reaper, Audacity, OBS veya PotPlayer gibi sürekli açık kalması beklenen pencerelerdir. Varsayılan bir iptal düğmeleri olmadığından `Esc` tuşuna basıldığında kapanmazlar.
+2. **Açılır Pencereler (*Pop-up / Odak Tuzaklı Pencereler*):** Çok adımlı bir işlem (örneğin kaydetme konumu veya indirme seçenekleri) için uygulamanın tüm odağını üzerine çeken (*focus trap*) pencerelerdir. Çoğu zaman yalnızca `Esc` ile geçiştirilemez ve içindeki işlemin tamamlanmasını gerektirir.
+3. **İletişim Kutuları (*Dialog Boxes* — macOS'ta Sistem Sorgu Kutuları):** Genellikle simge durumuna küçültme veya tam ekran düğmesi bulunmayan, kullanıcıdan onay ya da ayar seçimi bekleyen pencerelerdir. Ekran okuyucular bunları *"iletişim kutusu"* ibaresiyle (VoiceOver'da buna ek olarak ayırt edici bir ses efektiyle) bildirir.
+
+İletişim kutuları aynı zamanda klavye kısayollarına bağlı **varsayılan düğme (*default button*)** bilgisini taşır:
+
+- Geleneksel olarak `Enter` olumlu varsayılan düğmeyi (genellikle *Tamam*), `Esc` ise olumsuz seçeneği (*İptal* veya *Hayır*) tetikler. JAWS bu noktada `JAWS+E` kısayoluyla iletişim kutusunun varsayılan düğmesini kullanıcıya doğrudan bildirebilir (odaktaki denetimin kısayol harfini okuyan `JAWS+Shift+5` komutundan farklı olarak).
+- **Kritik ayrım:** Varsayılan düğme, odak bir metin alanında veya listedeyken `Enter` tuşuna basıldığında devreye girer — tıpkı bir web formunda metin kutusundayken `Enter`'ın `submit` düğmesini çalıştırması gibi. Ancak odak `Tab` ile *Sil* gibi başka bir düğmenin üzerine taşındıysa `Enter` artık pencerenin varsayılan *Tamam* düğmesini değil, üzerinde bulunulan *Sil* düğmesini etkinleştirir.
+
+### 5. Pencere Boyutlandırma, Çoklu Görünüm ve Pratik Kullanım Senaryoları
+
+Ekran okuyucu kullanıcıları için pencereyi ekranın köşelerine yerleştirmek veya boyutlandırmak, salt klavye odaklı bireysel kullanımda sınırlı bir işlev taşır; çünkü ekranda birden fazla pencere yan yana görünse dahi klavye girdisi için yine `Alt+Tab` ile ilgili pencereye odaklanmak gerekir. Üstelik Windows sistem menüsündeki *Taşı* ve *Boyut* seçenekleriyle yön tuşları kullanılarak yapılan manuel boyutlandırmada ekran okuyucu pencerenin kenara dayandığını, öğelerin gizlendiğini veya pencerenin ekran dışına taştığını bildirmez. Bora, OBS içinde sahne yerleşimlerini hassas biçimde kurgulayabildiğini hatırlatarak işletim sistemi düzeyindeki bu geri bildirim eksikliğini önemli bir boşluk olarak değerlendirir.
+
+Buna karşın pencere yerleşimi ve boyutlandırma bilgisinin somut fayda sağladığı iki önemli alan vardır:
+
+- **Gören kullanıcılarla birlikte çalışma:** Bir uygulama tam ekran yapıldığında (`Windows+Yukarı Ok`) alttaki görev çubuğunun ve saatin gizlendiğini, pencere çok küçük kaldığında ise gören çalışma arkadaşlarının içeriği takip etmekte zorlandığını bilmek ortak çalışmada sürtünmeyi azaltır. Windows 11'deki **Tutturma Düzenleri (*Snap Layouts*, `Windows+Z`)** veya `Windows+Yön Tuşları` ile ekranı güvenli sınırlar içinde bölmek (örneğin solda tarayıcı, sağda Not Defteri) hem sunumlarda hem de eşli çalışmalarda `Alt+Tab` karmaşasını önler.
+- **Dokunmatik ekranlı dizüstü bilgisayarlar ve tabletler:** Bora, `16:10` ekran oranlı dokunmatik dizüstü bilgisayarında NVDA'nın dokunmatik etkileşimiyle (veya Samsung tabletlerin bölünmüş ekran hareketleriyle) ekranı böldüğünde, sol yarıdaki YouTube'a dokunup kontrol ederken sağ yarıdaki Chrome veya Not Defteri üzerinde klavye akışını bozmadan çalışabildiğini aktarır. Mustafa ise iPadOS'ta eski *Split View* deneyiminin VoiceOver ile son derece sezgisel olduğunu, ancak macOS'a benzetilen yeni pencere düzeninde bu sezgisel yapının gerilediğini ve küresel ölçekte kör kullanıcıların pencere yönetimine talebi düşük olduğu için üreticilerin bu sorunları önceliklendirmediğini vurgular. Ayrıca hem Bora hem Mustafa, yan menünün (*side menu*) sağ veya sol tarafa alınabildiği esnek uygulama tasarımlarının ergonomi ve arayüz farkındalığı açısından büyük değer taşıdığını belirtir.
+
+### 6. Topluluk Kültürü, Açık SDK'lar ve Erişilebilir İstemci İhtiyacı
+
+Bölümün son kısmında konuşmacılar, erişilebilirlik tartışmalarını ve kullanıcı kültürünü besleyecek topluluk mimarisine değinir. YouTube yorumlarının asenkron yapısı nedeniyle izleyicilerle anlık etkileşim kurmanın zorlaştığını belirten Bora ve Mustafa; yeni uygulama geliştirirken arayüz kararlarını danışmak için yapılandırılmış forumların (örneğin *Kod Yazabilme* forumları), yayın üzerine hızlı fikir alışverişi içinse anlık mesajlaşma gruplarının (WhatsApp/Telegram) ayrı işlevler üstlendiğini vurgular.
+
+Bu bağlamda yazılımların açık **SDK** sunmasının erişilebilirlik açısından taşıdığı stratejik öneme dikkat çekilir:
+
+- Kapalı ekosistemli veya yalnızca web sürümünü Electron içine gömen uygulamalara (örneğin Windows'taki WhatsApp deneyimi) karşılık SDK sunan platformlar sayesinde *Unigram* gibi erişilebilir üçüncü parti istemciler ve topluluk içinden geliştiricilerin (Meriç'in *ZeroGram* ve *Zedit* projeleri gibi) rotor, açılır pencere ve tasarım dilini bilinçli biçimde işlediği nitelikli uygulamalar ortaya çıkabilmektedir.
+- Benzer biçimde görme engelli topluluğunun güçlü arşivcilik kültürüne rağmen film ve sesli betimleme paylaşımının hâlâ dağınık bağlantılarla veya reklam dolu sitelerle yürütülmesi eleştirilir. **Plex** veya **Jellyfin** gibi kendi sunucunuzda barındırılabilen medya servisleri için erişilebilir istemciler geliştirilmesi ve Bora'nın `kodyazabil.me` eğitim panellerinde kullandığı kare/zaman senkronlu HTML DOM duyuru tekniğinin belgesel ve betimlemeli içeriklere uyarlanması, bilgiye ve kültüre erişimde fırsat eşitliği açısından somut bir vizyon olarak öne çıkar.
+
+## Bölümden Kritik Notlar
+
+- **Pencere Hem Kapsayıcı Hem Denetimdir:** Pencere, içindeki bileşenlerin ekrandaki çizim sınırlarını belirleyen bir taşıyıcı olduğu kadar, başlık çubuğu ve yönetim düğmeleriyle erişilebilirlik ağacında özel rollere sahip bir denetimdir.
+- **Odak Yönetimi Girdinin Kapısıdır:** Bir pencerenin boyutu veya konumu ekran okuyucu açısından ikincil olsa da klavye komutlarının ilgili uygulamaya ulaşması için o pencerenin sistem odağını (*focus*) alması şarttır.
+- **Masaüstü Bölge Yalıtımı:** Windows'ta `Tab` tuşunun masaüstünden görev çubuğuna taşması hiyerarşi hissini zayıflatırken, Linux masaüstü ortamlarındaki `Ctrl+Alt+Tab` panel ayrımı ekran bölgelerini keskin sınırlarla ayırır.
+- **Sistem Menüsü Alternatifi (`Alt+Shift+Boşluk`):** Güncel yapay zekâ araçlarının `Alt+Boşluk` kısayolunu devralması nedeniyle Windows pencere sistem menüsüne ulaşmak için `Alt+Shift+Boşluk` kısayolu pratik bir çözümdür.
+- **Pencere Türünü Dinlemek Hız Kazandırır:** Kalıcı pencere, açılır pencere ve iletişim kutusu duyurularını ayırt etmek; `Esc` ile çıkılıp çıkılamayacağını ve `Enter` tuşunun varsayılan düğmeyi mi yoksa odaktaki düğmeyi mi tetikleyeceğini öngörmeyi sağlar.
+- **Güvenli Pencere Yerleşimi (`Windows+Z`):** Manuel boyutlandırma ekran okuyuculara sınır geri bildirimi vermediğinden, görenlerle ortak çalışırken veya dokunmatik ekranda bölünmüş düzen kurarken `Windows+Yön Tuşları` ve `Windows+Z` tutturma düzenleri en güvenilir yöntemdir.
+- **Kapatma ve Sistem Tepsisi Ayrımı:** Bir pencereyi kapatmak (`Alt+F4` veya macOS'ta `Command+W`) her zaman uygulamayı sonlandırmaz; sistem tepsisinde çalışma veya macOS'ta `Command+Q` farkı pencere kültürünün temel bir parçasıdır.
+- **Açık SDK ve Topluluk Üretimi:** Erişilebilirliği zayıf servislerde açık SDK desteği, topluluğun kendi yüksek erişilebilirlikli istemcilerini (mesajlaşma, medya sunucusu veya eğitim araçları) geliştirebilmesinin önünü açar.
+
+## Sonuç
+
+*İnceleme İmleci*'nin bu yedinci bölümü, pencere gibi son derece tanıdık görünen bir arayüz yapı taşının dahi doğru kavrandığında klavye verimliliğini, hata ayıklama becerisini ve gören kullanıcılarla çalışma uyumunu ne ölçüde dönüştürdüğünü ortaya koyuyor. Önceki bölümde kök kapsayıcı olarak incelenen masaüstünün ardından pencere katmanının da tamamlanmasıyla, bir sonraki bölümde ele alınacak **menü çubuğu, araç çubuğu, durum çubuğu, panel, grup ve sekme** bileşenleri için eksiksiz bir mimari zemin hazırlanmış oluyor.
+
+Bir sonraki bölüme geçmeden önce bu bölümdeki kavramları kendi bilgisayarınızda pratiğe dökebilirsiniz: Etkin bir pencerede `Alt+Shift+Boşluk` ile sistem menüsünü açıp pencere kontrollerini inceleyebilir, bir iletişim kutusunda odak metin alanındayken ve bir düğme üzerindeyken `Enter` davranışının farkını gözlemleyebilir (JAWS kullanıyorsanız `JAWS+E` ile varsayılan düğmeyi sorgulayabilir) ve `Windows+Z` ile Windows'un tutturma düzenlerinin ekran okuyucunuzda nasıl duyurulduğunu deneyimleyebilirsiniz.

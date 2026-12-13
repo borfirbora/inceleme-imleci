@@ -1,0 +1,9023 @@
+1
+00:00:10,450 --> 00:00:17,270
+Geçmiş olsun canım. Yani ben kanal takipçiler adını da şey yapayım söyleyeyim. Bunu da yorumlara yazın. Hayır arkadaşlar yani.
+
+2
+00:00:17,530 --> 00:00:19,050
+Şu adama bir geçmiş olsun diye.
+
+3
+00:00:20,190 --> 00:00:22,230
+Geçmiş olsun Bora Karem diye.
+
+4
+00:00:22,850 --> 00:00:25,450
+Arkadaşlar o kadar özledik ki bu programı çekmeyi.
+
+5
+00:00:25,510 --> 00:00:26,010
+Evet bayağı.
+
+6
+00:00:26,010 --> 00:00:31,550
+İnanın yani sonunda şu mikrofonun şu video nincanın başına oturabildiğimize inanamıyorum arkadaşlar.
+
+7
+00:00:31,550 --> 00:00:37,290
+Evet yani böyle bir çocuksu bir şeyle girdik. Yani hala neşeli açılış.
+
+8
+00:00:37,290 --> 00:00:40,830
+Bu arada daha en başından bir müjdeyi verelim abi.
+
+9
+00:00:41,750 --> 00:00:43,650
+Biz de sipariş uygulaması yazdık.
+
+10
+00:00:47,400 --> 00:00:48,620
+Detayları vereyim mi?
+
+11
+00:00:48,780 --> 00:00:53,600
+Ver ver ver. Çünkü ayrı daha da detayı yayının ortasına doğru şey yaparız zaten.
+
+12
+00:00:53,840 --> 00:00:56,140
+Ama siz ver ya pizza sipariş uygulaması.
+
+13
+00:00:56,480 --> 00:00:58,980
+Deminden beri kurcukluyor arkadaş uygulamayı da.
+
+14
+00:00:58,980 --> 00:01:02,040
+Şu anda oynuyorum oğlum. Ne var içinde kardeşim yani?
+
+15
+00:01:03,360 --> 00:01:07,320
+Yapay zeka uygulamalarıyla nesle çalışırken bu iş çok sınırsız bir şey yapmıyor.
+
+16
+00:01:07,320 --> 00:01:09,620
+Pratik olarak. Çünkü sen yapay zeka her şeyi sorabiliyorsun.
+
+17
+00:01:09,620 --> 00:01:11,220
+Ucu bucağı yok her şeyi sorabiliyorsun.
+
+18
+00:01:11,220 --> 00:01:12,480
+Her şeyi sorabiliyorsun değil mi?
+
+19
+00:01:12,680 --> 00:01:19,900
+Şimdi normalde peki o işte Cem'in, Cemine olsun, ChetGPT olsun, Cloud olsun.
+
+20
+00:01:20,080 --> 00:01:26,560
+Bu sonsuzluğu yani bu sonsuz soru ve sonsuz durum, sonsuz arayüz etkileşimini nasıl sınırlıyorlar?
+
+21
+00:01:26,560 --> 00:01:32,180
+Kendi bilgisayarındaki testlerle gerçek hayattaki testler bile zamanını alması gerekiyor.
+
+22
+00:01:32,260 --> 00:01:36,240
+Yapay zeka şu anda kodlamayı aslında maliyet olarak düşürdü.
+
+23
+00:01:36,300 --> 00:01:37,620
+Kodlama maliyetini düşürdü.
+
+24
+00:01:37,640 --> 00:01:39,700
+Test maliyeti duruyor orada. Ürün yönetimi duruyor.
+
+25
+00:01:39,720 --> 00:01:41,720
+Test maliyeti duruyor. Ürün yönetimi duruyor.
+
+26
+00:01:41,900 --> 00:01:42,960
+Problem tanımı abi.
+
+27
+00:01:43,160 --> 00:01:46,880
+Yapay zeka destekli görme engeller için bu uygulama geliştir demek başka bir şey.
+
+28
+00:01:46,880 --> 00:01:59,740
+Sınırları belli, problemin tanımı net yapılmış, edge case'ler yani uç noktaları belirlenmiş, nerelerde nasıl davranacak, kesinleştirilmiş, her adıma dokümente edilmiş bir uygulamanın tadı başka.
+
+29
+00:01:59,920 --> 00:02:05,700
+Şimdi kod özelmenin her güncellemesinde benim ömürümden ömür gidiyor AI olmasına rağmen.
+
+30
+00:02:06,020 --> 00:02:08,580
+İşte çıkarcı sıvazlama derken bunu kastediyorum.
+
+31
+00:02:08,680 --> 00:02:11,060
+Çünkü benim de çıkarıma ya senin sırtını sıvazlayacağım.
+
+32
+00:02:11,060 --> 00:02:13,000
+Sen benim problemlerimi çözeceksin.
+
+33
+00:02:13,140 --> 00:02:14,140
+Aferin sana Mustafa.
+
+34
+00:02:14,400 --> 00:02:15,540
+Canım Mustafa'm.
+
+35
+00:02:15,640 --> 00:02:16,460
+Canım Mustafa'm.
+
+36
+00:02:16,460 --> 00:02:18,100
+Sen çöz benim problemimi.
+
+37
+00:02:18,280 --> 00:02:19,000
+Helal olsun sana.
+
+38
+00:02:19,100 --> 00:02:19,620
+Yürü be Mustafa.
+
+39
+00:02:19,780 --> 00:02:20,760
+Kim tutar seni paşam.
+
+40
+00:02:24,350 --> 00:02:26,110
+Merhabalar değerli baba.
+
+41
+00:02:26,170 --> 00:02:27,430
+Bir dakika bırak ben konuşacağım ya.
+
+42
+00:02:27,790 --> 00:02:28,130
+Sus be.
+
+43
+00:02:28,330 --> 00:02:29,010
+Bir dakika ya.
+
+44
+00:02:29,310 --> 00:02:30,270
+Ben başlıyorum buraya.
+
+45
+00:02:30,470 --> 00:02:31,290
+Hayırdır sen yine?
+
+46
+00:02:31,410 --> 00:02:33,650
+Hayırdır o kadar süre çekemedin diye özledin mi?
+
+47
+00:02:33,850 --> 00:02:34,170
+Ne oldu?
+
+48
+00:02:34,250 --> 00:02:34,950
+Bu nedir ya?
+
+49
+00:02:35,070 --> 00:02:36,710
+Abi iki hafta geçmiş yani.
+
+50
+00:02:37,050 --> 00:02:39,990
+Şurada şu hırs şeyi yapalım ya şu mikrofonu görmüşüm.
+
+51
+00:02:40,070 --> 00:02:41,630
+Yani ne olur atsam şu yayını böyle.
+
+52
+00:02:41,630 --> 00:02:42,370
+Gaza mı geldi?
+
+53
+00:02:42,470 --> 00:02:43,530
+Annem sen hayırdır ya?
+
+54
+00:02:43,530 --> 00:02:44,630
+Zaten hastayım bak benim.
+
+55
+00:02:44,630 --> 00:02:47,350
+Nedir atsam şu yayını nedir yani ne olur yani?
+
+56
+00:02:47,430 --> 00:02:47,910
+Aç lan.
+
+57
+00:02:47,910 --> 00:02:49,490
+Hadi belki umurumuz olursun.
+
+58
+00:02:49,610 --> 00:02:50,190
+Açalım hadi aç.
+
+59
+00:02:50,190 --> 00:02:50,450
+Açıyorum.
+
+60
+00:02:50,590 --> 00:02:51,490
+Açıyorum.
+
+61
+00:02:51,950 --> 00:02:54,850
+Merhabalar değerli baba programlar kanalı takipçileri.
+
+62
+00:02:54,990 --> 00:02:59,690
+İnceleme imlecinin 10. yayınıyla sizlerle yine birlikteyiz.
+
+63
+00:02:59,770 --> 00:03:00,330
+2 hafta geç.
+
+64
+00:03:00,330 --> 00:03:01,330
+2'ye el dolduruyoruz bugün abi.
+
+65
+00:03:01,330 --> 00:03:02,230
+2'ye el dolduruyoruz.
+
+66
+00:03:02,490 --> 00:03:03,990
+2 hafta geç kaldık falan.
+
+67
+00:03:04,830 --> 00:03:06,670
+2 hafta değil de 1,5 hafta diyelim biz ona.
+
+68
+00:03:06,670 --> 00:03:07,150
+1,5 hafta ha.
+
+69
+00:03:07,270 --> 00:03:07,470
+Evet.
+
+70
+00:03:07,590 --> 00:03:11,290
+Tam 2 hafta sayılmaz ama çok fena bir hastalık geçirdim arkadaşlar.
+
+71
+00:03:11,510 --> 00:03:16,550
+Evet arkadaşımızın ne ve ne harflerini telaffuzundan da anlaşılacağı üzere.
+
+72
+00:03:16,670 --> 00:03:18,030
+Tipim kaydı yani yapacak bir şey yok.
+
+73
+00:03:18,150 --> 00:03:20,630
+Ama siz eğlenceyi kaçırdınız tabii bu böyle değil.
+
+74
+00:03:21,090 --> 00:03:21,690
+Kötüydü bu.
+
+75
+00:03:21,690 --> 00:03:22,610
+Dün daha kötüydü.
+
+76
+00:03:23,530 --> 00:03:24,950
+Merhaba abi ya.
+
+77
+00:03:25,730 --> 00:03:28,710
+Yani o değiştirdiğim sesim kendi kendine öyleydi.
+
+78
+00:03:28,790 --> 00:03:30,530
+Hele Mustafa abi sen geçen hafta görmedin.
+
+79
+00:03:31,150 --> 00:03:33,930
+Geçen hafta mesela perşembe cuma günü falan.
+
+80
+00:03:34,090 --> 00:03:35,670
+Baya doğal olarak böyle konuşuyor.
+
+81
+00:03:35,790 --> 00:03:36,170
+Merhaba.
+
+82
+00:03:36,550 --> 00:03:38,350
+Böyle öyle kaldı sesim yani.
+
+83
+00:03:38,430 --> 00:03:39,430
+İnanılmaz kötüydüm.
+
+84
+00:03:39,550 --> 00:03:41,150
+38 derece ateşi geçti.
+
+85
+00:03:41,370 --> 00:03:42,850
+Baya böyle şeyi gördüm yani.
+
+86
+00:03:43,070 --> 00:03:43,990
+Geçmiş olsun canım.
+
+87
+00:03:44,130 --> 00:03:46,670
+Ben kanal takipçileri adını da şey yapayım söyleyeyim.
+
+88
+00:03:46,870 --> 00:03:48,730
+Bunu da yorumlara yazın.
+
+89
+00:03:48,790 --> 00:03:49,630
+Hayır arkadaşlar yani.
+
+90
+00:03:49,930 --> 00:03:51,410
+Şu adama bir geçmiş olsun diye.
+
+91
+00:03:51,690 --> 00:03:54,590
+Geçmiş olsun Barak Hanım diye.
+
+92
+00:03:55,370 --> 00:03:57,810
+Arkadaşlar o kadar özledik ki bu programı çekmeyi.
+
+93
+00:03:57,870 --> 00:03:58,390
+Evet baya...
+
+94
+00:03:58,390 --> 00:04:03,930
+İnanın yani sonunda şu mikrofonu şu video nincanın başına oturabildiğimize inanamıyorum arkadaşlar.
+
+95
+00:04:03,930 --> 00:04:07,290
+Evet yani öyle bir çocuksu bir şeyle girdik.
+
+96
+00:04:07,530 --> 00:04:09,650
+Hala neşeli açılış.
+
+97
+00:04:10,030 --> 00:04:13,250
+Bu arada daha en başından bir müjdeyi verelim abi.
+
+98
+00:04:14,150 --> 00:04:16,050
+Biz de sipariş uygulaması yazdık.
+
+99
+00:04:19,880 --> 00:04:21,020
+Detayları vereyim mi?
+
+100
+00:04:21,160 --> 00:04:22,280
+Ver ver ver.
+
+101
+00:04:22,280 --> 00:04:26,000
+Çünkü ayrı daha da detayı yayının ortasına doğru şey yaparız zaten.
+
+102
+00:04:26,240 --> 00:04:28,560
+Ama sizler ya pizza sipariş uygulamasın.
+
+103
+00:04:28,880 --> 00:04:28,980
+Ne var içinde?
+
+104
+00:04:28,980 --> 00:04:31,400
+Deminden beri kurcukluyor arkadaş uygulamayı da.
+
+105
+00:04:31,400 --> 00:04:32,460
+Evet şu anda oynuyorum.
+
+106
+00:04:32,840 --> 00:04:34,420
+Ne var içinde kardeşim ya?
+
+107
+00:04:34,420 --> 00:04:37,500
+Bu yayında da ben öksüreceğim bu arada.
+
+108
+00:04:37,700 --> 00:04:39,000
+Geçen yayınlarda sen öksürüyordun.
+
+109
+00:04:39,140 --> 00:04:40,360
+Bu yayında da ben öksüreceğim.
+
+110
+00:04:41,180 --> 00:04:42,380
+Hep sen hep sen nereye kadar?
+
+111
+00:04:42,500 --> 00:04:43,280
+Ben öksürüyorum bu arada.
+
+112
+00:04:43,380 --> 00:04:45,140
+Ben 2-3 hafta öyle gezdim zaten şey.
+
+113
+00:04:45,200 --> 00:04:45,640
+Evet evet.
+
+114
+00:04:46,080 --> 00:04:46,760
+Ya da kaç?
+
+115
+00:04:46,920 --> 00:04:50,180
+5. 6. ve 7. yayınlarımızda köhür köhür gezdim Mustafa abi.
+
+116
+00:04:50,180 --> 00:04:50,740
+Evet abi.
+
+117
+00:04:51,960 --> 00:04:55,280
+Şimdi ben şöyle bir fikir gelmişti benim aklıma.
+
+118
+00:04:55,500 --> 00:05:06,020
+Dedim ki şimdi biz komponentleri anlatacağız ama bu komponentlere erişilebilir komponentlerle ve erişilebilirlik azaldığında ne olduğu ile alakalı bir uygulamamız olması lazım.
+
+119
+00:05:06,020 --> 00:05:07,300
+İmulasyonumuz olması lazım.
+
+120
+00:05:07,400 --> 00:05:20,200
+Evet bir kurcalayabileceğimiz ne bileyim komponentleri tanıyabileceğimiz ve hani ilk bir bilgisayar kullanmasını bilen ya da komponentleri tanımak isteyen bir köre nasıl bir materyal sağlayabiliriz diye düşünürken
+
+121
+00:05:20,200 --> 00:05:22,240
+niye bilmiyorum oburluğumdan mıdır?
+
+122
+00:05:22,300 --> 00:05:23,980
+Halbuki hiç öyle bir talebim de olmadı.
+
+123
+00:05:24,120 --> 00:05:27,900
+Hiç böyle ne bileyim bir pizza mı yesem acaba falan diye bir derdim de olmadı hiç.
+
+124
+00:05:28,480 --> 00:05:32,440
+Dedim ki bir pizza sipariş uygulaması mı acaba simüle etsek?
+
+125
+00:05:32,440 --> 00:05:35,880
+Yani sonuçta uygulamanın tek amacı pizza sipariş.
+
+126
+00:05:36,140 --> 00:05:38,020
+Başka bir şey yok uygulamada.
+
+127
+00:05:38,120 --> 00:05:40,560
+Hani ne bileyim restoranlar şunlar bunlar görmüyorsun.
+
+128
+00:05:40,740 --> 00:05:42,360
+Veya masa üstünden çalıştırıyorsun.
+
+129
+00:05:42,880 --> 00:05:50,140
+Sekmelerle, panellerle, gruplarla, seçim düğmelerle, düğmelerle ne bileyim içerik menülerle, menü çubuğuyla, durum çubuğuyla
+
+130
+00:05:50,140 --> 00:05:56,360
+bayağı kapsamlı bizim konuşacağımız bütün bileşenleri içeren bir pizza sipariş application'ı yaptık.
+
+131
+00:05:56,440 --> 00:05:57,780
+Masa üst uygulaması yaptım.
+
+132
+00:05:58,220 --> 00:06:00,060
+Yapay zekayla bunu çok tartıştık.
+
+133
+00:06:00,060 --> 00:06:09,720
+Şöyle tartıştık yani ben bunun planlamasını oluştururken bütün komponentlerin özellikle erişilebilirlik implementasyonunu tam olarak sağlamasına çalıştım.
+
+134
+00:06:09,840 --> 00:06:11,220
+Sağolsun bir kere de yaptı.
+
+135
+00:06:11,860 --> 00:06:14,440
+Antigravity CLI ile çalıştım bunun üzerinde.
+
+136
+00:06:14,760 --> 00:06:16,640
+Planlama modunda bayağı mesaj yazdık.
+
+137
+00:06:16,720 --> 00:06:25,220
+Zaten uygulamayı yazması 2-2,5 dakika sürdü ama hani uygulama hakkında mimari tartışması belki bir yarım saat 40 dakika sürmüştür Mustafa abi öyle söyleyeyim sana.
+
+138
+00:06:25,220 --> 00:06:32,760
+Planlama implementation dosyasını mesela sana bir ara atayım onu bir incele bak nelere karar vermiş.
+
+139
+00:06:32,880 --> 00:06:36,020
+Hani çok geniş bir implementasyon dosyası hazırladı.
+
+140
+00:06:36,220 --> 00:06:40,900
+Şimdi bu uygulamada menü çubuklarından tut abi durum çubuğuna kadar her şey var.
+
+141
+00:06:41,000 --> 00:06:46,220
+Menü çubuğunda sipariş fişini kaydetme, sipariş fişi yükleme bayağı böyle kapsamlı şeyler yaptı.
+
+142
+00:06:46,220 --> 00:06:49,200
+İçerik menüleri ekledi bazı komponentlere.
+
+143
+00:06:49,320 --> 00:06:53,340
+Mesela ağaç görünümünde menünün restoranın diğer öğelerini görüyorsunuz.
+
+144
+00:06:53,380 --> 00:06:55,300
+İşte içecekleri falan var mesela.
+
+145
+00:06:55,920 --> 00:07:00,320
+O üstünde içerik menüsü yaptığın zaman onu sepete ekleyebilme özelliği falan var.
+
+146
+00:07:00,420 --> 00:07:04,200
+Bayağı kapsamlı böyle son derece simülatif bir şey geliştirdi.
+
+147
+00:07:04,460 --> 00:07:10,380
+Biz de bu uygulama üzerinden sizlerle beraber aslında komponentleri inceleyeceğiz.
+
+148
+00:07:10,600 --> 00:07:12,060
+Ben de burada uygulamayı çalıştıracağım.
+
+149
+00:07:12,060 --> 00:07:13,920
+Mustafa da bu uygulamayı çalıştıracak.
+
+150
+00:07:14,160 --> 00:07:16,600
+Ama sizden ricamız videoyu durdurun.
+
+151
+00:07:16,740 --> 00:07:22,340
+Açıklama kısmından bağlandıya tıkılarak ya da kodozme.me'ye gidip orada projeler kısmında
+
+152
+00:07:22,340 --> 00:07:26,680
+en üstte zaten bu pizza sipariş uygulamasının kendi sayfası var.
+
+153
+00:07:26,760 --> 00:07:27,920
+Ana sayfada da görürsünüz.
+
+154
+00:07:28,040 --> 00:07:32,880
+Kodozme.me'ye gittiğinizde orada ana sayfada da başlık seviyesi ikili projeler sayfasında
+
+155
+00:07:32,880 --> 00:07:33,880
+en üstte gözüküyor.
+
+156
+00:07:34,300 --> 00:07:37,980
+Oradan onu indirip sizin de bu videoyu aslında izlerken
+
+157
+00:07:37,980 --> 00:07:42,080
+bir yandan da bizimle beraber bu komponentleri test ederken
+
+158
+00:07:42,080 --> 00:07:43,880
+bizimle birlikte ilerleyebilirsiniz.
+
+159
+00:07:44,040 --> 00:07:46,100
+Çünkü biz Mustafa abiyle o şekilde ilerleyeceğiz.
+
+160
+00:07:46,260 --> 00:07:47,140
+Mustafa abi de açacak.
+
+161
+00:07:47,200 --> 00:07:47,880
+Ben de açacağım.
+
+162
+00:07:48,340 --> 00:07:49,240
+Siz de açın.
+
+163
+00:07:49,320 --> 00:07:52,100
+Hani biz burada konuşa konuşa komponentleri bir tanıyalım.
+
+164
+00:07:52,200 --> 00:07:55,160
+Hem pencere yapısını güzel oturttu burada.
+
+165
+00:07:55,440 --> 00:07:56,660
+Sekmeli bir yapımız var.
+
+166
+00:07:56,760 --> 00:07:59,140
+5 tane sekmeli bir ekran bizi karşılıyor.
+
+167
+00:07:59,940 --> 00:08:01,880
+Sekmelerde gruplar var.
+
+168
+00:08:02,200 --> 00:08:03,980
+Özellikle ekran okuyucuyla bunlara odaklanabileceğimiz.
+
+169
+00:08:04,880 --> 00:08:06,060
+Labellar çok başarılı.
+
+170
+00:08:06,060 --> 00:08:10,060
+Şu anda herhangi bir erişe alabilirlik problemi yok abi bu oluşturduğum uygulamanın.
+
+171
+00:08:10,680 --> 00:08:14,420
+Yazışması baya uzun sürdü ama ortaya çok güzel bir ürün çıktı.
+
+172
+00:08:14,820 --> 00:08:16,360
+Buradan da şunu söyleyeyim abi.
+
+173
+00:08:16,580 --> 00:08:20,260
+Kodlamayı biliyorsan mesela Python programlama dilini biliyorsan
+
+174
+00:08:20,260 --> 00:08:23,440
+gerçekten yapay zekaya derdini çok güzel anlatabiliyorsun.
+
+175
+00:08:23,640 --> 00:08:25,460
+Yani şimdi diyorlar işte kodlama bitti.
+
+176
+00:08:25,660 --> 00:08:28,860
+İşte artık işte ne bileyim ürün yöneticiliği devri başladı.
+
+177
+00:08:28,980 --> 00:08:30,720
+Evet buna kesinlikle katılıyorum.
+
+178
+00:08:30,840 --> 00:08:32,200
+Ama ilk kısmına katılıyorum.
+
+179
+00:08:32,360 --> 00:08:33,280
+Kodlama bitmedi.
+
+180
+00:08:33,280 --> 00:08:36,140
+Sadece kodlamanın angaryası biti artık.
+
+181
+00:08:36,300 --> 00:08:41,200
+Kodlamayı bilen derdini teknik olarak çok daha güzel anlatabiliyor kodlamayı bilmeyenden.
+
+182
+00:08:41,380 --> 00:08:43,260
+Bu da işleri inanılmaz hızlandırıyor.
+
+183
+00:08:43,480 --> 00:08:46,960
+Bunlar da ilerleyen bölümlerde farklı bölümlerde konuşuruz.
+
+184
+00:08:47,000 --> 00:08:48,080
+Bir şey ekleyelim.
+
+185
+00:08:48,080 --> 00:08:55,100
+Yani biz şu iki yayınlarda falan mesela Cazus'taki o eski eğitçiye pederacı var ya onu konuşmuştu.
+
+186
+00:08:55,160 --> 00:08:57,260
+Mesela niye onu öyle yarım bıraktılar diye.
+
+187
+00:08:57,340 --> 00:08:58,660
+Bir pedagoji de önemli o.
+
+188
+00:08:58,780 --> 00:09:00,060
+Bir eğitim yayınında bulunmuştu.
+
+189
+00:09:00,060 --> 00:09:03,080
+Evet örnek diyaloglar falan vardı orada onu konuşmuştu hatırlıyorum.
+
+190
+00:09:03,160 --> 00:09:05,740
+Bunu eğitim yayınında bu mevzuya değineceğiz diye mesela.
+
+191
+00:09:06,120 --> 00:09:08,940
+Yani aslında çok bağlantılı gidiyoruz diye düşünüyorum.
+
+192
+00:09:08,940 --> 00:09:14,700
+O yayında mesela bu uygulamayı da yani eğer bir daha da böyle şey yapma düşündüğüce.
+
+193
+00:09:14,700 --> 00:09:17,500
+Ya benim aklımda farklı fikirler var Mustafa abi.
+
+194
+00:09:17,640 --> 00:09:20,320
+Mesela böyle örnek web sayfaları var.
+
+195
+00:09:20,560 --> 00:09:23,000
+Yani örnek web sayfaları yapmayı düşünüyorum ben.
+
+196
+00:09:23,000 --> 00:09:31,880
+Bazı konularda bize yardımcı olması için özellikle bu leverage'ın kısımlarının ne anlama geldiğini kavrayabilmek için bu önemli.
+
+197
+00:09:32,000 --> 00:09:33,240
+Buna benzer şeyler yapacağım.
+
+198
+00:09:33,340 --> 00:09:35,220
+Mesela bu uygulamada şey var o çok güzel.
+
+199
+00:09:35,340 --> 00:09:41,920
+Hangi komponentin üzerine gelirsen nevdashiv ant ile durum çubuğunu okuduğun zaman o komponentle ilgili bilgi oraya düşüyor otomatik falan.
+
+200
+00:09:42,040 --> 00:09:43,940
+Senin fokusuna göre falan değişiyor.
+
+201
+00:09:44,200 --> 00:09:47,440
+Hani bu tamamen güzel bir simülasyon uygulaması oldu.
+
+202
+00:09:47,520 --> 00:09:50,280
+Bunun üzerinden birkaç hafta gideceğiz gibi gözüküyor Mustafa abi.
+
+203
+00:09:50,280 --> 00:09:55,600
+Gideceğiz gideceğiz çünkü yani biz şimdi yaklaşık 9 yayın oldu 10. yayındayız.
+
+204
+00:09:56,020 --> 00:10:01,380
+Yani daha önce masaüstünün pencereleri konuştuk ama yani ara yüz farkındalığı, ara yüz farkındalığı, ara yüz farkındalığı.
+
+205
+00:10:01,520 --> 00:10:06,760
+Bu öğelerin tek başına bir yani bağımsız olarak anlamları ne diye de konuşmak lazım.
+
+206
+00:10:06,960 --> 00:10:18,220
+Yani evet 40 tane 50 tane öğeyi tek tek detaylı belki tartışırmayabiliriz ama genel olarak işte seçim öğeleri, tetiklemeler, işte hiyerarşi deklere eden öğeler.
+
+207
+00:10:18,220 --> 00:10:23,820
+Yani bunları belli sınıflar altında konuşabileceğiz ve gerçekten ara yüz farkındalığının gerçek bir şey.
+
+208
+00:10:23,820 --> 00:10:27,680
+Somut bir kazanım olduğunu göstermiş olacağız diye düşünüyorum.
+
+209
+00:10:28,220 --> 00:10:29,140
+Şu pizza.
+
+210
+00:10:29,320 --> 00:10:30,060
+Evet geldik.
+
+211
+00:10:30,160 --> 00:10:32,040
+Sen arkada hala sipariş vermeye mi çalışıyorsun?
+
+212
+00:10:32,180 --> 00:10:32,480
+Bir dur ya.
+
+213
+00:10:32,480 --> 00:10:33,560
+Hayır o sekme.
+
+214
+00:10:33,660 --> 00:10:35,340
+Karnın mı acıktı ne ya Allah Allah.
+
+215
+00:10:35,900 --> 00:10:38,180
+Pizza siparişi.
+
+216
+00:10:38,260 --> 00:10:39,140
+Niye pizza bu ara?
+
+217
+00:10:39,240 --> 00:10:40,820
+Niye şey başka bir şey değil?
+
+218
+00:10:40,860 --> 00:10:41,800
+Ne bileyim şey mi?
+
+219
+00:10:42,560 --> 00:10:43,420
+Ne onun adı?
+
+220
+00:10:43,760 --> 00:10:45,400
+Balık restoranı falan mı yapaydım?
+
+221
+00:10:45,500 --> 00:10:45,840
+Ne yapaydım?
+
+222
+00:10:45,840 --> 00:10:47,580
+Abi niye pizza biliyor musun?
+
+223
+00:10:47,820 --> 00:10:51,300
+Bence içkisi olarak hani şu an düşündüm niye pizza diye.
+
+224
+00:10:51,560 --> 00:10:54,660
+Basit ama çok fazla özelleştirilmesi var.
+
+225
+00:10:54,760 --> 00:10:56,920
+Bu da çok fazla komponent demek.
+
+226
+00:10:57,160 --> 00:10:59,880
+Döner sipariş edince bir tek döner sipariş edin.
+
+227
+00:10:59,960 --> 00:11:01,800
+Pizza deyince bunu koy bunu çıkar.
+
+228
+00:11:01,980 --> 00:11:02,520
+İnceleme.
+
+229
+00:11:02,520 --> 00:11:03,460
+Peyniri koyma.
+
+230
+00:11:03,540 --> 00:11:05,400
+Yok şunu ince dilim şey mi olsun?
+
+231
+00:11:05,600 --> 00:11:07,020
+İşte inci hamur mu olsun?
+
+232
+00:11:07,220 --> 00:11:09,340
+Kenarları sarımsak dolgulu mu olsun?
+
+233
+00:11:09,620 --> 00:11:11,860
+Yok mısır olsun mu ne bileyim?
+
+234
+00:11:12,000 --> 00:11:13,040
+Ketçap aksın mı?
+
+235
+00:11:13,120 --> 00:11:14,200
+Mayonez dönsün mü?
+
+236
+00:11:14,300 --> 00:11:16,580
+Böyle hani ıvır zıvır bir sürü şey var.
+
+237
+00:11:16,680 --> 00:11:17,840
+Bol incelemos.
+
+238
+00:11:18,140 --> 00:11:19,420
+Aa imleços.
+
+239
+00:11:19,660 --> 00:11:19,800
+Evet.
+
+240
+00:11:20,560 --> 00:11:21,640
+Tabii imleços pizza.
+
+241
+00:11:21,800 --> 00:11:22,740
+İmleçınız siz de.
+
+242
+00:11:23,060 --> 00:11:23,320
+Peki.
+
+243
+00:11:23,680 --> 00:11:24,380
+İmleços pizza.
+
+244
+00:11:24,420 --> 00:11:24,680
+Şimdi.
+
+245
+00:11:25,140 --> 00:11:26,820
+Bizi de valla taş atacaklar.
+
+246
+00:11:26,920 --> 00:11:27,600
+Hala programa.
+
+247
+00:11:27,720 --> 00:11:28,920
+Başlayın artık falan diye.
+
+248
+00:11:28,920 --> 00:11:29,920
+Evet artık başlıyoruz.
+
+249
+00:11:30,020 --> 00:11:32,360
+Birkaç şey söyleyeyim onu unutuyorum unutmadan.
+
+250
+00:11:32,520 --> 00:11:36,760
+Geçen yayında Armoni ve Virginia'da için söz vermiştik.
+
+251
+00:11:37,360 --> 00:11:40,380
+Bora gibi benim de fazla bir yoğunluğum oldu.
+
+252
+00:11:40,460 --> 00:11:42,600
+Armoni'yi henüz kuramadım ama kuracağız elbet.
+
+253
+00:11:42,700 --> 00:11:44,080
+Yani onu yapacağız bir yayında.
+
+254
+00:11:44,160 --> 00:11:45,880
+Ama Virginia'da biraz oynadık.
+
+255
+00:11:46,180 --> 00:11:48,100
+Onu kısa bir şey yapalım Bora.
+
+256
+00:11:48,200 --> 00:11:49,320
+Ondan sonra şeye geçelim.
+
+257
+00:11:49,380 --> 00:11:49,560
+Evet.
+
+258
+00:11:49,660 --> 00:11:50,920
+Programa başlamadan Virginia'dayı.
+
+259
+00:11:51,020 --> 00:11:52,160
+Bu arada özet geçeyim ben.
+
+260
+00:11:52,240 --> 00:11:55,200
+Arkadaşlar ben bundan 1-2-3 hafta kadar önce.
+
+261
+00:11:55,400 --> 00:11:56,940
+Daha doğrusu 1 ay olmuştur herhalde değil mi?
+
+262
+00:11:56,940 --> 00:12:00,580
+Yani 1 ay kadar önce programlarbabayetgm.com
+
+263
+00:12:00,580 --> 00:12:02,860
+ama bu baba programlar kanalının e-posta adresine
+
+264
+00:12:02,860 --> 00:12:05,660
+bu uygulamanın geliştiricisinden bir e-posta aldım.
+
+265
+00:12:06,300 --> 00:12:08,820
+Videolarımızı takip ettiğini falan yazmış.
+
+266
+00:12:09,160 --> 00:12:13,080
+İşte arayüz farkındalığından şundan bundan bahsettiğimizden falan bahsetmiş.
+
+267
+00:12:13,080 --> 00:12:16,120
+Kendi geliştirdiği uygulamasından bahsetmiş.
+
+268
+00:12:16,240 --> 00:12:17,880
+İşte web sayfasını falan vermiş.
+
+269
+00:12:18,020 --> 00:12:20,320
+Play Store, App Store linklerini falan paylaşmış.
+
+270
+00:12:20,400 --> 00:12:21,740
+Ben onu normalde kaybettim.
+
+271
+00:12:21,820 --> 00:12:22,180
+Kaybettim.
+
+272
+00:12:22,220 --> 00:12:23,920
+Aslında burada okuyacaktım ben onu ama.
+
+273
+00:12:24,120 --> 00:12:24,580
+Kaybettim.
+
+274
+00:12:24,640 --> 00:12:25,220
+Sağlık olsun.
+
+275
+00:12:25,340 --> 00:12:26,780
+Demek ki okunmaması gerekiyormuş.
+
+276
+00:12:26,920 --> 00:12:28,520
+Niye okunası ki neyse falan.
+
+277
+00:12:29,200 --> 00:12:29,680
+Kaybettim.
+
+278
+00:12:29,680 --> 00:12:31,780
+Bu arada ben öyle bir geliştirici hatırlıyorum.
+
+279
+00:12:31,880 --> 00:12:34,100
+Apple'da iOS 13 zamanı yazışmış olduğum.
+
+280
+00:12:34,200 --> 00:12:36,900
+Jonathan bu Latin Amerikalı.
+
+281
+00:12:36,900 --> 00:12:41,700
+Yani eğer aynı kişiyse ilginç Apple ve Microsoft'ta çalıştım demişti.
+
+282
+00:12:42,000 --> 00:12:44,180
+Evet o Apple'da Microsoft'ta falan çalışmış.
+
+283
+00:12:44,340 --> 00:12:45,640
+Yani bütün bu detayları vermiş.
+
+284
+00:12:45,700 --> 00:12:51,020
+Acaba o Jonathan yani benim iOS 13 zamanında öyle hatırladığım Apple'ları işine birlikte bir Jonathan vardı.
+
+285
+00:12:51,180 --> 00:12:52,020
+Ama acaba o mu?
+
+286
+00:12:52,200 --> 00:12:52,960
+Merak ettim şimdi.
+
+287
+00:12:53,400 --> 00:12:53,920
+Bilmiyorum.
+
+288
+00:12:53,920 --> 00:12:55,020
+Artık bakarsın.
+
+289
+00:12:55,180 --> 00:12:57,360
+Yani bu senin kendi şahsi araştırmanı olsun.
+
+290
+00:12:57,700 --> 00:12:59,140
+Bizi de bu konuda bilgilendir.
+
+291
+00:12:59,720 --> 00:13:00,220
+O muymuş?
+
+292
+00:13:00,300 --> 00:13:01,080
+Merak ederiz.
+
+293
+00:13:01,140 --> 00:13:01,900
+Uyuyamayız falan.
+
+294
+00:13:02,100 --> 00:13:04,320
+Nasıl araştıracağım affedersin şey.
+
+295
+00:13:04,400 --> 00:13:04,900
+Ne bileyim ben.
+
+296
+00:13:05,200 --> 00:13:06,400
+Allah Allah yapay zekaya sordun.
+
+297
+00:13:06,400 --> 00:13:07,160
+Bence evet.
+
+298
+00:13:07,460 --> 00:13:09,540
+Apple'ları işine birlikte böyle biri çalışıyor.
+
+299
+00:13:09,980 --> 00:13:13,560
+O 8 sene önceki yazışmaları bul, AI'ya ver, karşılaştırsın.
+
+300
+00:13:13,560 --> 00:13:13,720
+Evet.
+
+301
+00:13:14,040 --> 00:13:14,540
+Allah Allah.
+
+302
+00:13:14,620 --> 00:13:17,300
+Şimdi o bir uygulama geliştirmiş arkadaşlar.
+
+303
+00:13:17,380 --> 00:13:18,140
+Vision Era diye.
+
+304
+00:13:19,040 --> 00:13:24,960
+Yapay zeka, bir maya izin biraz daha fokuslanmış, odaklanmış haline benziyor diyebiliriz.
+
+305
+00:13:25,060 --> 00:13:32,120
+Yani özellikle yapay zekanın live modlarını falan entegre ederek bir şeyler yapmaya çalışmış.
+
+306
+00:13:32,240 --> 00:13:33,640
+Uygulamayı ben biraz denedim.
+
+307
+00:13:33,640 --> 00:13:36,500
+Önce Mustafa abi senin deneyimlerine alalım fikirlerini sonra ben de söyleyeyim.
+
+308
+00:13:36,500 --> 00:13:37,500
+Önce bir şey söyleyeceğim.
+
+309
+00:13:37,640 --> 00:13:46,980
+Yapay zeka ile bu tip böyle obje tanıma, efendim yani kamera işte nesne yorumlama gibi uygulamaların genel olarak önemli bir ilişilebilirlik.
+
+310
+00:13:47,120 --> 00:13:48,720
+Daha doğrusu özür dilerim, ilişilebilirlik diyorum.
+
+311
+00:13:48,920 --> 00:13:50,960
+Önemli bir kullanıcı deneyimi problemi oluyor.
+
+312
+00:13:51,140 --> 00:13:51,940
+Bu uygulama da yok.
+
+313
+00:13:52,060 --> 00:13:53,620
+Onu övmek için söyleyeceğim şimdi onu.
+
+314
+00:13:53,620 --> 00:14:00,660
+Şimdi arkadaşlar normalde bir uygulama size bir özellik vaat eder ve o özellikleri bir arayüzde sunar.
+
+315
+00:14:00,740 --> 00:14:03,620
+Yani o arayüz o özellikler için tasarlanmış ve sınırlanmıştır.
+
+316
+00:14:04,400 --> 00:14:12,140
+Yani bu işlere, bu kullanıcı deneyimi, insan makine etkileşimi mevzu zoruna çok böyle çok psikolojik, bilgissel çerçeveden bakan adamlar için bu şeydir.
+
+317
+00:14:12,240 --> 00:14:13,260
+Yani bir eylem vardır.
+
+318
+00:14:13,380 --> 00:14:14,720
+Bu eylemin bir senaryosu vardır.
+
+319
+00:14:14,880 --> 00:14:16,480
+Kullanıcı buraya tıkladığında bu olacaktır.
+
+320
+00:14:16,640 --> 00:14:18,160
+Kullanıcı bunu yaptığında bu olacaktır.
+
+321
+00:14:18,160 --> 00:14:19,740
+Yani bir şey vardır.
+
+322
+00:14:19,840 --> 00:14:21,380
+Kullanıcından beklenti vardır.
+
+323
+00:14:21,580 --> 00:14:24,760
+O senaryonun tamamlanmasının bir yolu vardır.
+
+324
+00:14:24,880 --> 00:14:25,860
+Çizilmiştir o harita.
+
+325
+00:14:26,080 --> 00:14:33,840
+Bazıları da bunun bu kadar şey bakmaz, bu kadar şey bakmaz, davranışsal, situated der bu.
+
+326
+00:14:33,940 --> 00:14:35,780
+Yani durumsal deyin daha doğrusu.
+
+327
+00:14:36,320 --> 00:14:43,760
+Bu kabaca kullanıcının belli durumlar karşısında belli acele tepkiler verebildiğini ve dolayısıyla çok nesnel olmadığını söyler.
+
+328
+00:14:43,880 --> 00:14:46,440
+Yapay zeka uygulamalarının buradaki konumu ise şudur.
+
+329
+00:14:46,440 --> 00:14:49,440
+Şimdi sen, mesela Word'de yazı yazarsın değil mi Bora?
+
+330
+00:14:49,540 --> 00:14:53,060
+Yani Word'de yapabileceğin şeyler, hani Word'ü konuştuk ya çok uzun süre.
+
+331
+00:14:53,480 --> 00:14:54,140
+Sınırlıdır değil mi?
+
+332
+00:14:54,240 --> 00:14:57,440
+Yani şimdi belki yüz tanedir, bin tanedir ama sınırlıdır.
+
+333
+00:14:57,560 --> 00:14:59,760
+Yani yapılabilecek şeyler bellidir.
+
+334
+00:14:59,880 --> 00:15:03,320
+Çünkü onlar menülerdedir, butonlardadır, araç çubuklarındadır.
+
+335
+00:15:03,480 --> 00:15:05,360
+Ve sabit, standart bir şeydir yani.
+
+336
+00:15:05,540 --> 00:15:09,600
+Şey var, eğitim var, alırsın, arayıza bakarsın ya da işte ne yaparsın, öğrenirsin.
+
+337
+00:15:09,840 --> 00:15:15,120
+Fakat yapay zeka uygulamalarıyla nesle çalışırken bu iş çok sınırsız bir şey ya pratik olarak.
+
+338
+00:15:15,120 --> 00:15:16,720
+Çünkü sen yapay zeka her şeyi sor...
+
+339
+00:15:16,720 --> 00:15:18,060
+Ucu bucağı yok, her şeyi sorabiliyorsun.
+
+340
+00:15:18,060 --> 00:15:19,320
+Her şeyi sorabiliyorsun değil mi?
+
+341
+00:15:19,520 --> 00:15:26,720
+Şimdi normalde peki o işte Gemini olsun, ChatGPT olsun, Cloud olsun.
+
+342
+00:15:26,900 --> 00:15:33,360
+Bu sonsuzluğu yani bu sonsuz soru ve sonsuz durum, sonsuz arayüz etkileşimini nasıl sınırlıyorlar?
+
+343
+00:15:33,360 --> 00:15:37,520
+Senin önüne bir tane prompt yazacağın bir şey koyuyor, metin alanı.
+
+344
+00:15:37,640 --> 00:15:40,120
+Yanına da işte dosya yükleme falan butonlarını koyuyor.
+
+345
+00:15:40,460 --> 00:15:42,200
+Çok sabit, standart.
+
+346
+00:15:42,280 --> 00:15:44,660
+Sen hiçbir şey yapmadan o zaten gözünün önüne geliyor değil mi?
+
+347
+00:15:44,740 --> 00:15:48,120
+Yani işte şunu sorun, hadi yani çalışalım hadi hep beraber diye.
+
+348
+00:15:48,520 --> 00:15:50,420
+Sen o metin alanına yazıp başlıyorsun değil mi?
+
+349
+00:15:50,500 --> 00:15:53,900
+Yani normalde senin için hiç sezgisel olmayacak bir şey,
+
+350
+00:15:54,100 --> 00:15:57,360
+sezgisel yapabilmek için ve kafanın da hiç karışmaması için,
+
+351
+00:15:57,360 --> 00:15:59,680
+dümdüz bir metin alanında yazıyorsun ve başlıyorsun.
+
+352
+00:16:00,020 --> 00:16:01,680
+İşte onu öyle geçmişler.
+
+353
+00:16:01,820 --> 00:16:07,000
+Fakat objelerle çalışan ekran okuyucu, yani işte bu tip erişilebilirlik yazıdımlarının
+
+354
+00:16:07,000 --> 00:16:09,660
+böyle bir sorunu vardı her zaman daha önceki yazıdımlarda.
+
+355
+00:16:09,980 --> 00:16:10,620
+Neydi bu?
+
+356
+00:16:11,160 --> 00:16:12,480
+Şimdi insan gelip gelir,
+
+357
+00:16:12,600 --> 00:16:17,500
+aa ben televizyonda mesela şu yazıyı okuttum uygulamaya, uygulama çok güzel der.
+
+358
+00:16:17,760 --> 00:16:20,240
+20 gün sonra, bir ay sonra o uygulamayı kullanmaz olur.
+
+359
+00:16:20,340 --> 00:16:24,100
+Çünkü yüzlerce körcül nesne senaryosu var.
+
+360
+00:16:24,100 --> 00:16:27,360
+O uygulama yüzlerce o nesne senaryosu için şey yapılmamış,
+
+361
+00:16:27,500 --> 00:16:29,420
+test edilmemiş, test edilemez de zaten.
+
+362
+00:16:29,800 --> 00:16:30,280
+Mümkün değil.
+
+363
+00:16:30,340 --> 00:16:33,540
+Yeteri kadar daraltılmamış yani işlevselliği.
+
+364
+00:16:33,640 --> 00:16:36,880
+Burada onu iyi düşünmüş şey geliştirici.
+
+365
+00:16:37,060 --> 00:16:41,680
+Dikkat edersen hemen başlangıçta nasıl çalışabileceğine dair bir yönlendirme alıyorsun.
+
+366
+00:16:41,800 --> 00:16:45,920
+Yani testimi konuşacaksın, okuma mı yaptıracaksın yani metni mi okuyacaksın?
+
+367
+00:16:46,140 --> 00:16:48,120
+Yoksa şey, nesne mi taratacaksın diye.
+
+368
+00:16:48,320 --> 00:16:48,720
+Bu iyi.
+
+369
+00:16:48,980 --> 00:16:51,340
+Yani bu tarafını çok iyi yapmış.
+
+370
+00:16:51,860 --> 00:16:53,060
+Yani çok hızlıca.
+
+371
+00:16:53,060 --> 00:16:55,520
+Yani mesela Android tarafında Lookout var abi tamam mı?
+
+372
+00:16:55,800 --> 00:16:59,640
+Bu yapay zeka destekli çalışan bir uygulama bu Lookout'a.
+
+373
+00:16:59,720 --> 00:17:04,860
+Metin tanıma, ne bileyim, çektiğin resmi analiz etme, işte ne bileyim ortam bulma, şu bu bir sürü özelliği var.
+
+374
+00:17:04,980 --> 00:17:08,380
+Ama mesela benim uygulamada her şey çok başarılı çalışmasına rağmen
+
+375
+00:17:08,380 --> 00:17:10,560
+arayüz kararı gereği sevmediğim bir şey var.
+
+376
+00:17:10,660 --> 00:17:16,400
+Bu özellikler arasında geçmek için hamburger menüsünü kullanman gerekiyor.
+
+377
+00:17:16,460 --> 00:17:19,340
+Ve bu da bir insana çok ciddi zaman kaybediliyor abi.
+
+378
+00:17:19,340 --> 00:17:29,720
+Mesela metin modundan belge moduna geçmek için sol üstteki menüye basıp oradan belgeye tıklamak beni acayip derecede yoruyor, zaman kaybediyor.
+
+379
+00:17:29,800 --> 00:17:31,340
+Oraya tıklayamamalıyım ben.
+
+380
+00:17:31,420 --> 00:17:35,180
+Yani o menüyü açıp oradan bir seçeneği, ne bileyim iki parmakla sayfa kaydıraydım bari.
+
+381
+00:17:35,180 --> 00:17:41,000
+Ya da ne bileyim, altta bari sekmeler olaydı ya da kendi sekmelerimi oluşturabileydim falan.
+
+382
+00:17:41,300 --> 00:17:45,240
+Hani şu hamburger menü mantığını, evet çok güzel bir şey, çok kompakt bir şey.
+
+383
+00:17:45,320 --> 00:17:46,480
+Ama burada olmaz yani değil mi?
+
+384
+00:17:46,620 --> 00:17:51,160
+Ama bu tarz uygulamalarda abi bizim anlık mod değiştirebilmemiz gerekeni düşünüyorum.
+
+385
+00:17:51,560 --> 00:17:54,560
+Ben Vigna'da da o, onu iyi tasarlamış geliştirici.
+
+386
+00:17:54,640 --> 00:17:57,180
+Ben özellikle şeyi kullandım Murat, yoğun biçimde.
+
+387
+00:17:57,180 --> 00:18:07,280
+Live yani konuştum, üzerimde ne var, şu an masayı neyi görüyorsun, şey, odada bir klavye var, onu bana buldurabilir misin gibi şeyler.
+
+388
+00:18:08,100 --> 00:18:08,960
+Başarılı mı peki?
+
+389
+00:18:09,760 --> 00:18:13,340
+Şey, yakın mesafe betimlemeleri çok iyi oldu.
+
+390
+00:18:13,840 --> 00:18:21,920
+O yani bir şeyi denemedim bir tek, sayfa okutmadım yani böyle acaba önümdeki hızlı bir metni, yani bir metni kabaca o metnin hakkında bilgi sahibi olmamı sağlar mıyız?
+
+391
+00:18:21,920 --> 00:18:25,400
+Yani bir kağıdı falan, hani kalkın bile kusursuz golseyer falan beklemiyoruz da.
+
+392
+00:18:25,640 --> 00:18:29,000
+Hani ben anlayayım yani bölümde şimdi mesela bir düşün ki onlarca şey var.
+
+393
+00:18:29,160 --> 00:18:31,000
+Bir gören gibi hızlıca göz atabiliyor muyum falan.
+
+394
+00:18:31,000 --> 00:18:32,720
+Ha göz atabileyim diye, onu denemedim.
+
+395
+00:18:32,960 --> 00:18:36,240
+Şey, şeyi eksik bir tek bana bak, onu söyleyeyim.
+
+396
+00:18:36,640 --> 00:18:39,380
+Yani uygulama çok, yani özellikle live şeyini beğendim.
+
+397
+00:18:39,460 --> 00:18:42,840
+Güzel Türkçe de konuştum, doğru konuştu üstelik.
+
+398
+00:18:43,240 --> 00:18:46,060
+Fakat banknot tanımada Türk lirası yok.
+
+399
+00:18:46,980 --> 00:18:48,620
+Yani o bir eksik, onu söyleyeyim.
+
+400
+00:18:48,620 --> 00:18:50,020
+Lookout'ta da yok mesela biliyor musun?
+
+401
+00:18:50,020 --> 00:18:52,500
+Aynen mı? Banknot tanımada Türk lirası yok.
+
+402
+00:18:52,640 --> 00:18:56,340
+Yani o oraya kadar getirmişken bunu da talep et, bekleye, bekleyebilir.
+
+403
+00:18:56,580 --> 00:18:58,260
+Yani bekliyoruz açıkçası, onu söyleyeyim.
+
+404
+00:18:59,720 --> 00:19:04,980
+Aboneliği, şimdi onun şey, özelliklerin sınırı var free planda.
+
+405
+00:19:05,080 --> 00:19:06,180
+Evet, evet free planda.
+
+406
+00:19:06,600 --> 00:19:07,840
+Demamode gibi bir şey var o.
+
+407
+00:19:07,840 --> 00:19:08,640
+Demamode gibi bir şey.
+
+408
+00:19:09,020 --> 00:19:10,860
+Aboneliğine değer mi sorusu?
+
+409
+00:19:10,940 --> 00:19:14,280
+Açıkçası bu biraz ne kadar kullanacağına bağlı.
+
+410
+00:19:14,280 --> 00:19:16,040
+Yani pahalı bir aboneliği yok.
+
+411
+00:19:16,500 --> 00:19:20,460
+600 küsür TL, Play Store'da, Play Store'da mı öyle?
+
+412
+00:19:20,600 --> 00:19:22,120
+Evet abi, aşağı yukarı aynı.
+
+413
+00:19:22,220 --> 00:19:22,700
+Aynen değil mi?
+
+414
+00:19:22,820 --> 00:19:23,680
+O civarda bir şey.
+
+415
+00:19:23,820 --> 00:19:25,380
+Yani ben uygulamayı beğendim.
+
+416
+00:19:25,640 --> 00:19:29,180
+Ama özellikle, madem bu uygulamaya arada bakıyoruz,
+
+417
+00:19:29,300 --> 00:19:32,220
+bu okuma özelliğini mesela öbür hafta bir daha şey yapıp,
+
+418
+00:19:32,280 --> 00:19:34,600
+ne kadar okudu diye sizin için bir kullanacağım.
+
+419
+00:19:34,740 --> 00:19:36,260
+Yani detaylı kullanacağım bu sefer.
+
+420
+00:19:36,260 --> 00:19:39,480
+Ama dediğim gibi live böyle konuşarak nesneleri,
+
+421
+00:19:39,700 --> 00:19:43,240
+yani o etkileşim içerisinde nesne bulma özelliğini beğendim.
+
+422
+00:19:43,320 --> 00:19:44,440
+Çünkü iyi betimledi Bora.
+
+423
+00:19:44,760 --> 00:19:46,780
+Yani şey gibi değil, yuvarlak değil.
+
+424
+00:19:46,900 --> 00:19:49,220
+Klavyeyi klavye olarak, monitörü monitör olarak.
+
+425
+00:19:49,320 --> 00:19:52,120
+Hatta mesela şeyde masa üstünde miyim,
+
+426
+00:19:52,200 --> 00:19:54,120
+neredeyim şey yapınca, iyi buldu mesela.
+
+427
+00:19:54,300 --> 00:19:55,340
+Şu an masa üstündesiniz.
+
+428
+00:19:55,480 --> 00:19:56,360
+Başlat menüsü açık.
+
+429
+00:19:56,440 --> 00:19:57,400
+Evet, denetim masası.
+
+430
+00:19:57,540 --> 00:19:59,640
+Yani ben özellikle farklı yerlere gittim ki,
+
+431
+00:19:59,720 --> 00:20:02,180
+acaba hani halüsinasyon şeyi nedir diye yani,
+
+432
+00:20:02,260 --> 00:20:04,420
+ne kadar görüyor ediyor kısmını merak ettim.
+
+433
+00:20:04,420 --> 00:20:05,820
+Ana bağlamı verdi yani.
+
+434
+00:20:06,260 --> 00:20:07,880
+verilmiş şekilde.
+
+435
+00:20:08,040 --> 00:20:10,040
+Ben bu tarz yapay zeka uygulamalarında,
+
+436
+00:20:10,140 --> 00:20:11,520
+mesela şeyi çok sevdim ben,
+
+437
+00:20:11,600 --> 00:20:12,420
+Visioneta'da abi.
+
+438
+00:20:12,660 --> 00:20:13,120
+O da şu,
+
+439
+00:20:13,820 --> 00:20:16,980
+yapay zeka ya çok böyle dandik bilgilendirme yapar,
+
+440
+00:20:17,080 --> 00:20:18,180
+görsel bir şeyde,
+
+441
+00:20:18,440 --> 00:20:21,180
+ya da aşırı detayını anlatmaya kalkar.
+
+442
+00:20:21,540 --> 00:20:23,940
+Mesela bu Visioneta'da şey çok güzel olmuş.
+
+443
+00:20:24,080 --> 00:20:25,740
+Ben de bilgisayar ekranında falan,
+
+444
+00:20:25,840 --> 00:20:27,380
+senin test ettiğin gibi test ettim.
+
+445
+00:20:27,720 --> 00:20:29,340
+Genel bilgi vermesi,
+
+446
+00:20:29,540 --> 00:20:31,560
+o bir doyurucu ve genel bilgi vermesi.
+
+447
+00:20:31,620 --> 00:20:33,160
+Evet, şu an denetim masası açık.
+
+448
+00:20:33,160 --> 00:20:34,880
+Şu an denetim masası açık,
+
+449
+00:20:35,000 --> 00:20:36,140
+sen şu ayarın üstündesin,
+
+450
+00:20:36,260 --> 00:20:37,560
+şurada, şurada, şunlar var değil.
+
+451
+00:20:37,680 --> 00:20:39,420
+Direkt şu an denetim masası açık.
+
+452
+00:20:39,920 --> 00:20:40,400
+Vermesi,
+
+453
+00:20:40,540 --> 00:20:42,540
+yani ilk bakışta gezinti aşamasında,
+
+454
+00:20:42,680 --> 00:20:44,200
+bence çok güzel bir şey olmuş o.
+
+455
+00:20:44,320 --> 00:20:46,560
+Hem kapsamlı ayrıntıyı sorabiliyorsun,
+
+456
+00:20:46,780 --> 00:20:47,820
+ihtiyacın varsa,
+
+457
+00:20:48,040 --> 00:20:49,660
+hem de böyle tık tık tık tık,
+
+458
+00:20:49,720 --> 00:20:50,320
+bakıp geçeyim,
+
+459
+00:20:50,380 --> 00:20:50,920
+bakıp geçeyim,
+
+460
+00:20:50,980 --> 00:20:51,720
+bakıp geçeyim için,
+
+461
+00:20:51,820 --> 00:20:53,040
+sana çok güzel fırsat vermiş.
+
+462
+00:20:53,120 --> 00:20:55,500
+O konuda güzel bir sistem promptu yazmış arkadaş.
+
+463
+00:20:55,680 --> 00:20:56,420
+Arkaya belli.
+
+464
+00:20:56,780 --> 00:20:57,660
+Ben uygulamada,
+
+465
+00:20:58,040 --> 00:20:59,120
+benim de deneyimim şu,
+
+466
+00:20:59,280 --> 00:21:00,120
+ben de beğendim.
+
+467
+00:21:00,120 --> 00:21:02,300
+Ama ya telefonumla mı alakalı bilmiyorum.
+
+468
+00:21:02,440 --> 00:21:04,540
+Arayüzde gezerken bir yavaşlık hissediyorsun.
+
+469
+00:21:04,540 --> 00:21:05,260
+Yavaşlık şey,
+
+470
+00:21:05,300 --> 00:21:06,220
+iOS'te de var.
+
+471
+00:21:06,320 --> 00:21:07,600
+Bir tık uygulama içerisinde.
+
+472
+00:21:07,680 --> 00:21:09,900
+Sürekli kameranın incelenmesinden,
+
+473
+00:21:10,000 --> 00:21:13,240
+uygulama açıkken bir RAM tüketiminden mi kaynaklı acaba bilmiyorum.
+
+474
+00:21:13,420 --> 00:21:15,220
+İşlemci kullanımından mı kaynaklı?
+
+475
+00:21:15,260 --> 00:21:16,980
+Uygulama böyle bir hantal.
+
+476
+00:21:17,080 --> 00:21:19,680
+Yani sürekli bir şey yapıyormuş hissiyatını veriyor sana.
+
+477
+00:21:20,140 --> 00:21:20,540
+Belli,
+
+478
+00:21:20,600 --> 00:21:21,680
+kamerayı anlık alışık,
+
+479
+00:21:21,720 --> 00:21:22,780
+uygulama açıları açılamaz,
+
+480
+00:21:22,880 --> 00:21:24,360
+kamera görüntüleniyor biliyorsun.
+
+481
+00:21:24,360 --> 00:21:26,560
+Doğrudan kamera şeye başlıyor.
+
+482
+00:21:26,700 --> 00:21:27,640
+Çekime başlıyor yani.
+
+483
+00:21:27,700 --> 00:21:28,540
+Görsel gösterme,
+
+484
+00:21:28,700 --> 00:21:30,020
+kamera uygulamasıymış gibi.
+
+485
+00:21:30,420 --> 00:21:32,480
+O sadece birazcık beni iriteydi.
+
+486
+00:21:32,580 --> 00:21:33,640
+Yani şey hissettirdi,
+
+487
+00:21:33,740 --> 00:21:34,920
+kötü hissettirdi kendimi.
+
+488
+00:21:35,020 --> 00:21:36,760
+Yani telefonum kötüymüş gibi hissettirdi.
+
+489
+00:21:36,840 --> 00:21:37,200
+Anladın mı?
+
+490
+00:21:37,280 --> 00:21:38,920
+Yani telefonum kötü bir telefon değil.
+
+491
+00:21:39,220 --> 00:21:40,920
+Hani güzel de bir telefon.
+
+492
+00:21:41,040 --> 00:21:43,020
+Ayırdırı bu uygulama niye böyle yapıyor falan.
+
+493
+00:21:43,240 --> 00:21:44,480
+O şeyinde oldum.
+
+494
+00:21:44,560 --> 00:21:46,320
+O da muhtemelen sürekli kamerada,
+
+495
+00:21:46,440 --> 00:21:48,100
+lokal bir model mi kullanıyor artık?
+
+496
+00:21:48,200 --> 00:21:50,420
+Ne yapıyorsa sürekli bir inceleme hali var.
+
+497
+00:21:50,580 --> 00:21:51,720
+Ondan kaynaklanıyor.
+
+498
+00:21:51,720 --> 00:21:54,320
+Bence kamera çalıştırma, durdurma olayını
+
+499
+00:21:54,320 --> 00:21:56,020
+baştan kapalı olmalı.
+
+500
+00:21:56,100 --> 00:21:57,260
+Ama şunu da diyebilir tabii.
+
+501
+00:21:57,520 --> 00:21:58,640
+Millet elini alır almaz,
+
+502
+00:21:58,700 --> 00:21:59,680
+kullanmak isteyebilir falan diye.
+
+503
+00:21:59,680 --> 00:22:00,380
+Yani baştan kapalı,
+
+504
+00:22:00,460 --> 00:22:01,180
+şöyle de denebilir.
+
+505
+00:22:01,280 --> 00:22:02,540
+Evet oraya baştan kapalı olunca
+
+506
+00:22:02,540 --> 00:22:03,340
+neyini kullanacaksın?
+
+507
+00:22:04,160 --> 00:22:05,160
+Diye de sorabilir.
+
+508
+00:22:05,300 --> 00:22:07,100
+Ama ben bu uygulamayı bir alacağım.
+
+509
+00:22:07,280 --> 00:22:08,240
+Yani bir aylık deneyip,
+
+510
+00:22:08,300 --> 00:22:09,520
+bazı senaryolar bulup,
+
+511
+00:22:09,560 --> 00:22:10,760
+böyle karmaşık senaryolar,
+
+512
+00:22:10,980 --> 00:22:11,740
+şeyde de deneyip,
+
+513
+00:22:11,880 --> 00:22:12,460
+bir iki hafta,
+
+514
+00:22:12,520 --> 00:22:13,120
+böyle her hafta
+
+515
+00:22:13,120 --> 00:22:13,700
+şunu yaptık,
+
+516
+00:22:13,760 --> 00:22:14,420
+şunu yapamadık diye.
+
+517
+00:22:14,520 --> 00:22:18,400
+Çünkü bizden böyle bir inceleme istendiğinde
+
+518
+00:22:18,400 --> 00:22:20,620
+biz kendimizi bağımsız hissetmemiz lazım.
+
+519
+00:22:20,620 --> 00:22:22,860
+Hani bağımsız bir inceleme gibi yaparak.
+
+520
+00:22:22,860 --> 00:22:23,920
+Yani parasını ben verdim,
+
+521
+00:22:23,980 --> 00:22:25,200
+daha ne eleştiririm ne olacak falan.
+
+522
+00:22:25,240 --> 00:22:25,260
+Evet.
+
+523
+00:22:26,020 --> 00:22:28,600
+Ben bunu bir ay kullanacağım yani en az.
+
+524
+00:22:29,100 --> 00:22:31,080
+Ama ilk izlenimlerim bayağı olumlu.
+
+525
+00:22:31,240 --> 00:22:31,620
+Yani o detay,
+
+526
+00:22:32,260 --> 00:22:35,220
+yani harifselerden görmeyecek genellikle veriyor detayı.
+
+527
+00:22:35,340 --> 00:22:36,100
+Bak iyi bir şey.
+
+528
+00:22:36,100 --> 00:22:36,300
+Evet bence de.
+
+529
+00:22:36,380 --> 00:22:37,720
+O sınırı çok iyi çizmiş.
+
+530
+00:22:37,720 --> 00:22:38,180
+İyi çizmiş.
+
+531
+00:22:38,300 --> 00:22:39,040
+Aynı fikirde.
+
+532
+00:22:39,220 --> 00:22:39,720
+O iyi yani.
+
+533
+00:22:39,720 --> 00:22:41,440
+Sistem promptunu güzel yazmış yani.
+
+534
+00:22:41,440 --> 00:22:43,700
+Ve şeyde,
+
+535
+00:22:43,820 --> 00:22:44,820
+başta da söylediğim şey,
+
+536
+00:22:44,980 --> 00:22:48,980
+yani normal bir uygulamanın işlevlerinin sınırlandırılmış olması,
+
+537
+00:22:49,100 --> 00:22:50,980
+belli senaryolarla sınırlandırılmış olması,
+
+538
+00:22:51,080 --> 00:22:52,960
+buna karşın yapay zekanın sonsuz,
+
+539
+00:22:53,040 --> 00:22:55,500
+pratikte sonsuz işi yapmak için özelleştiğinde,
+
+540
+00:22:55,560 --> 00:22:57,380
+aslında kullanıcının kafasının karışıp,
+
+541
+00:22:57,680 --> 00:22:58,460
+hiçbir şey yapmayıp,
+
+542
+00:22:58,540 --> 00:22:59,780
+telefonu kenara bırakması var.
+
+543
+00:22:59,840 --> 00:22:59,920
+Değil mi?
+
+544
+00:22:59,960 --> 00:23:01,560
+Böyle onlarca yapay zeka uygulaması,
+
+545
+00:23:01,640 --> 00:23:02,340
+gelip geçmiştir.
+
+546
+00:23:02,400 --> 00:23:04,400
+Bir mayayız dışında kaç tanesi kullanılıyor?
+
+547
+00:23:04,640 --> 00:23:05,520
+Sebebi o işte.
+
+548
+00:23:05,520 --> 00:23:08,660
+Çünkü yani bir sürü nesne bulma uygulaması olduğunda,
+
+549
+00:23:08,740 --> 00:23:11,400
+ya da işte o uygulama her şeyi yapmaya kalktığında,
+
+550
+00:23:11,560 --> 00:23:13,280
+sen hiçbir şey yapmak istemiyorsun bu uygulamada.
+
+551
+00:23:13,380 --> 00:23:15,440
+Çünkü fazla durumsal ve kaotik oluyor.
+
+552
+00:23:15,580 --> 00:23:19,580
+Sen aslında işlevlerin belli bir yerde sınırlanmasını zihnen talep ediyorsun.
+
+553
+00:23:19,740 --> 00:23:22,180
+Yapay zeka doğası gereği onu sınırlandıramıyor.
+
+554
+00:23:22,320 --> 00:23:26,440
+Ya bu uygulamaların bence biraz achievement gibi olması gerekmiyor mu abi ya?
+
+555
+00:23:26,520 --> 00:23:29,500
+Yani tamam hala konumuza başaramadık farkında değil ama,
+
+556
+00:23:29,580 --> 00:23:31,540
+bu bölümü de uygulama kullanım şeyine verelim.
+
+557
+00:23:31,620 --> 00:23:32,280
+Ara bölüm olsun.
+
+558
+00:23:32,280 --> 00:23:33,460
+Ne diyeyim yani şimdi.
+
+559
+00:23:33,680 --> 00:23:34,840
+Güzel de gidiyoruz yani.
+
+560
+00:23:34,840 --> 00:23:36,840
+Şimdi şey olmuyor mu abi?
+
+561
+00:23:37,020 --> 00:23:39,200
+Bence şimdi uygulamaların amacı ne?
+
+562
+00:23:39,340 --> 00:23:42,240
+Mesela her bir uygulama, her bir masaüstü yazılımı,
+
+563
+00:23:42,340 --> 00:23:45,800
+özünde teknoloji yığını olarak neyi vaat ediyor bize?
+
+564
+00:23:46,040 --> 00:23:48,360
+Bir problemi çözmeyi vaat ediyor değil mi?
+
+565
+00:23:48,440 --> 00:23:51,280
+Sonuçta biz yazılımları niye Ripper kullanıyoruz mesela?
+
+566
+00:23:51,400 --> 00:23:55,000
+Ya da niye Video.Ninja kullanıyoruz bir kayıt yapmak için?
+
+567
+00:23:55,120 --> 00:24:00,680
+Demek ki bizim bir takım problemlerimizi atıyorum OBS'ten şu anda daha iyi çözdüğü için.
+
+568
+00:24:00,680 --> 00:24:01,300
+Çok iyi bak.
+
+569
+00:24:01,420 --> 00:24:02,480
+Bunu söylemeye çalışıyorum buraya.
+
+570
+00:24:02,480 --> 00:24:07,840
+Yani şimdi bizim uygulamalar özelinde şöyle bir problemimiz ola geldi.
+
+571
+00:24:07,980 --> 00:24:11,980
+Şimdi artık uygulama daha maliyet de düştü ya, uygulama üretim maliyeti de düştü.
+
+572
+00:24:11,980 --> 00:24:13,720
+Bana geçenlerde bir soru geldi abi.
+
+573
+00:24:13,840 --> 00:24:15,320
+O soru üzerinden gidelim istiyor.
+
+574
+00:24:15,320 --> 00:24:17,860
+Söyleyeceğimi açıklayayım, soruyu soracağım sana.
+
+575
+00:24:18,240 --> 00:24:22,300
+Şimdi bir uygulamanın problem ağacının net olması gerekiyor.
+
+576
+00:24:22,380 --> 00:24:23,400
+Bana soracak olursan.
+
+577
+00:24:23,780 --> 00:24:30,980
+Yapay zeka uygulaması işte hem görselini tanıyacak, hem metnini şey yapacak, hem eşyanı bulacak.
+
+578
+00:24:31,080 --> 00:24:35,480
+Ne bileyim hem kayıp atıyorum kız kardeşini bulmanın da sana yardım edecek.
+
+579
+00:24:35,660 --> 00:24:38,060
+Ne bileyim hani Voldemort'un nerede olduğunu.
+
+580
+00:24:38,060 --> 00:24:40,180
+Hani yok böyle bir şey bence.
+
+581
+00:24:40,320 --> 00:24:40,560
+Değil mi? Değil mi?
+
+582
+00:24:40,560 --> 00:24:47,300
+Yani bir uygulamanın problemlerinin bir sınırının olması gerekir ve senin sınırlandırılman gerekir.
+
+583
+00:24:47,420 --> 00:24:53,880
+Yani şimdi bakıyorsun, normalde biz atıyorum Google Meet'te de toplanıp OBS'e de bu kaydı yapabilirdik.
+
+584
+00:24:53,880 --> 00:25:04,260
+Ama biz Video Ninja kullanıyoruz, sadece tarayıcı kullanıyoruz ve her birimizin sesini ayrı bir dosya olacak şekilde kaydedebildiği için Video Ninja'yı kullanıyoruz.
+
+585
+00:25:04,340 --> 00:25:06,740
+Ben bunu postproduksiyonunda rahat montajlayayım diye.
+
+586
+00:25:07,020 --> 00:25:08,520
+Montaj için ne kullanıyorum?
+
+587
+00:25:08,620 --> 00:25:10,440
+Odacity varken Ripper kullanıyorum.
+
+588
+00:25:10,520 --> 00:25:15,980
+Onun bana verdiği, problemimi çözmek için sağladığı imkanlar daha sezgisel diye.
+
+589
+00:25:16,280 --> 00:25:18,880
+E şimdi birçok yapay zeka uygulaması var.
+
+590
+00:25:18,960 --> 00:25:20,340
+Yapay zeka destekli uygulaması var.
+
+591
+00:25:20,420 --> 00:25:22,160
+Körler kendilerini de geliştiriyorlar bunu.
+
+592
+00:25:22,160 --> 00:25:24,260
+Bir sürü dikte uygulaması var.
+
+593
+00:25:24,340 --> 00:25:27,200
+iOS'e çıkardılar, Android'e çıkardılar.
+
+594
+00:25:27,320 --> 00:25:30,080
+Ne bileyim Masosu tarafında dikte uygulamaları var.
+
+595
+00:25:30,180 --> 00:25:31,760
+O uygulaması var, bu uygulaması var.
+
+596
+00:25:31,900 --> 00:25:33,100
+Bana bir soru geldi abi.
+
+597
+00:25:33,220 --> 00:25:34,860
+Sence ne diyorsun bu soruya?
+
+598
+00:25:35,100 --> 00:25:37,200
+Böyle bir soru gelmesine daha doğrusu.
+
+599
+00:25:37,280 --> 00:25:39,600
+Bir arkadaşla konuşuyoruz daha hastalanmadan önce.
+
+600
+00:25:39,800 --> 00:25:42,920
+Bana dedi ki, oğlum dedi lan yapay zeka var artık dedi.
+
+601
+00:25:43,060 --> 00:25:44,020
+Bir sürü şey var.
+
+602
+00:25:44,180 --> 00:25:47,240
+Sen niye hiç kendi uygulamalarını üretip yayınlamıyorsun dedi.
+
+603
+00:25:47,300 --> 00:25:48,240
+Ne diyeceksin şimdi sen?
+
+604
+00:25:48,240 --> 00:25:52,080
+Bora şimdi al kaya, nereye dayarsan dayar şimdi.
+
+605
+00:25:52,160 --> 00:25:53,380
+Bunun iki boyutu var.
+
+606
+00:25:53,500 --> 00:25:53,980
+Birincisi...
+
+607
+00:25:53,980 --> 00:25:56,900
+Bana dediler ki bir daha abi, sen yazılım da biliyorsun oğlum.
+
+608
+00:25:57,020 --> 00:26:01,280
+O kadar yazılım bilmeyen, onu bilmeyen adam uygulama geliştiriyor, yayınlıyor, şunu yapıyor.
+
+609
+00:26:01,460 --> 00:26:03,700
+Sen niye yapmıyorsun dediler.
+
+610
+00:26:03,940 --> 00:26:05,820
+Bak şimdi bunun bir tane sebebi var.
+
+611
+00:26:06,060 --> 00:26:09,160
+Yani bu işi şu anda insanların yanlış anlamasını.
+
+612
+00:26:09,160 --> 00:26:16,200
+Bak şimdi yazılım geliştirme yasağı bir özelliği, bir işte bir özellik setini.
+
+613
+00:26:16,300 --> 00:26:17,440
+Mesela sen az önce ne dedin?
+
+614
+00:26:17,520 --> 00:26:19,440
+Planlaş ama sıkı takı sür dedin değil mi?
+
+615
+00:26:19,700 --> 00:26:26,700
+Bir özellik setini düşünüp yani bu ürün olacak, bu yazılım olacak diye geliştirdiğin zaman tamam mı?
+
+616
+00:26:26,760 --> 00:26:31,040
+Geliştirmeye başladığın zaman ister işte senin gibi programcı olup wipe coding yapsın.
+
+617
+00:26:31,200 --> 00:26:34,300
+İster hiç bilmeden wipe coding yapsın.
+
+618
+00:26:34,300 --> 00:26:35,560
+Sürü bir çıkardın diyelim.
+
+619
+00:26:35,680 --> 00:26:37,040
+Gerçekten bir sürüm ortaya çıktı.
+
+620
+00:26:37,120 --> 00:26:37,980
+Mesela yayınladım bunu.
+
+621
+00:26:38,300 --> 00:26:40,360
+Şimdi şöyle bir şey var bizim toplulukta.
+
+622
+00:26:40,460 --> 00:26:43,780
+Ben bunu, ya bak mesela bunu şu an geliştirici arkadaşlar var.
+
+623
+00:26:43,880 --> 00:26:47,100
+Ben o arkadaşlara da söyledim, burada da söyleyeyim.
+
+624
+00:26:47,140 --> 00:26:48,680
+Hani onlara da söylemiştim.
+
+625
+00:26:48,820 --> 00:26:50,980
+Söylediğim için burada rahatça söyleyebiliyorum.
+
+626
+00:26:51,260 --> 00:26:54,040
+Şimdi dedim ki ya çok uygulama çıkartıyorsunuz.
+
+627
+00:26:54,240 --> 00:27:01,500
+Böyle yapmak yerine uygulamalarımızı yani gerçekten biraz yüksek bir ücrete şey yapın, marketlere koyun.
+
+628
+00:27:01,500 --> 00:27:04,140
+Ve az uygulama çıkartın, bol güncelleme verin.
+
+629
+00:27:04,140 --> 00:27:07,600
+Genelde şöyle bir cevap aldım gibi oldu yani anladığım kadarıyla.
+
+630
+00:27:07,880 --> 00:27:11,060
+Bu uygulamanın, bir uygulamanın standart bir işlevi olacak dediler.
+
+631
+00:27:11,180 --> 00:27:13,640
+Ben bu işlevi yani o olgunluğa ulaşınca o uygulama.
+
+632
+00:27:13,740 --> 00:27:16,500
+Zaten buna çok az işte bug fix çıkacağım yani şey.
+
+633
+00:27:16,600 --> 00:27:20,120
+Hani uygulamanın geliştirme maliyeti bir yerden sonra benim için düşecek dendi.
+
+634
+00:27:20,220 --> 00:27:21,480
+Yani kastettiğimi anlatabiliyor muyum?
+
+635
+00:27:21,560 --> 00:27:24,760
+Yani o ilk maliyetten sonra uygulama sadece bug fix alacak.
+
+636
+00:27:24,960 --> 00:27:27,120
+O uygulama maliyeti benim için düşecek.
+
+637
+00:27:27,120 --> 00:27:32,660
+Şimdi ben de şimdi yani kalkıp arkadaşlarla bu mevzuyu tartışmanın bir alemi olmadığı için ben bunun olmayacağını düşünüyorum.
+
+638
+00:27:32,660 --> 00:27:38,060
+Çünkü gerçekte uygulama maliyeti hiçbir zaman, geliştirme maliyeti hiçbir zaman aşağı inmeyecek.
+
+639
+00:27:38,180 --> 00:27:42,120
+Çünkü bir uygulamanın bu oldu işte artık tamam.
+
+640
+00:27:42,260 --> 00:27:46,340
+Bu artık en olgun haline geldi dediği bir anı olacağına çok tasavvur edemiyorum.
+
+641
+00:27:46,460 --> 00:27:48,480
+Sen geliştirici olarak tasavvur edebiliyor musun bunu?
+
+642
+00:27:48,660 --> 00:27:48,980
+Abi.
+
+643
+00:27:48,980 --> 00:27:51,560
+Ya bu tamam yani buna sadece bug fix olur.
+
+644
+00:27:51,620 --> 00:27:54,360
+Bu tamam bu şey çıktı artık yani hani.
+
+645
+00:27:54,500 --> 00:28:04,820
+Şu anda kodyazabil.me'nin geliştirilme sürecini ele alacak olursak içerisindeki eğitimlerden ziyade platformun kendisinden bahsediyorum.
+
+646
+00:28:04,900 --> 00:28:08,200
+Kodyazabil.me'yi oluşturan Django uygulamasından bahsediyorum.
+
+647
+00:28:08,260 --> 00:28:09,960
+Python Django uygulamasından bahsediyorum.
+
+648
+00:28:10,020 --> 00:28:12,660
+Ben bu uygulamayı belki bir buçuk senedir geliştiriyorum.
+
+649
+00:28:12,660 --> 00:28:16,560
+İlk eğitimi koyup yayınlamadan 4 ay önce başladım bak.
+
+650
+00:28:16,620 --> 00:28:19,440
+İlk sürümünü yayınlamak benim 4 ayımı aldı.
+
+651
+00:28:19,500 --> 00:28:24,880
+İlk uygulamayı kullanılabilir artık buna eğitimler yükleyip kör camiasına sunabilirim demem benim.
+
+652
+00:28:25,020 --> 00:28:26,320
+4 ayımı aldı.
+
+653
+00:28:26,460 --> 00:28:30,940
+Ve bu 4 aydan ben Vibe Coding'in temel düzeyde kullandım.
+
+654
+00:28:31,020 --> 00:28:31,880
+Nasıl temel düzeyde kullandım.
+
+655
+00:28:31,960 --> 00:28:35,680
+İşte o zaman böyle anti-gravity falan böyle çok böyle yaygın değildi bunlar tabii.
+
+656
+00:28:35,880 --> 00:28:37,260
+Ben kodu yazıyordum.
+
+657
+00:28:37,460 --> 00:28:39,300
+Aracılığı işte AI'dan destek alıyordum.
+
+658
+00:28:39,300 --> 00:28:41,020
+Sonra ekran resmini çekiyordum atıyordum.
+
+659
+00:28:41,020 --> 00:28:42,700
+Görsel olarak oturmuş mu falan diye.
+
+660
+00:28:42,700 --> 00:28:45,020
+Hep böyle ameliylikle ürettim.
+
+661
+00:28:45,120 --> 00:28:46,060
+4 ay sürdü.
+
+662
+00:28:46,560 --> 00:28:56,300
+Sonra bu yapay zeka kodlama işleri falan iş yerine girince artık böyle işte özellikle son birkaç gündür ben daha yeni yeni anti-gravity CLI kullanmaya başladım.
+
+663
+00:28:56,360 --> 00:28:59,140
+Öncesinde biraz Cloud denemiştim işte komut satırından falan.
+
+664
+00:28:59,900 --> 00:29:02,540
+VS Code'a entegre etme falan muhabbetleri.
+
+665
+00:29:02,720 --> 00:29:06,200
+Bu şey var ya GitHub Code Pilot'ın şu bu Microsoft'un nesnesi.
+
+666
+00:29:06,580 --> 00:29:10,500
+Onlarla falan böyle biraz denemiştim ama beni hep irrit eden bir şey var.
+
+667
+00:29:10,500 --> 00:29:18,080
+Ben kodlamacıdan kodlamadan temelde geldiğim için herhalde ama kod yazabilmenin ilk sürümünün çıkması 4 ay sürdü.
+
+668
+00:29:18,180 --> 00:29:26,440
+Ve yapay zeka destekli olduğu halde bile benim için bu süre maksimum bir güncelleme vermek için harcayacağım 2 hafta.
+
+669
+00:29:26,440 --> 00:29:30,260
+Belki bir haftaya düşmüştür. Belki 5 güne düşmüştür.
+
+670
+00:29:30,480 --> 00:29:35,900
+Ama bak yine her bir güncellemenin minimum günlerce uğraşılması gerekiyor.
+
+671
+00:29:35,980 --> 00:29:36,340
+Tamam mı?
+
+672
+00:29:36,520 --> 00:29:39,520
+Çünkü yazılım geliştirme döngüsü dediğimiz bir şey var.
+
+673
+00:29:39,660 --> 00:29:42,520
+Software Development Life Cycle diyor buna.
+
+674
+00:29:42,780 --> 00:29:44,920
+Yazılım geliştirme yaşam döngüsü dedi.
+
+675
+00:29:44,920 --> 00:29:49,240
+Bu minimum 5 ve daha fazlası adımdan oluşuyor.
+
+676
+00:29:49,440 --> 00:29:52,200
+Her bir güncellemede problemi tanımlıyorsun.
+
+677
+00:29:52,440 --> 00:29:54,560
+Bir problem karar ağacı çıkıyor.
+
+678
+00:29:54,640 --> 00:29:57,480
+Sen o karar ağacıyla sistem mimarisi yapıyorsun.
+
+679
+00:29:57,700 --> 00:30:01,040
+O ürünün o güncellemeyi artık neyse onun MVP'si çıkıyor.
+
+680
+00:30:01,240 --> 00:30:03,720
+İşte onun görsel dizaynde tasarımını yapıyorsun.
+
+681
+00:30:03,880 --> 00:30:05,960
+UX UI tasarımlarını yapıyorsun.
+
+682
+00:30:06,260 --> 00:30:08,440
+Sana bir tasarım spekülasyon dosyası çıkıyor.
+
+683
+00:30:08,440 --> 00:30:10,500
+İşte sen bunu kodlamaya döktürüyorsun.
+
+684
+00:30:10,700 --> 00:30:12,600
+İşte bunun bir ürünü ortaya çıkıyor.
+
+685
+00:30:12,660 --> 00:30:13,540
+Bunun testi oluyor.
+
+686
+00:30:13,660 --> 00:30:14,700
+Deployment'ı oluyor.
+
+687
+00:30:15,280 --> 00:30:16,700
+İşte ne bileyim bir şeyleri oluyor.
+
+688
+00:30:16,860 --> 00:30:20,160
+Ki en son yeni bir güncelleme için bir daha başa dönüyorsun.
+
+689
+00:30:20,340 --> 00:30:21,300
+Problemi tanımlıyorsun.
+
+690
+00:30:21,560 --> 00:30:23,400
+Orada bir bilgilerin belgesi çıkıyor.
+
+691
+00:30:23,540 --> 00:30:24,300
+Karar ağacı çıkıyor.
+
+692
+00:30:24,420 --> 00:30:26,580
+Ondan sonra sistem tasarımını yapıyorsun.
+
+693
+00:30:26,840 --> 00:30:28,160
+Orada sonra MVP çıkıyor.
+
+694
+00:30:28,380 --> 00:30:30,480
+Hani yine hep bunlar başa dönüyor.
+
+695
+00:30:30,840 --> 00:30:36,820
+Ve kendi bilgisayarındaki testlerle gerçek hayattaki testler bile zamanını alması gerekiyor.
+
+696
+00:30:36,820 --> 00:30:40,900
+Yapay zeka şu anda kodlamayı aslında maliyet olarak düşürdü.
+
+697
+00:30:40,960 --> 00:30:42,260
+Kodlama maliyetini düşürdü.
+
+698
+00:30:42,260 --> 00:30:43,540
+Test maliyeti duruyor orada.
+
+699
+00:30:43,640 --> 00:30:44,360
+Ürün yönetimi duruyor.
+
+700
+00:30:44,400 --> 00:30:45,240
+Test maliyeti duruyor.
+
+701
+00:30:45,320 --> 00:30:46,380
+Ürün yönetimi duruyor.
+
+702
+00:30:46,560 --> 00:30:47,280
+Problem tanımı.
+
+703
+00:30:47,400 --> 00:30:51,520
+Abi yapay zeka destekli görme engeller için bu uygulama geliştir demek başka bir şey.
+
+704
+00:30:51,740 --> 00:30:52,720
+Sınırları belli.
+
+705
+00:30:52,940 --> 00:30:54,560
+Problemin tanımı net yapılmış.
+
+706
+00:30:54,700 --> 00:30:57,840
+Edge case'ler yani uç noktaları belirlenmiş.
+
+707
+00:30:57,980 --> 00:31:00,260
+Nerelerde nasıl davranacak kesinleştirilmiş.
+
+708
+00:31:00,400 --> 00:31:04,380
+Her adımı dokümante edilmiş bir uygulamanın tadı başka.
+
+709
+00:31:04,380 --> 00:31:09,040
+Şimdi kod yazabilmenin her güncellemesinde veya benim ömrümden ömür gidiyor.
+
+710
+00:31:09,100 --> 00:31:10,340
+AI olmasına rağmen.
+
+711
+00:31:10,440 --> 00:31:12,480
+Çünkü bu platformu sen kullanıyorsun.
+
+712
+00:31:12,640 --> 00:31:15,220
+Beni izleyenler bu programı dinleyenler kullanıyor.
+
+713
+00:31:15,360 --> 00:31:23,700
+Ve bu programla ilgili kod yazabilme platformu ile ilgili şu ana kadar bana ilk özellik talebi dışında herhangi bir hata bildirilmedi.
+
+714
+00:31:24,000 --> 00:31:24,220
+Abi.
+
+715
+00:31:24,240 --> 00:31:27,720
+Yani bunun arkasında da AI var.
+
+716
+00:31:27,860 --> 00:31:28,760
+Bak şunu söyleyeyim.
+
+717
+00:31:28,840 --> 00:31:31,420
+Kod yazabilmenin geliştirme süreslerinde hep AI oldu.
+
+718
+00:31:31,420 --> 00:31:33,440
+Ama ürün yöneticisi benim.
+
+719
+00:31:33,540 --> 00:31:37,740
+Bunun patronu benim ve benim kafa yapımı yansıtıyor bu ürünler.
+
+720
+00:31:37,820 --> 00:31:39,920
+E şimdi bir sürü uygulama geliştiriyorlar.
+
+721
+00:31:39,980 --> 00:31:41,380
+Mobil uygulama geliştiriyorlar.
+
+722
+00:31:41,740 --> 00:31:44,980
+Her gün 3 tane 4 tane güncelleme çıkıyor bu insanlar.
+
+723
+00:31:45,180 --> 00:31:48,600
+Ya koskoca şirketler bu kadar 3-4 tane güncelleme çıkmıyor.
+
+724
+00:31:48,600 --> 00:31:49,420
+Mümkün de değil bu arada.
+
+725
+00:31:49,520 --> 00:31:50,080
+Yani şöyle mümkün değil.
+
+726
+00:31:50,080 --> 00:31:52,280
+Yani kastettiğimiz şekilde mümkün değil.
+
+727
+00:31:52,580 --> 00:31:57,480
+Ya bu arada bu ürün ağaçlarını bu şu life cycle bir beyaz zeka eğlencesi değil.
+
+728
+00:31:57,560 --> 00:32:00,080
+Bu teknik borç biriktirmemek için yapılıyor.
+
+729
+00:32:00,080 --> 00:32:03,880
+Yani mesela sen bir şey güncelliyorsun arkada bir şey bozmamak için.
+
+730
+00:32:04,100 --> 00:32:07,660
+Kod azabilmenin abi dokümentasyon reposu var bir tane tamam mı?
+
+731
+00:32:07,720 --> 00:32:10,180
+Bak kod azabilmenin.me gitapta gizli repo.
+
+732
+00:32:10,420 --> 00:32:12,680
+Bunun bir tane daha gizli reposu var benim gitabımda.
+
+733
+00:32:13,140 --> 00:32:14,180
+Dokümentasyon reposu.
+
+734
+00:32:14,260 --> 00:32:15,680
+Hangi adımda ne yapmışım?
+
+735
+00:32:15,780 --> 00:32:16,560
+MRP'si ne?
+
+736
+00:32:16,720 --> 00:32:17,180
+Şusu ne?
+
+737
+00:32:17,260 --> 00:32:17,640
+Busu ne?
+
+738
+00:32:17,820 --> 00:32:25,060
+Hepsinin var yani yapay zeka ile bile bir şey yaparken ben et işaretiyle add folder deyip gidip o repoyu da gösteriyorum ki.
+
+739
+00:32:25,060 --> 00:32:26,480
+Geçmişi de bilsin.
+
+740
+00:32:26,620 --> 00:32:30,640
+Hani sadece git geçmişine bakarak çünkü dokümentasyon yapay zeka için önemli.
+
+741
+00:32:30,980 --> 00:32:32,000
+E benim için de önemli.
+
+742
+00:32:32,100 --> 00:32:33,020
+Proje nereden geldi?
+
+743
+00:32:33,140 --> 00:32:34,600
+Nereye gidiyor bu benim için de önemli.
+
+744
+00:32:35,020 --> 00:32:37,400
+Ya hani ulan kod azabilmenin benim babamın oğlu değil.
+
+745
+00:32:37,520 --> 00:32:38,280
+Şey değil.
+
+746
+00:32:38,360 --> 00:32:42,380
+Ben burada bile bunu yapıyorsam ben niye bir sürü uygulama çıkarayım ki?
+
+747
+00:32:42,460 --> 00:32:43,960
+Play Store'da koysam ne olacak?
+
+748
+00:32:44,100 --> 00:32:45,520
+App Store'da koysam ne olacak?
+
+749
+00:32:45,600 --> 00:32:46,080
+Anladın mı?
+
+750
+00:32:46,300 --> 00:32:47,420
+Ben onun başının altında.
+
+751
+00:32:47,520 --> 00:32:49,120
+Çünkü benim için ekstres yapacak o.
+
+752
+00:32:49,160 --> 00:32:51,620
+Ben onun bir uygulamanın güncellemesiyle 5 gün uğraşacağım.
+
+753
+00:32:51,700 --> 00:32:52,400
+E ne gerek var?
+
+754
+00:32:52,400 --> 00:32:57,360
+Bu arada yani bu şey değil yani biz mesela burada ben kimseye eleştiremiyoruz.
+
+755
+00:32:57,440 --> 00:32:59,080
+Burada aslında biz sınırlıktan bahsediyoruz.
+
+756
+00:32:59,360 --> 00:33:03,160
+Normalde başka bir yerde bunu e-posta zincirinde söylemiştim.
+
+757
+00:33:03,360 --> 00:33:05,780
+Yani mesela bu topluluk erişilebilir yazılımları.
+
+758
+00:33:05,920 --> 00:33:07,300
+Yani madem böyle bir şey var.
+
+759
+00:33:07,380 --> 00:33:08,340
+Wipe Coding bir imkan.
+
+760
+00:33:08,440 --> 00:33:10,640
+Erişilebilir yazılım yapma şansımız var.
+
+761
+00:33:10,720 --> 00:33:15,020
+Bu topluluk bu yazılımları bu insanlara yaptıracaksa bu işin biraz farklı işlemesi lazım.
+
+762
+00:33:15,360 --> 00:33:16,440
+Nasıl işlemesi lazım?
+
+763
+00:33:16,440 --> 00:33:20,700
+Bak a11ytr.web.app diye bir site yaptı.
+
+764
+00:33:20,740 --> 00:33:21,800
+Evet Ali mi yaptı?
+
+765
+00:33:22,040 --> 00:33:23,580
+Şimdi ona orada da söyleyeyim.
+
+766
+00:33:23,680 --> 00:33:25,780
+Çok güzel bir girişim bu arada.
+
+767
+00:33:26,020 --> 00:33:26,540
+Bak ne olacak biliyor musun?
+
+768
+00:33:26,540 --> 00:33:27,200
+Ben çok beğeniyorum.
+
+769
+00:33:27,900 --> 00:33:30,920
+Ve takiple inceliyorum da orayı devamlı.
+
+770
+00:33:31,040 --> 00:33:33,060
+Hani orası da şeye dönmek üzere.
+
+771
+00:33:33,220 --> 00:33:34,800
+Bak o kaygılandırıyor beni.
+
+772
+00:33:34,960 --> 00:33:38,920
+Hani Wipe Coding uygulama mağazası gibi bir şeye dönmek üzere.
+
+773
+00:33:38,920 --> 00:33:40,440
+Bak ben bunu söylüyorum.
+
+774
+00:33:40,440 --> 00:33:41,640
+Ucu kaçacak oranın yani.
+
+775
+00:33:41,660 --> 00:33:44,600
+Bak bence o uygulamalarda şey olması lazım bu arada.
+
+776
+00:33:44,720 --> 00:33:47,380
+Hani bizi dinliyorsa Ali Korkmaz yapmıştı değil mi?
+
+777
+00:33:47,540 --> 00:33:49,060
+Yalnızca anlayamıyorsam Ali Korkmaz'ın.
+
+778
+00:33:49,300 --> 00:33:53,020
+Ali abi bizi dinliyorsan şöyle bir önerim olsun sana.
+
+779
+00:33:53,360 --> 00:33:58,600
+Uygulamada kendi uygulamalarımızı paylaşmak için belli aşamalar olmalı bence.
+
+780
+00:33:58,760 --> 00:34:02,060
+Yani kendi beta grubunun uygulamanın beta grubu kurulmalı.
+
+781
+00:34:02,180 --> 00:34:03,920
+Belli bir oranda geri bildirim alınmalı.
+
+782
+00:34:04,620 --> 00:34:08,220
+Bunlar onaylanmalı da uygulama öyle vitrine çıkmalı falan.
+
+783
+00:34:08,220 --> 00:34:13,920
+Yani App Store'a Play Store'a koymaktan bir farkı kalmayacak bu gidişle oraya uygulama koymanın da.
+
+784
+00:34:14,020 --> 00:34:16,460
+Yani bunun bence çok güzel bir girişim.
+
+785
+00:34:16,540 --> 00:34:20,220
+Yani kesinlikle bir kör yani bizim camiada böyle hatta uluslararasıya açılmalı.
+
+786
+00:34:20,960 --> 00:34:21,920
+Yani öyle bir şey olmalı.
+
+787
+00:34:21,920 --> 00:34:22,820
+Çok güzeliz bu.
+
+788
+00:34:22,840 --> 00:34:28,460
+Bu platform çünkü sadece uygulama geliştiren Wipe Coder körler bizler değilizdir diye tahmin ediyorum.
+
+789
+00:34:28,520 --> 00:34:28,700
+Evet.
+
+790
+00:34:28,820 --> 00:34:31,580
+Yut dışında bizden daha çok adamlar neler neler yapıyorlardır.
+
+791
+00:34:31,680 --> 00:34:36,400
+Hani dolayısıyla burada bence bir prosedüre bağlanmalı bu işler.
+
+792
+00:34:36,400 --> 00:34:38,260
+O platform için konuşacak olursak.
+
+793
+00:34:38,360 --> 00:34:40,760
+Çünkü yapay zekalı uygulama geliştirmek gerçekten çok kolay.
+
+794
+00:34:40,900 --> 00:34:48,780
+Ama uygulamanın arkasında durmak kendi programlama diliyle yazdığın uygulamanın arkasında durmak kadar zor hala.
+
+795
+00:34:48,900 --> 00:34:49,120
+Evet.
+
+796
+00:34:49,180 --> 00:34:51,080
+Bir uygulamayı maintain etmek de değil şey.
+
+797
+00:34:51,140 --> 00:34:51,340
+Evet.
+
+798
+00:34:51,900 --> 00:34:53,880
+Bakım yapmak çok zor bir şey arkadaşlar.
+
+799
+00:34:54,040 --> 00:34:56,060
+Bu işi ciddi ciddi yapıyorsanız.
+
+800
+00:34:56,420 --> 00:34:57,720
+Bakım yapmak dediğimiz şey.
+
+801
+00:34:57,800 --> 00:34:59,240
+Test yapmak dediğimiz şey.
+
+802
+00:34:59,360 --> 00:35:01,700
+Ya kodize bilmeye bildirim sistemi ekledim abi.
+
+803
+00:35:01,700 --> 00:35:04,980
+Sırf o bildirim sistemi için 21 tane test yazdık ya.
+
+804
+00:35:05,420 --> 00:35:05,780
+Öyle oluyor.
+
+805
+00:35:05,780 --> 00:35:07,180
+21 test ne olabilir ki yani?
+
+806
+00:35:07,180 --> 00:35:10,120
+İlk başta senin aklına bile gelmeyen testler öneriyor çünkü şey.
+
+807
+00:35:10,220 --> 00:35:11,420
+Evet diyorsun bunu yapalım yani.
+
+808
+00:35:11,440 --> 00:35:16,400
+21 tane test ve ilk denemede 21'de 18'i geçti.
+
+809
+00:35:16,560 --> 00:35:19,100
+O 3 tane test için ayrı bir planlama yaptım.
+
+810
+00:35:19,260 --> 00:35:21,360
+Ayrı bir yöntem önerdim.
+
+811
+00:35:21,500 --> 00:35:22,320
+Onları düzeltti.
+
+812
+00:35:22,380 --> 00:35:25,700
+Testler yeniden yazıldı ve anca öyle 21'de 21'i buldum.
+
+813
+00:35:25,700 --> 00:35:31,420
+Fark etmediğiniz hatalar olabilir değerli arkadaşlar uygulamalarınızda.
+
+814
+00:35:31,880 --> 00:35:34,200
+O yüzden bir de bu işin güvenlik tarafı da var tabii.
+
+815
+00:35:34,420 --> 00:35:35,580
+O da apayrı bir konu.
+
+816
+00:35:35,680 --> 00:35:38,680
+Ama burada mesele güvenliği de bir kenara bırakırsak.
+
+817
+00:35:39,440 --> 00:35:42,500
+Uygulamalarınızın arkasında duracağınız kadar uygulama lazım.
+
+818
+00:35:42,640 --> 00:35:46,280
+Ben şimdilik sadece kod yazabilmenin arkasında durabilecek durumdayım.
+
+819
+00:35:46,340 --> 00:35:48,100
+O yüzden onu geliştirmeye.
+
+820
+00:35:48,200 --> 00:35:50,500
+Bak şimdi player'ını baştan yazıyoruz arkadaşın.
+
+821
+00:35:50,560 --> 00:35:51,640
+Player'ı komple değişecek.
+
+822
+00:35:51,640 --> 00:35:55,540
+Ondan sonra bir şeyi entegrasyonuna koyacağız.
+
+823
+00:35:55,640 --> 00:35:57,400
+Bir mail entegrasyonuna getireceğim tekrar.
+
+824
+00:35:58,260 --> 00:36:00,520
+Bu sefer uygulama şeyde platform için.
+
+825
+00:36:00,680 --> 00:36:04,680
+Aynı eğitimi aldığınız arkadaşlarla ortak bir pano fikrim var.
+
+826
+00:36:04,740 --> 00:36:05,340
+Çok iyi.
+
+827
+00:36:05,480 --> 00:36:06,580
+Yani atıyorum.
+
+828
+00:36:06,680 --> 00:36:08,640
+Mark'dan taban yönetkenlik eğitimi panosu.
+
+829
+00:36:09,320 --> 00:36:11,380
+O panoya herkes bir şeyler yazabilecek falan.
+
+830
+00:36:11,380 --> 00:36:16,900
+Tabii şeyde eğitim bölümlerinden bahsetme özelliği falan getirmeyi planlıyorum.
+
+831
+00:36:16,900 --> 00:36:18,380
+Çok değişik fikirlerim var orada.
+
+832
+00:36:18,820 --> 00:36:21,440
+Yaşayan bir ekosisteme doğru gidecek kod yazabilme.
+
+833
+00:36:21,640 --> 00:36:25,160
+Hani bunlar kolay yapılabilecek şeyler değil.
+
+834
+00:36:25,360 --> 00:36:30,780
+Bu fikir bile evet ben bunu yapılacaklar listesine alayım demem bile benim çok uzun sürüyor.
+
+835
+00:36:30,860 --> 00:36:32,540
+Çünkü arkasında durmam lazım.
+
+836
+00:36:32,680 --> 00:36:33,180
+Anladın mı abi?
+
+837
+00:36:33,280 --> 00:36:35,060
+Yani ben bunu geliştiririm.
+
+838
+00:36:35,160 --> 00:36:36,500
+Ben AI ile bunu planlarım.
+
+839
+00:36:36,540 --> 00:36:37,880
+Bir de ben kodlamacıyım zaten.
+
+840
+00:36:38,000 --> 00:36:39,300
+MRP'sini yazarım bunun.
+
+841
+00:36:39,940 --> 00:36:41,320
+Rule setini veririm.
+
+842
+00:36:41,440 --> 00:36:42,140
+Bu yapılır.
+
+843
+00:36:42,340 --> 00:36:43,860
+Hani tek satır kodla yazmam.
+
+844
+00:36:43,860 --> 00:36:49,320
+Ama ben yapay zekanın nimetlerinden bu şekilde zarar görmek istemiyorum.
+
+845
+00:36:49,420 --> 00:36:53,200
+Yani benim yapay zekanın nimetli benim bütün Ankaryalarımı kaldırsın istiyorum.
+
+846
+00:36:53,200 --> 00:36:55,020
+Yani hem sen körelmemen lazım.
+
+847
+00:36:55,200 --> 00:36:56,360
+Hem sen körelmemen lazım.
+
+848
+00:36:56,560 --> 00:36:59,680
+Hem de ürün kalitesiz olmaması gerekiyor.
+
+849
+00:36:59,720 --> 00:37:01,620
+Ürünüme benim odaklanmam lazım.
+
+850
+00:37:01,680 --> 00:37:03,960
+Şimdi bu bak şey yapmış olmak istemiyorum.
+
+851
+00:37:04,100 --> 00:37:06,280
+Şimdi mesela bu şeyi çok iyi anlatmak istiyorum Bora.
+
+852
+00:37:06,280 --> 00:37:12,040
+Yani idealinde yani kafamdaki ideal yapay zeka ya wipe coding körcül yani Türk körünün
+
+853
+00:37:12,040 --> 00:37:13,180
+wipe coding habitatı.
+
+854
+00:37:13,240 --> 00:37:14,480
+Bu bir hayal şu an tamam mı?
+
+855
+00:37:14,540 --> 00:37:15,860
+Ben bunu burada söylemiş oldum.
+
+856
+00:37:15,960 --> 00:37:19,320
+Ya bunun olurluğunun önünde acayip finansal engeller var.
+
+857
+00:37:19,440 --> 00:37:20,100
+Bunu biliyorum.
+
+858
+00:37:20,360 --> 00:37:23,240
+Fakat oluru gerçekte olurluğunun ne olduğunu söyleyeceğim.
+
+859
+00:37:23,620 --> 00:37:28,560
+Şimdi testiyle, dokümentasyonuyla kapsamlı bir uygulama geliştirmek için yani
+
+860
+00:37:28,560 --> 00:37:32,480
+kapsamlı bir uygulama geliştiricisinin 100 dolarlık bir planı kullandığını varsayıyorum.
+
+861
+00:37:32,600 --> 00:37:32,840
+Tamam mı?
+
+862
+00:37:32,840 --> 00:37:35,220
+Şu an bunların hepsi 100 dolarlık planlarla yapıyordur muhtemelen.
+
+863
+00:37:35,220 --> 00:37:41,600
+Şimdi eğer bu topluluk diyecekse ki EVD bizim işimize yarıyor.
+
+864
+00:37:41,700 --> 00:37:45,720
+İşte ne bileyim zero gram bizim işimize yarıyor.
+
+865
+00:37:45,720 --> 00:37:48,600
+Gerçi onu zaten markete dağıtığı için bir problem değil de.
+
+866
+00:37:48,680 --> 00:37:49,740
+Anlatabiliyor muyum kastetemi?
+
+867
+00:37:49,820 --> 00:37:51,240
+Bu uygulama bizim işimize yarıyor.
+
+868
+00:37:51,320 --> 00:37:52,680
+Şu uygulama bizim işimize yarıyor.
+
+869
+00:37:52,740 --> 00:37:56,540
+Bu erişilebilir olmayan bir şey artık erişilebilir bir çözüm olarak sunuyor diye
+
+870
+00:37:56,540 --> 00:38:00,760
+topluluk bir kanaat belirtiyorsa ki ben bunu görüyorum ve postalarda belirtiyor insanlar.
+
+871
+00:38:00,860 --> 00:38:02,400
+Teşekkür ediyorlar değil mi?
+
+872
+00:38:02,400 --> 00:38:04,840
+Evet geliştiricilere şey olması lazım.
+
+873
+00:38:04,840 --> 00:38:09,740
+Bunun gerçek bir yazılım döngüsünde o iş, o prosedürde yürümesi lazım.
+
+874
+00:38:09,820 --> 00:38:10,420
+Ne demek bu?
+
+875
+00:38:10,480 --> 00:38:12,380
+Bunun hakikaten testçisi olacak internet.
+
+876
+00:38:12,500 --> 00:38:13,500
+O kodu yazmayacaksın.
+
+877
+00:38:13,620 --> 00:38:14,960
+O zaman sen ona şey gönderecek.
+
+878
+00:38:15,080 --> 00:38:16,700
+Böyle yani bu mesela şu an beta grubu.
+
+879
+00:38:16,700 --> 00:38:18,320
+Case'ler vereceksin test edecek diye.
+
+880
+00:38:18,420 --> 00:38:20,660
+Evet bu beta grubunun önünde ama bu internet.
+
+881
+00:38:20,940 --> 00:38:23,540
+Evet evet yazılım geliştirme aşamasındayken test edeceksin.
+
+882
+00:38:23,540 --> 00:38:24,700
+Evet içeride olacak.
+
+883
+00:38:24,700 --> 00:38:26,280
+O kodu yazmayacaksın.
+
+884
+00:38:26,340 --> 00:38:29,640
+Atıyorum böyle 15 tane, 20 tane geliştiricim var.
+
+885
+00:38:29,740 --> 00:38:30,980
+Şimdi sayısını bileceğiz yani.
+
+886
+00:38:31,060 --> 00:38:32,700
+Türkiye'deki kan kaç gör yapıyor bu işi.
+
+887
+00:38:33,240 --> 00:38:35,300
+Bunlara diyeceksin ki senin mesain bu kadar.
+
+888
+00:38:35,520 --> 00:38:35,740
+Tamam mı?
+
+889
+00:38:35,740 --> 00:38:36,500
+O bilecek bunu çünkü.
+
+890
+00:38:36,560 --> 00:38:39,720
+Yani diyecek ki mesela ben haftada 5 saat wipe coding yapacağım.
+
+891
+00:38:39,780 --> 00:38:41,260
+İşte şu kadar dokümantasyon yapacağım.
+
+892
+00:38:41,340 --> 00:38:41,580
+Neyse.
+
+893
+00:38:41,580 --> 00:38:41,960
+Tamam mı?
+
+894
+00:38:42,000 --> 00:38:43,160
+Bu mesaisini bilecek.
+
+895
+00:38:43,240 --> 00:38:46,920
+Sen şimdi buna teoride başlangıçta çıkıyor çünkü bu uygulamalar şey dağıtılmayacağı için.
+
+896
+00:38:47,000 --> 00:38:47,860
+Ücret ödemeyeceksin.
+
+897
+00:38:48,000 --> 00:38:49,100
+Pratiklerine kazancı olacak.
+
+898
+00:38:49,400 --> 00:38:52,440
+Kendi kullandığı uygulamayı geliştirdiğini varsayıyorum şu an tamam mı?
+
+899
+00:38:52,500 --> 00:38:53,040
+İlk aşamada.
+
+900
+00:38:53,800 --> 00:38:56,860
+Topluluk kendi fonlarıyla, kendi fon ile bu bir fon olacak.
+
+901
+00:38:57,320 --> 00:38:58,460
+Bunları geliştirenler dahil.
+
+902
+00:38:58,520 --> 00:39:02,080
+Bu fon atıyorum işte ortalama 2000-2500 dolar mı arıyoruz?
+
+903
+00:39:02,760 --> 00:39:06,900
+iOS, Android, Mac ve Windows dört tarafa uygulama çıkartırken.
+
+904
+00:39:06,940 --> 00:39:07,840
+Cross platform olacak.
+
+905
+00:39:07,840 --> 00:39:09,880
+Tabii çoğu cross platform olacak.
+
+906
+00:39:09,880 --> 00:39:11,700
+Biz böyle 2000-2500 dolar mı arıyoruz?
+
+907
+00:39:11,740 --> 00:39:13,920
+Bu arada böyle bir para harcanabilir yani onu söyleyeyim yani.
+
+908
+00:39:14,000 --> 00:39:14,580
+Baktığın zaman.
+
+909
+00:39:14,680 --> 00:39:20,400
+Bizim hani şu kalite, bu çerçevesinin çizdiğimiz kalite düşünüldüğü zaman bu para dönecek.
+
+910
+00:39:20,520 --> 00:39:21,720
+Yani bu toplulukta dönecek.
+
+911
+00:39:21,820 --> 00:39:28,320
+Sen şimdi ilk aşamada geliştiricinin yani şey yapmasını istemiyorsan önce bu maliyetler karşılanacak.
+
+912
+00:39:28,360 --> 00:39:30,040
+Bu maliyetler de niye karşılanacak?
+
+913
+00:39:30,480 --> 00:39:35,820
+Çünkü sürdürülebilir olsun diye ve ürün yani zaten bu insanlar şu anda ceplerinden harcıyorlar bunu da.
+
+914
+00:39:35,820 --> 00:39:43,900
+Ürün geliştirilebilir, sürdürülebilir olsun ve dahasını da söyleyeyim kaç saat makine başında kalacağın insanlar bilsin.
+
+915
+00:39:43,980 --> 00:39:45,440
+Yani mesela bu da çok önemli.
+
+916
+00:39:45,740 --> 00:39:48,740
+Şimdi geliştirirken onlarca saat makinenin başında kalıyorsun.
+
+917
+00:39:48,880 --> 00:39:54,120
+Sonra o işte şey zamanı geldiği zaman o çok yorulduğun için sonraki sürümlerde.
+
+918
+00:39:54,120 --> 00:40:01,220
+Şimdi mesela yani iyi bir de Engin abi aşırı odaklanmış çalışıyor diye öyle oluyor ama normalde kimse onunla okuşuyor.
+
+919
+00:40:01,360 --> 00:40:02,680
+Oysa bu şekilde iyilenmez.
+
+920
+00:40:03,120 --> 00:40:04,660
+İyilenmemesi de beklenir bu arada.
+
+921
+00:40:04,800 --> 00:40:06,880
+Çünkü şeyi yok yani nasıl ifade edeyim.
+
+922
+00:40:06,960 --> 00:40:07,980
+Bu kastettiğim şey bir...
+
+923
+00:40:07,980 --> 00:40:10,240
+Engin abiyle zaten içinde kalan bir şeyler olmuş.
+
+924
+00:40:10,360 --> 00:40:11,500
+O ondan o kadar çok oldu.
+
+925
+00:40:11,500 --> 00:40:12,580
+Evet yılların yani şeyi var.
+
+926
+00:40:12,700 --> 00:40:16,340
+Adam yani demiş ki ya o yıllardır erişilebilir, video düzenleme oldu.
+
+927
+00:40:16,340 --> 00:40:17,500
+Dert etmiş bunu kendini.
+
+928
+00:40:17,500 --> 00:40:18,400
+Dert etmiş bu adam.
+
+929
+00:40:18,420 --> 00:40:20,220
+Zaten kendi problemini çözüyor.
+
+930
+00:40:20,220 --> 00:40:21,420
+Kendi problemini çözüyor.
+
+931
+00:40:21,420 --> 00:40:24,860
+Ama bu gidişat şey değil yani genelleştirilebilir değil.
+
+932
+00:40:24,960 --> 00:40:33,800
+Yani topluluğun böyle mail gruplarında sıraya girip ben teşekkür ediyorum, ben daha çok teşekkür ediyorum diyerek sıyırılabileceği bir şey değil yani bu.
+
+933
+00:40:34,000 --> 00:40:40,320
+Gerçekten biz Vibe Coding'den bir verim almak istiyorsak topluluk olarak oturacağız diyeceğiz ki hepimiz taşın altına elimizi koyacağız.
+
+934
+00:40:40,980 --> 00:40:44,180
+Komüniti kurulacak her şeyden önce bununla ilgili topluluğu kurulacak.
+
+935
+00:40:44,180 --> 00:40:47,200
+Bunun bir topluluğu olacak ve kim geliştirici, kim finansör?
+
+936
+00:40:47,280 --> 00:40:48,520
+Evet bir heyet olmasın lazım.
+
+937
+00:40:48,520 --> 00:40:52,220
+Kim finansör, kim ürün alanında işinde uzman bir heyet olması lazım.
+
+938
+00:40:52,380 --> 00:40:54,340
+Kimin ne yapacağına karar vermesi lazım.
+
+939
+00:40:54,860 --> 00:40:57,600
+Kod yazan test yapmayacak, test yapan kod yazmayacak.
+
+940
+00:40:57,720 --> 00:41:00,780
+Biri ürünleri yönetecek, biri şey anlatabiliyor muyum kastetimi?
+
+941
+00:41:01,000 --> 00:41:04,740
+Ya biri deli gibi böyle katır inadıyla böyle erişebilirlik denetçisi olacak.
+
+942
+00:41:04,900 --> 00:41:05,780
+Sadece o işi yapacak.
+
+943
+00:41:05,900 --> 00:41:07,680
+Hiçbir şekilde onay vermeyebilecek mesela.
+
+944
+00:41:07,860 --> 00:41:08,720
+Olmamış kardeşim.
+
+945
+00:41:08,720 --> 00:41:09,020
+Çıkmayacaksın bunu diyecekler.
+
+946
+00:41:09,020 --> 00:41:14,620
+Bütün komponent doğru çalışsa bile kardeşim bu körcülü kullanıcı deneyimine uymuyor deyip pat geri paslayabilecek onu.
+
+947
+00:41:14,620 --> 00:41:15,700
+Bunu çıkma diyecek.
+
+948
+00:41:15,700 --> 00:41:17,300
+Çünkü şundan da çıkmayacaksın bunu diyecek.
+
+949
+00:41:17,640 --> 00:41:19,440
+Ya bu arada bak mesela biz kızmıyormuşuz şimdi.
+
+950
+00:41:19,500 --> 00:41:21,640
+Apple'da mesela öyle saçma şeyler oluyor mesela.
+
+951
+00:41:21,820 --> 00:41:23,080
+Bak bu sefer Apple'ı öğrenmeyeceğim.
+
+952
+00:41:23,820 --> 00:41:27,220
+VoiceOver'da bir sürü saçma şeyler bunlar nasıl geçmiş iç testten diye.
+
+953
+00:41:27,300 --> 00:41:28,640
+Dalga geçiliyor mesela yani.
+
+954
+00:41:29,020 --> 00:41:30,980
+Evet engeller dalga geçiliyor gerçekten.
+
+955
+00:41:31,340 --> 00:41:32,700
+Ya mesela bunu biz yapıyoruz.
+
+956
+00:41:33,080 --> 00:41:34,400
+Gerçekten yapabiliriz yani.
+
+957
+00:41:34,400 --> 00:41:43,940
+Yani açıkçası yani insanların bir şey talep ederken kendi üzerlerine düşen sorumluluk hakkında bir şey olması lazım.
+
+958
+00:41:44,020 --> 00:41:45,200
+İdeal Valkoding budur.
+
+959
+00:41:45,320 --> 00:41:46,320
+Bu bir ütopya.
+
+960
+00:41:46,440 --> 00:41:47,240
+Benim hayalim.
+
+961
+00:41:47,300 --> 00:41:50,560
+Bu hayal ile uzak olduğumuz için de hani tabii kişisel mevzularım da var.
+
+962
+00:41:50,700 --> 00:41:52,860
+Hani bahsettim ya sana yazdan önce başlamam bu işe.
+
+963
+00:41:53,200 --> 00:41:54,600
+Başlamıyorum ama ideal...
+
+964
+00:41:54,600 --> 00:41:56,720
+Taboları var arkadaşın yazdan önce başlayamaz.
+
+965
+00:41:56,880 --> 00:41:57,100
+Evet.
+
+966
+00:41:57,400 --> 00:41:58,900
+İdeal, ideali bu yani.
+
+967
+00:41:58,900 --> 00:42:02,160
+Şimdi siz insanlar yani bu ideali bu.
+
+968
+00:42:02,280 --> 00:42:04,880
+Yani bizim ortalama böyle bir fonumuz her ay dönecek.
+
+969
+00:42:05,000 --> 00:42:07,000
+Bu insanlar sorumluluk sahibi olacaklar.
+
+970
+00:42:07,160 --> 00:42:09,680
+Bunlar bu fon çünkü bu fon kamu fonu olacak ya.
+
+971
+00:42:09,740 --> 00:42:10,720
+Kamunun kaynağı olacak.
+
+972
+00:42:10,820 --> 00:42:11,880
+Bu toplumun kaynağı olacak.
+
+973
+00:42:12,000 --> 00:42:16,120
+Bu fonu yönetecekleri için yani geliştirici ve şey olarak sorumluluk sahibi olacak.
+
+974
+00:42:16,300 --> 00:42:18,200
+Bak ürünler daha da nasıl kaliteli oluyor.
+
+975
+00:42:18,500 --> 00:42:19,380
+Yani çünkü böyle...
+
+976
+00:42:19,380 --> 00:42:21,880
+Hesap verecek çünkü adam anlatma o uygulamayı yaptığı için hesap...
+
+977
+00:42:21,880 --> 00:42:25,540
+Şimdi gönüllülük esaslı yapılınca teşekkür yetiyor ama sürdürülebilir değil.
+
+978
+00:42:25,540 --> 00:42:27,860
+Şimdi bir uygulama geliştiriyor.
+
+979
+00:42:27,860 --> 00:42:30,120
+Arkasından başka bir uygulama geliştiriyoruz.
+
+980
+00:42:30,320 --> 00:42:33,760
+Bu şey gibi hani sadece uygulama özelliğine gitmeyelim.
+
+981
+00:42:33,920 --> 00:42:37,040
+Topluluğumuzda çok ciddi bir müzik şeyi var biliyorsun.
+
+982
+00:42:37,140 --> 00:42:39,500
+Bir müzik yetenek yüksekliği var istatistik olarak.
+
+983
+00:42:39,620 --> 00:42:41,440
+Çok yüksek bir müzik yeteneğimiz var toplumunca.
+
+984
+00:42:41,560 --> 00:42:42,740
+Sese doyarlı sonuçlar.
+
+985
+00:42:42,840 --> 00:42:46,040
+Körüz, duyuyor, kulağın iyi, sesin iyi, onun iyi, bunun iyi.
+
+986
+00:42:46,320 --> 00:42:48,020
+Mesela bu aynı durum şeyde de geçer.
+
+987
+00:42:48,100 --> 00:42:49,660
+İlla bunu yazılım olarak düşünmeyelim.
+
+988
+00:42:49,780 --> 00:42:52,260
+Müzik üretimi konusunda da böyle bir sıkıntı var.
+
+989
+00:42:52,260 --> 00:42:56,840
+Mesela erişilebilir müzik üretimi konusunda da herkes dağınık bir şeyler yapıyor.
+
+990
+00:42:56,940 --> 00:42:57,300
+Anladın mı?
+
+991
+00:42:57,300 --> 00:42:59,660
+Rengi asit nota bir yandan çabalıyor.
+
+992
+00:42:59,940 --> 00:43:04,080
+İşte ne bileyim her öğrenci kendi notasını, kendi materyalini çözmeye çalışıyor.
+
+993
+00:43:04,320 --> 00:43:07,720
+Birileri benim Braille ekranım olsa benim müzik işlerim daha iyi gider diyor.
+
+994
+00:43:07,980 --> 00:43:10,380
+Birileri ben de notaları bastırmak istiyorum diyor.
+
+995
+00:43:10,640 --> 00:43:15,560
+Yani herkes kendi şeyinde, boşluğunda, herkes kendi yağında kalıyor.
+
+996
+00:43:15,620 --> 00:43:18,180
+Ama bunun da bir böyle hepimiz bir araya gelelim.
+
+997
+00:43:18,300 --> 00:43:19,840
+Şöyle bir topluluğumuz olsun.
+
+998
+00:43:19,840 --> 00:43:22,340
+Ve birbirimizi fonlayalım, toplayalım, şey yapalım.
+
+999
+00:43:22,420 --> 00:43:23,580
+Eğitim dünyasında da aynı.
+
+1000
+00:43:23,640 --> 00:43:25,860
+Eğitim için ayrı bir bölümde konuşacağız zaten ama.
+
+1001
+00:43:25,860 --> 00:43:30,580
+Camianın eğitilmesi konusunda da aslında aynı problemlerle karşı konuşacağız.
+
+1002
+00:43:30,700 --> 00:43:35,700
+Ya bu sadece hani diyorum ya, vibe coding tarafındaki bir sıkıntı değil.
+
+1003
+00:43:35,840 --> 00:43:42,140
+Bu bizim genel anlamda bir sıkıntımız ama vibe coding çok hızlı problem çözme potansiyeli olan bir alan bizim için.
+
+1004
+00:43:42,280 --> 00:43:44,220
+Ve bu alanın köreltilmemesi.
+
+1005
+00:43:44,220 --> 00:43:46,660
+Çünkü bir süre sonra bakın bunun da ruhu düşecek.
+
+1006
+00:43:46,780 --> 00:43:47,940
+Tabii ki uygulama geliştirmenin...
+
+1007
+00:43:47,940 --> 00:43:49,060
+Bunun da havası sönecek.
+
+1008
+00:43:49,140 --> 00:43:51,060
+İtibari olmayacak çünkü uygulama...
+
+1009
+00:43:51,060 --> 00:43:56,340
+Ciddi ciddi bu işlerle uğraşanlar dışında bazı insanlar için bu heves geçecek.
+
+1010
+00:43:56,480 --> 00:44:03,820
+Ama hevesi kalanlar bu işe ciddi ciddi mimari seviyete devam eden insanlar için bu iş o zaman işte bambaşka bir yerde olacak.
+
+1011
+00:44:03,820 --> 00:44:07,100
+Ben bunun da eğitimlerinin olması gerektiğini düşünüyorum.
+
+1012
+00:44:07,680 --> 00:44:11,100
+Henüz üzerinde çalıştığım yeni bir müfredat var.
+
+1013
+00:44:11,260 --> 00:44:13,520
+Ve tamamen bu şey üzerine abi.
+
+1014
+00:44:13,760 --> 00:44:15,000
+System Architecture üzerine.
+
+1015
+00:44:15,360 --> 00:44:16,840
+Yani Based System Architecture.
+
+1016
+00:44:17,040 --> 00:44:20,820
+Yani yapay zeka tabanlı sistem tasarımı, sistem mimarisi üzerine.
+
+1017
+00:44:20,820 --> 00:44:25,140
+Bu sadece programlama yani bir yazılım ürünü üzerinden değil.
+
+1018
+00:44:25,260 --> 00:44:30,120
+Baya bir kitap kurgularken dahi nasıl bir sistem yöneticisi olarak yaklaşmalı bir kör.
+
+1019
+00:44:30,240 --> 00:44:32,860
+Bunun üzerine bir çalışmam var şu anda benim.
+
+1020
+00:44:32,960 --> 00:44:36,380
+Çünkü artık ürünün ne olduğu çok önemli değil.
+
+1021
+00:44:36,620 --> 00:44:41,900
+Sistemin nasıl kullanıldığı, nasıl tasarlandığı, nasıl sürdürülebilir olduğu önemli ya artık.
+
+1022
+00:44:41,960 --> 00:44:44,320
+Product Manager kafasına girmek zorundayız.
+
+1023
+00:44:44,320 --> 00:44:44,940
+Evet öyle oldu.
+
+1024
+00:44:44,940 --> 00:44:52,580
+Hedefim önümüzdeki birkaç ay içerisinde körlere bu niteliği kazandırmaya çalışmak naçizane.
+
+1025
+00:44:52,700 --> 00:45:00,040
+Çünkü ben yönetim birleşim sistemleri okuduğum için proje yönetimi, ürün tasarımı, kalite yönetimi gibi birçok ders gördüm.
+
+1026
+00:45:00,120 --> 00:45:04,520
+Ve bunların çıklarının fark etmeden ben de bir şeyleri değiştirdiğini gördüm.
+
+1027
+00:45:04,600 --> 00:45:06,900
+Yani bunlar bana çok fayda sağlamış.
+
+1028
+00:45:06,980 --> 00:45:10,040
+Sevdiğim dersler olmayanlar da vardı içerisinde.
+
+1029
+00:45:10,680 --> 00:45:12,280
+Mesela şeyi sevmiyorum.
+
+1030
+00:45:12,400 --> 00:45:13,900
+Karar modelleri diye bir ders var.
+
+1031
+00:45:14,000 --> 00:45:14,540
+Nefret ediyorum.
+
+1032
+00:45:14,540 --> 00:45:16,780
+Sürekli kaldığım bir derstir o.
+
+1033
+00:45:16,900 --> 00:45:20,460
+Ama yani sonunda verdim ki mezun oldum.
+
+1034
+00:45:20,540 --> 00:45:21,120
+Bu nasıl sorun?
+
+1035
+00:45:21,280 --> 00:45:22,120
+Ya ne bileyim o.
+
+1036
+00:45:23,000 --> 00:45:24,660
+Bazen böyle boşa düşüyor insan.
+
+1037
+00:45:24,740 --> 00:45:25,320
+Verdin mi?
+
+1038
+00:45:25,380 --> 00:45:27,720
+Ama psikolojik olarak hala kaldım biliyor musun?
+
+1039
+00:45:27,960 --> 00:45:31,120
+Yani evet verdim ama yani ruhumda kaldı o.
+
+1040
+00:45:31,120 --> 00:45:32,000
+İşin de o şöyle oluyor.
+
+1041
+00:45:32,140 --> 00:45:35,120
+Zaten mesela böyle bir dersten bir iki.
+
+1042
+00:45:35,440 --> 00:45:36,620
+İkiden sonra şey oluyor artık.
+
+1043
+00:45:36,920 --> 00:45:38,100
+Verdikten sonra da ya.
+
+1044
+00:45:38,980 --> 00:45:41,560
+Onu vermemiş olabiliyorum lan ben bunu falan diyeyim.
+
+1045
+00:45:41,560 --> 00:45:42,120
+O ikiden sonra.
+
+1046
+00:45:42,120 --> 00:45:50,020
+Şimdi karar modellerinde mesela bu dedik ya işte ürün tasarlarken yazılım geliştirme yaşam döngüsünün ilk adımı problemi tanımlamak ya.
+
+1047
+00:45:50,120 --> 00:45:50,280
+Evet.
+
+1048
+00:45:50,280 --> 00:45:52,580
+Orada mesela çıkan kararlar var.
+
+1049
+00:45:52,720 --> 00:45:54,100
+Şu olacak şu olacak.
+
+1050
+00:45:54,220 --> 00:45:56,280
+Ondan sonra sıra geliyor sistem tasarımına.
+
+1051
+00:45:56,940 --> 00:45:58,940
+Orada önceliklendirmeye gidiyorsun.
+
+1052
+00:45:59,080 --> 00:46:01,180
+İşte orada karar modellerine ihtiyaç duyuyorsun.
+
+1053
+00:46:01,340 --> 00:46:01,640
+Mesela.
+
+1054
+00:46:01,780 --> 00:46:03,720
+Neyin neden öncelikli olması gerek?
+
+1055
+00:46:03,720 --> 00:46:08,280
+Şimdi biz dandık bir pizza sipariş uygulaması özelinde konuştum bunu ama.
+
+1056
+00:46:08,360 --> 00:46:11,620
+Kod özebilmede alınan kararlar çok büyük kararlar mesela.
+
+1057
+00:46:11,760 --> 00:46:13,960
+Çünkü platformun geneline etkilebilecek kararlar.
+
+1058
+00:46:14,040 --> 00:46:15,320
+Ürün belki basit gibi gözüküyor.
+
+1059
+00:46:15,400 --> 00:46:17,060
+Mesela giriyorlar eğitim dinliyorlar.
+
+1060
+00:46:17,180 --> 00:46:18,300
+İşte ne bileyim notunu alıyor.
+
+1061
+00:46:18,380 --> 00:46:19,500
+Varsa sorusunu soracak.
+
+1062
+00:46:19,640 --> 00:46:24,560
+Ama arkada o sağlamlığı temin edebilmek için çok fazla karar alıyoruz.
+
+1063
+00:46:24,560 --> 00:46:28,460
+Ve çok fazla fikiri eriyorum ya da ne bileyim bu fikiri onaylıyorum.
+
+1064
+00:46:28,660 --> 00:46:31,240
+İşte artifakt olarak üzerinde çalışıyorum falan.
+
+1065
+00:46:31,700 --> 00:46:35,420
+Bu disiplinin körler tarafından kazanılması lazım.
+
+1066
+00:46:35,660 --> 00:46:36,240
+Bu çok önemli.
+
+1067
+00:46:36,360 --> 00:46:37,420
+Bu büyük bir eksiklik.
+
+1068
+00:46:37,580 --> 00:46:39,480
+Tıpkı Mark'tan bilmeyen körler gibi.
+
+1069
+00:46:39,880 --> 00:46:41,260
+Büyük bir eksiklik.
+
+1070
+00:46:41,540 --> 00:46:44,500
+Ama bunun üzerine de gidilmesi lazım.
+
+1071
+00:46:44,600 --> 00:46:45,840
+Hele günümüzde.
+
+1072
+00:46:45,860 --> 00:46:48,420
+Ya şairler bile sistem mimarı oluyor abi artık ya.
+
+1073
+00:46:48,560 --> 00:46:50,780
+Hani o hale geldik artık anladın mı?
+
+1074
+00:46:50,780 --> 00:46:54,620
+Adam bütün planlı programını artık ayağıyla yapar hale gelmiş.
+
+1075
+00:46:54,780 --> 00:46:56,200
+Mesela şeyin kavgasını verdi.
+
+1076
+00:46:56,280 --> 00:46:57,020
+Geçen bir arkadaş.
+
+1077
+00:46:57,100 --> 00:46:59,020
+Front mühendisliği bir de ya diyor.
+
+1078
+00:47:01,580 --> 00:47:04,470
+Dedim oğlum Amerikan'ın oyunları bunlar.
+
+1079
+00:47:06,810 --> 00:47:08,450
+Ya işte Bora mesela.
+
+1080
+00:47:08,890 --> 00:47:10,750
+Ulan vibe coder neyin üzerine dönüyor?
+
+1081
+00:47:10,830 --> 00:47:11,050
+Değil mi?
+
+1082
+00:47:11,050 --> 00:47:13,350
+Yani bu mistik bir şey değil ki.
+
+1083
+00:47:13,490 --> 00:47:14,730
+Burada bir şey yazılıyor yani.
+
+1084
+00:47:14,750 --> 00:47:16,830
+PC PC protokolü falan mı kaldı diyor.
+
+1085
+00:47:16,890 --> 00:47:19,550
+Ulan bütün skill dosyaları bu şekilde yazılıyor.
+
+1086
+00:47:19,610 --> 00:47:19,970
+Bu şey.
+
+1087
+00:47:19,970 --> 00:47:23,890
+Workflow klasörleri, ruh zemli dosyaları bu şekilde yazılıyor.
+
+1088
+00:47:23,990 --> 00:47:25,190
+Eskiden şey vardı bu arada.
+
+1089
+00:47:25,290 --> 00:47:26,370
+HTML'li hak ya.
+
+1090
+00:47:26,430 --> 00:47:27,730
+HTML çok eskidi falan.
+
+1091
+00:47:30,720 --> 00:47:32,040
+HTML çok eskidi.
+
+1092
+00:47:32,680 --> 00:47:34,080
+HTML mi kaldı falan.
+
+1093
+00:47:34,240 --> 00:47:34,640
+Hadi ya.
+
+1094
+00:47:34,740 --> 00:47:36,300
+HTML nedir ya falan.
+
+1095
+00:47:36,380 --> 00:47:36,640
+Evet.
+
+1096
+00:47:37,120 --> 00:47:37,780
+Bunlar lecağı.
+
+1097
+00:47:37,840 --> 00:47:38,780
+Ama yani abi bak.
+
+1098
+00:47:39,300 --> 00:47:43,000
+Burada dediğim gibi körlerin bir eksikliğinin olduğunu.
+
+1099
+00:47:43,140 --> 00:47:46,420
+Tamam hani bizim camia için önemli olduğu için söylüyorum bu arada.
+
+1100
+00:47:46,420 --> 00:47:48,700
+Hani bana şey diyebilirsiniz dinleyiciler olarak.
+
+1101
+00:47:48,700 --> 00:47:52,520
+Sen kimsin lan düdük hani sen de tam da bizde mi eksik onu mu sorguluyorsun falan.
+
+1102
+00:47:52,620 --> 00:47:53,840
+Ben de de tam değil oğlum.
+
+1103
+00:47:53,920 --> 00:47:55,920
+Ama ben bunun birincindeyim.
+
+1104
+00:47:56,200 --> 00:47:59,520
+Ve bu konuda artık deli gibi şey araştırıyorum ya.
+
+1105
+00:47:59,620 --> 00:48:04,580
+Lan derslerin zamanında bu kadar üzerine düşmediğim konuların artık üzerine düşüyorum.
+
+1106
+00:48:04,700 --> 00:48:07,640
+Yani rapor yazma tekniklerinin üzerine düşüyorum.
+
+1107
+00:48:07,640 --> 00:48:10,100
+İşte spesifikasyonlar nasıl belirlenir.
+
+1108
+00:48:10,220 --> 00:48:11,440
+Proje standartları.
+
+1109
+00:48:11,620 --> 00:48:12,560
+Kural setleri.
+
+1110
+00:48:12,700 --> 00:48:13,020
+Ne bileyim.
+
+1111
+00:48:13,220 --> 00:48:13,640
+Sprintler.
+
+1112
+00:48:14,660 --> 00:48:15,840
+Hani o böyle döngü de var.
+
+1113
+00:48:15,900 --> 00:48:16,620
+İki haftalık döngü.
+
+1114
+00:48:16,620 --> 00:48:16,860
+Evet.
+
+1115
+00:48:17,020 --> 00:48:17,300
+Sprint.
+
+1116
+00:48:17,300 --> 00:48:19,200
+Ben şimdi mesela gündelik hayattan bir...
+
+1117
+00:48:19,200 --> 00:48:20,360
+Vipe coding'den böyle.
+
+1118
+00:48:20,560 --> 00:48:21,100
+Tamam mısın?
+
+1119
+00:48:21,180 --> 00:48:21,740
+Kodluyorsun.
+
+1120
+00:48:21,900 --> 00:48:23,420
+Ya şu özellik olsun ya.
+
+1121
+00:48:23,500 --> 00:48:24,400
+Çok iyi fikir ha.
+
+1122
+00:48:24,460 --> 00:48:25,460
+Dur bunu bir kodlatayım.
+
+1123
+00:48:25,540 --> 00:48:26,240
+Ve kodluyor da.
+
+1124
+00:48:26,340 --> 00:48:27,360
+Ve çalıştırıyor.
+
+1125
+00:48:27,460 --> 00:48:27,860
+Oluyor da.
+
+1126
+00:48:27,940 --> 00:48:28,460
+Çalışıyor da.
+
+1127
+00:48:28,500 --> 00:48:31,040
+Ama üç hafta sonra başka bir fikir aklına gelirse.
+
+1128
+00:48:31,040 --> 00:48:34,920
+Ve o daha önce geliştirmenle kullanıcı deneyimi bazında çelişse.
+
+1129
+00:48:35,000 --> 00:48:36,120
+İkincisi daha iyi bir fikir.
+
+1130
+00:48:36,240 --> 00:48:38,160
+Halbuki böyle mi çalışman lazım?
+
+1131
+00:48:38,320 --> 00:48:40,000
+Yani üstüne yaz, boz.
+
+1132
+00:48:40,100 --> 00:48:40,820
+Yaz, boz.
+
+1133
+00:48:40,920 --> 00:48:42,440
+Halbuki ne olması beklenir?
+
+1134
+00:48:42,520 --> 00:48:45,900
+Yani senin bir roadmap olur.
+
+1135
+00:48:47,590 --> 00:48:48,550
+Feizler olur.
+
+1136
+00:48:48,810 --> 00:48:49,050
+Evet.
+
+1137
+00:48:49,190 --> 00:48:51,750
+Yani mesela bu fezde bu olacak.
+
+1138
+00:48:51,870 --> 00:48:53,030
+Ve bu sürümde bu olacak.
+
+1139
+00:48:53,030 --> 00:48:56,050
+İşte ileriki sürümlerde yani wish listimiz bu.
+
+1140
+00:48:56,110 --> 00:48:57,250
+Bunları bekliyoruz falan.
+
+1141
+00:48:57,590 --> 00:48:59,150
+Yani böyle improvize.
+
+1142
+00:48:59,150 --> 00:49:01,750
+İnan bana ya mesela çoğu insan improvize.
+
+1143
+00:49:01,870 --> 00:49:04,670
+Bu arada bu körlere yaptığım bir işleri falan filan değil ya bu.
+
+1144
+00:49:04,750 --> 00:49:06,490
+Şu anda work coding bunun üstünde giriyor böyle.
+
+1145
+00:49:06,870 --> 00:49:08,530
+Şöyle bir buton olsa mesela.
+
+1146
+00:49:08,770 --> 00:49:10,370
+Şu çalıştırsa ne güzel olur be.
+
+1147
+00:49:10,470 --> 00:49:11,410
+Diyorlar değil mi insanlar?
+
+1148
+00:49:11,670 --> 00:49:12,670
+Ve kodlatıyorlar da.
+
+1149
+00:49:12,830 --> 00:49:15,630
+Sonra üç hafta sonra başka bir fikir ortaya çıkıyor ki.
+
+1150
+00:49:15,730 --> 00:49:19,410
+Onu kodlatması için başka bir şeyin üzerinden geçmesi lazım.
+
+1151
+00:49:19,410 --> 00:49:21,770
+Bu sefer hadi kaliteli bile kodlasan.
+
+1152
+00:49:21,850 --> 00:49:22,410
+Teknik yük.
+
+1153
+00:49:22,490 --> 00:49:24,370
+Onu tekrar refaktör edecek o kodu.
+
+1154
+00:49:24,450 --> 00:49:26,510
+Çünkü önceki fikirden kalan bir sürü şey var.
+
+1155
+00:49:26,570 --> 00:49:27,530
+Onu refaktör edecek.
+
+1156
+00:49:27,730 --> 00:49:28,490
+O bir maliyet.
+
+1157
+00:49:28,490 --> 00:49:30,670
+Bu arada token da bir maliyet sonuçta.
+
+1158
+00:49:31,150 --> 00:49:31,670
+Tabii canım.
+
+1159
+00:49:31,830 --> 00:49:34,510
+Mesela bak son dönemlerde şeye başladım abi.
+
+1160
+00:49:35,010 --> 00:49:36,570
+Stitch kullanmaya başlıyorum artık.
+
+1161
+00:49:36,810 --> 00:49:39,410
+Arayüz tasarımında Stitch'i kullanmaya başladım.
+
+1162
+00:49:39,510 --> 00:49:41,590
+Stitch.google.com üzerinden.
+
+1163
+00:49:41,690 --> 00:49:43,070
+Google'un bir yapay zeka ürünü bu da.
+
+1164
+00:49:43,510 --> 00:49:45,350
+Arayüz tasarlıyorsun burada.
+
+1165
+00:49:45,490 --> 00:49:47,010
+Arayüz kararlarını veriyorsun.
+
+1166
+00:49:47,010 --> 00:49:49,030
+Marka renkleri şunlar bunlar.
+
+1167
+00:49:49,030 --> 00:49:55,190
+Benim mesela kodlasa bilmenin marka renklerini öğrettiğim bir proje var.
+
+1168
+00:49:55,530 --> 00:50:03,410
+Bunun üzerinden mesela komponent tasarımları ne bileyim erişilebilirlik çıkıları sana react komponenti olarak da verebiliyor.
+
+1169
+00:50:03,410 --> 00:50:06,690
+Ne bileyim işte Figma dosyası olarak da veriyor.
+
+1170
+00:50:06,910 --> 00:50:08,990
+Ne bileyim YAML dosyası olarak da verebiliyor falan.
+
+1171
+00:50:09,130 --> 00:50:11,410
+Mesela MD dosyası olarak veriyor bana tamam mı?
+
+1172
+00:50:11,490 --> 00:50:13,250
+Ben MD dosyası olarak çıkı alıyorum bunu.
+
+1173
+00:50:13,370 --> 00:50:19,350
+O MD dosyasını projenin dokumentasyon klasörüne koyup işte şöyle bir panel ekleyeceğiz.
+
+1174
+00:50:19,350 --> 00:50:22,010
+Atıyorum işte atıyorum bildirimler sayfası.
+
+1175
+00:50:22,070 --> 00:50:29,910
+Bak tasarım butonlar, birinci renkler, ikinci renkler, arka plan renkleri, gölgelendirme renkleri hepsi et işaretiyle bahsediyor.
+
+1176
+00:50:29,930 --> 00:50:32,410
+Şu dosyadaki renk paletini kullanacağız.
+
+1177
+00:50:32,590 --> 00:50:41,290
+Bunların bile şu buton şöyle olsun dan çok daha karmaşık aslında sistem tasarımı işleri ve sonucu inanılmaz mükemmelleştiriyor.
+
+1178
+00:50:41,390 --> 00:50:42,570
+Yani öyle böyle değil.
+
+1179
+00:50:42,570 --> 00:50:49,210
+Ben görsel tasarım konusunda hani son bir yıldır belki çok iyi bir seviyeye gelmişimdir.
+
+1180
+00:50:49,270 --> 00:50:51,030
+Yapay zekayı işte tailwind'i öğrendim.
+
+1181
+00:50:51,110 --> 00:50:59,010
+Tasarım desenleri işte UI psikolojik işte karşılıklarını falan filan derken onları falan son bir yıldır falan ben iyiyim.
+
+1182
+00:50:59,130 --> 00:51:02,750
+Hani işte batuan'ı falan tailwind'i önlendirdik sonra tailwind çalışıyor.
+
+1183
+00:51:03,570 --> 00:51:10,190
+Hani son bir yıldır ben de iyiyim bu tarafta ama abi bilgili olmak inanılmaz fark ettiriyor.
+
+1184
+00:51:10,290 --> 00:51:11,670
+Karar verirken özellikle.
+
+1185
+00:51:11,670 --> 00:51:26,030
+Mesela kodlamacıların kendilerini özellikle bizim kör camiada Wipoder'ların alanlarındaki teknik bilgiler konusunda orta düzeyde belki de ortanın daha da üzerinde bir bilgi sahibi olmaları gerektiğini düşünüyorum.
+
+1186
+00:51:26,090 --> 00:51:27,570
+O disiplinler konusunda.
+
+1187
+00:51:27,690 --> 00:51:34,870
+Tabii onun da olabilmesi için kodlama eğitiminin toplulukta bir yaygınlığı bir kolay reşirebilirliği ulaşılabilirliği olması lazım.
+
+1188
+00:51:34,870 --> 00:51:38,810
+Ya bu tabii mesela bunu eğitim yayında konuşacağız tabii de Bora dediğim gibi.
+
+1189
+00:51:39,050 --> 00:51:43,850
+Hani ben bu işin biraz hep şu anda ütopik yani o idealini konuşan taraftayım ya şu anda hani.
+
+1190
+00:51:43,910 --> 00:51:45,570
+Sen bir de sosyolojik boyutuyla bakıyorsun bu işe.
+
+1191
+00:51:45,570 --> 00:51:45,870
+Evet yani ben çünkü bak.
+
+1192
+00:51:45,870 --> 00:51:47,870
+Yani toplumun buradan nasıl etkilenecek?
+
+1193
+00:51:47,870 --> 00:51:48,370
+Nasıl etkilenecek?
+
+1194
+00:51:48,370 --> 00:51:49,650
+Ya sen şimdi hep söylüyor.
+
+1195
+00:51:49,650 --> 00:51:51,170
+Ama ben sosyologsun ya sen de.
+
+1196
+00:51:51,290 --> 00:51:52,330
+Hayır hayır şöyle Bora.
+
+1197
+00:51:52,490 --> 00:51:56,290
+Bak gerçekten ya sen bunu eğitim yayında böyle içimi çok dökeceğim zaten.
+
+1198
+00:51:56,410 --> 00:51:57,990
+Çok yani hani dolu olduğu bir mevzu.
+
+1199
+00:51:57,990 --> 00:51:59,130
+Adam doldu beyler.
+
+1200
+00:51:59,210 --> 00:52:00,870
+Evet evet adam doldu beyler.
+
+1201
+00:52:00,950 --> 00:52:01,370
+Doldu.
+
+1202
+00:52:01,490 --> 00:52:01,950
+Doldu.
+
+1203
+00:52:01,990 --> 00:52:03,190
+Doldu hocam doldu.
+
+1204
+00:52:03,270 --> 00:52:04,090
+Oyuncu değişikliği şey.
+
+1205
+00:52:04,170 --> 00:52:05,130
+Çek Cumhuriyetim hocam.
+
+1206
+00:52:05,330 --> 00:52:05,730
+Yudvan Beyler.
+
+1207
+00:52:05,730 --> 00:52:06,990
+Çıkar hocam çıkar çıkar falan.
+
+1208
+00:52:08,370 --> 00:52:11,330
+Doldu hocam doldu oyuncu değişikliği hakkımız doldu.
+
+1209
+00:52:11,770 --> 00:52:14,450
+Şey şu arkadaşlar şimdi işin gerçeği şu.
+
+1210
+00:52:15,150 --> 00:52:17,290
+O yayında daha detaylı konuşacağım da mesela.
+
+1211
+00:52:17,650 --> 00:52:20,650
+Bunu en başta kendim dahil topluk için söylüyorum.
+
+1212
+00:52:20,810 --> 00:52:25,950
+Yani kendimi ayırmadan kesin biçimde politik bir şey söylemiyorum yani politik konuşmuyorum.
+
+1213
+00:52:25,950 --> 00:52:28,530
+Kendimi ayırmadığımdan emin olmanızı isterim.
+
+1214
+00:52:28,790 --> 00:52:36,710
+Arkadaşlar yani bizim yaptığımız işlere topluluk için yapmaya karar verdiğimiz işlere topluluk olarak emek ve para koymamız gerekiyor.
+
+1215
+00:52:37,810 --> 00:52:39,990
+Yani bu bir gerçek.
+
+1216
+00:52:40,210 --> 00:52:44,810
+Yani mesela örnek işte eğitimler mi tasarlanacak?
+
+1217
+00:52:44,930 --> 00:52:46,570
+Bunların bir finansmanı olması gerekiyor.
+
+1218
+00:52:46,750 --> 00:52:47,670
+Bunları konuşacağız.
+
+1219
+00:52:47,670 --> 00:52:52,090
+Örneğin bak böyle arada şeyler oluyor değil mi?
+
+1220
+00:52:52,150 --> 00:52:54,390
+Tartışmalar oluyor değil mi bu mail gruplarında?
+
+1221
+00:52:54,650 --> 00:52:56,150
+Körlük, sağlamcılık.
+
+1222
+00:52:57,490 --> 00:53:02,850
+Sağlamcılığı birileri etiket kendilerine yönelmiş bir saldırı olarak düşünüp refleks veriyorlar.
+
+1223
+00:53:02,930 --> 00:53:05,470
+Bir otizm tartışması olmuştu değil mi?
+
+1224
+00:53:05,550 --> 00:53:07,130
+Yani otizmle mücadele edilmez.
+
+1225
+00:53:07,290 --> 00:53:11,370
+Özür dilerim otizmle mücadele etme mevzusu üzerine.
+
+1226
+00:53:11,570 --> 00:53:13,210
+Aslında bu tartışmalar neden çıkıyor?
+
+1227
+00:53:13,210 --> 00:53:16,190
+Bu literatür burada tanınmıyor diye çıkıyor.
+
+1228
+00:53:16,250 --> 00:53:24,510
+Mesela bir yayın evi olsaydı ya da bu telifleri alabilecek bir organizasyonumuz olsaydı otursaydı 5-6 kişi bu kitapları çevirebilecek bir finansman olsaydı.
+
+1229
+00:53:24,590 --> 00:53:25,970
+Böyle onlarca alan var.
+
+1230
+00:53:26,150 --> 00:53:29,110
+İşte mesela bu onlarca işte matematik eğitimi, dil.
+
+1231
+00:53:29,270 --> 00:53:35,590
+Bakın bu topluluğun mesela çok iyi şekilde İngilizce öğrenebilecek imkanları yani dijital imkanları var şu anda.
+
+1232
+00:53:35,810 --> 00:53:39,410
+Bu imkanları bir araya getirecek çok büyük paralar değil bu arada arkadaşlar bunlar.
+
+1233
+00:53:39,410 --> 00:53:46,430
+Yani mesela hani inanılmaz büyük paralar değil ama sonuçta bir finansman yani tek kişinin, iki kişinin, üç kişinin altından kalkamayacağı şeyler.
+
+1234
+00:53:46,550 --> 00:53:50,990
+Bu finansman, bu finansmanların her alanda ihtiyacımız olan bir şey.
+
+1235
+00:53:51,070 --> 00:53:53,010
+Az önce wealth coding kısmından bahsettik mesela.
+
+1236
+00:53:53,250 --> 00:53:58,650
+Bu finansmanın ve emeğin bir arada yani ortaya konup üretime dökülmesi lazım.
+
+1237
+00:53:58,790 --> 00:54:03,010
+Yoksa bu şekilde yani insanlar bizim için görüntü bir şey yapsın biz de onlara teşekkür ederim.
+
+1238
+00:54:03,010 --> 00:54:05,630
+enerjileri olduğu sürece yapsınlar.
+
+1239
+00:54:06,130 --> 00:54:09,190
+Bu bir gerçek, gerçek bir çözüm değil, sürdürülebilir değil.
+
+1240
+00:54:09,290 --> 00:54:10,270
+Çünkü bir takvimi yok.
+
+1241
+00:54:10,490 --> 00:54:13,850
+Beş yıl sonra nereye gideceği belirsiz, çıktısı ölçülebilir değil.
+
+1242
+00:54:13,850 --> 00:54:15,790
+Hesap denilebilirlik yok her şeyden.
+
+1243
+00:54:15,810 --> 00:54:17,750
+Çıktısı yani ölçülebilir değil.
+
+1244
+00:54:17,870 --> 00:54:23,030
+Yani mesela bu hangi problemi çözdü, kaç kişi için çözdü bunu bilmiyoruz mesela.
+
+1245
+00:54:23,030 --> 00:54:25,830
+Bunu eğitim yayınlarında çok detaylı anlatacağım.
+
+1246
+00:54:25,910 --> 00:54:27,090
+Çok dolu olduğum bir mevzu.
+
+1247
+00:54:27,170 --> 00:54:32,590
+Ama arkadaşlar kabaca yani bu meseleleri artık yani birinin bizim için bir şey yapması,
+
+1248
+00:54:32,710 --> 00:54:35,750
+bizim de ona teşekkür etmemiz kolaylığında olmadığını,
+
+1249
+00:54:36,510 --> 00:54:40,590
+bunun emek ve para gerektirdiğini, finansman gerektirdiğini,
+
+1250
+00:54:40,930 --> 00:54:46,510
+hatta ve bu o kadar şey bir alandır ki, karşılıklı yürüyen bir şeydir ki.
+
+1251
+00:54:46,590 --> 00:54:50,610
+Mesela bir alanda emek koyucu olursun, öbür alanda finansör olursun.
+
+1252
+00:54:50,610 --> 00:54:57,550
+Yani bu şey değildir yani böyle tek taraflı bir yerden bir yere akan bir iş değildir yani.
+
+1253
+00:54:57,690 --> 00:54:59,590
+Sen bir iş için finans koyarsın.
+
+1254
+00:54:59,670 --> 00:55:04,190
+Başka bir alandaki üretimde teknik becerini, uzmanlığını ortaya koyarsın.
+
+1255
+00:55:04,270 --> 00:55:10,390
+Bizim o kadar fazla alanda bu işi emekle parayı, finansı bir araya getirmemiz gerekiyor.
+
+1256
+00:55:10,470 --> 00:55:11,510
+Çok büyük paralar değil.
+
+1257
+00:55:11,610 --> 00:55:15,430
+Yani çok büyük paralar değil derken evet çok büyük paralar değil.
+
+1258
+00:55:15,430 --> 00:55:19,170
+Yani tek kişi için, bir kişi için, iki kişi için, on kişi için çok büyük paralar ama
+
+1259
+00:55:19,170 --> 00:55:23,830
+bir kamu ortaya çıktığında, bir kamu inisiyatifi ortaya çıktığında toparlanabilecek şeyler.
+
+1260
+00:55:24,010 --> 00:55:26,110
+Bir de bunu başka bir zaman daha da söylemiştim.
+
+1261
+00:55:26,770 --> 00:55:30,070
+Biz kendi işlerimizi biraz finanse etmeyi öğrenir bilirsek,
+
+1262
+00:55:30,150 --> 00:55:33,390
+ya çok büyük finansman, büyük kaynaklar elde bulamasak,
+
+1263
+00:55:33,530 --> 00:55:37,310
+kamudan bir şey talep ettiğimizde elimizde gerçek bir şey olur.
+
+1264
+00:55:37,410 --> 00:55:41,310
+Yani biz kendi imkanlarımızı da buraya kadar getirdik topluluk olarak diye.
+
+1265
+00:55:41,310 --> 00:55:42,530
+daha fazlasını yapabiliriz.
+
+1266
+00:55:42,530 --> 00:55:44,490
+Çünkü örnek var ya, bu kadarını yapabildik.
+
+1267
+00:55:44,570 --> 00:55:45,030
+Çalışıyor.
+
+1268
+00:55:45,130 --> 00:55:51,090
+Ama daha iyi olması için şu ölçekte, şu zamanda, projelendirilmiş şekilde bu finansmana ihtiyacımız var diye.
+
+1269
+00:55:51,170 --> 00:55:54,550
+Ya bu mesele de bir bariyeri açmamız lazım topluluk olarak.
+
+1270
+00:55:54,710 --> 00:55:58,210
+Onu, o eğitim yayınlarında çok detaylı tartışacağım.
+
+1271
+00:55:58,430 --> 00:56:00,910
+Ki bunu mesela konuşmak hiç gündemimizde yok.
+
+1272
+00:56:01,030 --> 00:56:02,530
+Buna biz oturup komplement konuşacağız bugün.
+
+1273
+00:56:02,750 --> 00:56:05,190
+Bugün zaten hastalık sonrası da biraz doğal oldu abi.
+
+1274
+00:56:05,190 --> 00:56:07,170
+O yüzden böyle genel geçer.
+
+1275
+00:56:07,510 --> 00:56:09,010
+Onun için yani insanların...
+
+1276
+00:56:09,010 --> 00:56:10,790
+Dokuz yayın sitemi böyle şeyler.
+
+1277
+00:56:12,150 --> 00:56:13,370
+Bu gerçek.
+
+1278
+00:56:13,570 --> 00:56:15,630
+Yani bizim üzerimize düşen sorumluluk neyse,
+
+1279
+00:56:15,790 --> 00:56:17,990
+o sorumluluğu hep beraber yerine getirmemiz lazım.
+
+1280
+00:56:18,110 --> 00:56:19,730
+O şey döngüsünden çıkalım yani.
+
+1281
+00:56:19,830 --> 00:56:22,130
+Çıkmayı ben isterim açıkçası topluluk için.
+
+1282
+00:56:22,330 --> 00:56:23,590
+Yani birileri gönüllü bir şey yapacak.
+
+1283
+00:56:23,710 --> 00:56:24,870
+Sen de ona teşekkür edeceksin.
+
+1284
+00:56:25,010 --> 00:56:25,670
+Sonra bir daha.
+
+1285
+00:56:25,690 --> 00:56:27,510
+Tam olarak görüşlerini alamasam da,
+
+1286
+00:56:27,590 --> 00:56:31,410
+mesela bakın toplulukta fark yaratmak ne kadar önemli diye konuşuyoruz ya,
+
+1287
+00:56:31,590 --> 00:56:32,710
+tam görüşlerini alamadım.
+
+1288
+00:56:32,810 --> 00:56:34,570
+Onunla alakalı da bir şey alacağım,
+
+1289
+00:56:34,570 --> 00:56:35,570
+görüş alacağım ondan.
+
+1290
+00:56:36,330 --> 00:56:38,830
+Bugün öğrencilerimden bir tanesiyle konuştum.
+
+1291
+00:56:39,150 --> 00:56:42,530
+Bu Mark Doğan eğitimini alan arkadaşlardan bir tanesiyle konuştum.
+
+1292
+00:56:42,590 --> 00:56:45,810
+Adam çatır çatır şu anda kovut satırı kullanıyor, tamam mı?
+
+1293
+00:56:45,830 --> 00:56:46,230
+Tabii ki.
+
+1294
+00:56:46,810 --> 00:56:49,670
+Ve ne kadar pratik olduğunu,
+
+1295
+00:56:49,970 --> 00:56:52,150
+zaten mantığını kavramak üzere olduğunu,
+
+1296
+00:56:52,970 --> 00:56:57,770
+hani gerçekten birkaç kelime öğrenmekten ibaret olduğunu falan söyledi.
+
+1297
+00:56:57,770 --> 00:57:01,950
+hani gerçekten şey yapmak lazım.
+
+1298
+00:57:02,350 --> 00:57:07,870
+Birbirimizin ne kadar büyük etkileyicisi olduğunu unutmadan bir şeyler yapmak lazım.
+
+1299
+00:57:08,030 --> 00:57:11,450
+Hani burada söylenenin tam aksi bir durum ortaya çıkıyor.
+
+1300
+00:57:11,570 --> 00:57:17,030
+Gerçekten yakında bunun da ispatlarıyla sizlere bu konuda bir sunum yapacağımı düşünüyorum.
+
+1301
+00:57:17,030 --> 00:57:18,150
+Yani öyle bir fikrim var.
+
+1302
+00:57:18,290 --> 00:57:19,490
+Ya şey Bora.
+
+1303
+00:57:20,250 --> 00:57:27,390
+Gerçek çıktılarla neyin ne olduğunu göstermek için çok güzel bir fırsat yaratmayı düşünüyorum.
+
+1304
+00:57:27,530 --> 00:57:28,190
+İnşallah olacak.
+
+1305
+00:57:28,590 --> 00:57:32,150
+Ve ben de bununla alakalı bütün gerçek fikirleri sizlerle paylaşacağım.
+
+1306
+00:57:32,150 --> 00:57:35,590
+Burada şey yani Bora, o yayınlarda özellikle söyleyeceğim.
+
+1307
+00:57:35,810 --> 00:57:39,610
+Yani bunu bahsettiğim, böyle biraz spontane bir bahsettiğim.
+
+1308
+00:57:39,890 --> 00:57:41,950
+Meselenin de bazı etik sınırları var.
+
+1309
+00:57:42,250 --> 00:57:46,690
+Yani bazı insanlar burada emek sermaye arasındaki ilişkinin nasıl,
+
+1310
+00:57:46,830 --> 00:57:49,150
+hangi etikte kurulacağını tartışmak isteyecekler.
+
+1311
+00:57:49,310 --> 00:57:51,750
+Benim zaten arzu ettiğim şeylerden bir tanesi bu.
+
+1312
+00:57:51,970 --> 00:57:53,310
+Yani bu nereye gidebilir?
+
+1313
+00:57:54,290 --> 00:57:59,410
+Topluluğun kamusal faydasının dışında zarar verici bir yere gitmesinin önüne nasıl geçinebilir?
+
+1314
+00:57:59,410 --> 00:58:03,070
+Yani burada şeffaf bir tartışmanın önünü açmamız lazım.
+
+1315
+00:58:03,230 --> 00:58:08,110
+Ama şeyden kurtularak, yani böyle aşırı bir naif bir şey var insanlarda.
+
+1316
+00:58:08,250 --> 00:58:11,330
+Yani nasıl ifade edebilirim bunu?
+
+1317
+00:58:12,170 --> 00:58:13,670
+İncitmeden ve incinmeden.
+
+1318
+00:58:14,820 --> 00:58:18,880
+Ortaya bir ürün çıkartmak kolay bir şey değil arkadaşlar.
+
+1319
+00:58:19,060 --> 00:58:22,600
+Yani Türkiye'de, hani İskandinav ülkesinin körü değilsiniz.
+
+1320
+00:58:22,820 --> 00:58:26,500
+Türkiye'de ortaya bir ürün çıkartmak kolay değil.
+
+1321
+00:58:26,500 --> 00:58:30,000
+Birbirimize gerçekten destek olacak mıyız, olmayacak mıyız?
+
+1322
+00:58:30,060 --> 00:58:35,820
+Onun kararını hep beraber bir noktadan sonra vermemiz gerekecek diye tahmin ediyorum.
+
+1323
+00:58:35,980 --> 00:58:36,660
+Ya bunu da o zaman...
+
+1324
+00:58:36,660 --> 00:58:40,560
+Mesela şey de olabilir abi, şimdi bu tartışmalar şuraya da götürebilir bu işi.
+
+1325
+00:58:40,700 --> 00:58:42,540
+Benim en büyük endişelerimden biri de şu.
+
+1326
+00:58:42,660 --> 00:58:44,360
+Ne var lan? Zaten biz ürün geliştiriyoruz.
+
+1327
+00:58:44,440 --> 00:58:45,720
+Bir şeyler yapıyoruz, paylaşıyoruz.
+
+1328
+00:58:45,800 --> 00:58:46,820
+Bizden talep ediyorlar.
+
+1329
+00:58:46,940 --> 00:58:48,500
+Biz zaten bunları geliştiriyoruz.
+
+1330
+00:58:49,140 --> 00:58:52,140
+Gerek web projectle, gerek kodlama bilgimizi de geliştirip paylaşıyoruz.
+
+1331
+00:58:52,140 --> 00:58:59,140
+Hani niye böyle bir aksiyonda girilsin ki fikri de ortaya çok ağır bir şekilde baskılanabilir, pompalanabilir.
+
+1332
+00:58:59,880 --> 00:59:03,680
+Hani bunlar tabii tartışılmadan, konuşulmadan nereye gideceği görülmeyecek şeyler.
+
+1333
+00:59:03,800 --> 00:59:05,240
+Çok ucu açık şeyler çünkü bunlar.
+
+1334
+00:59:05,400 --> 00:59:06,640
+Evet, evet, evet. Onu soruyorum zaten.
+
+1335
+00:59:06,780 --> 00:59:09,380
+Yani çünkü burada mesela bazı etik şeyler de var.
+
+1336
+00:59:09,380 --> 00:59:17,380
+Çünkü siz, yani normalde bir iş modeli ortaya koymanın finansal gerekliliği olduğu gibi,
+
+1337
+00:59:17,560 --> 00:59:22,000
+yani bir finansal gereklilikle ilgili bir şeydir bir iş modeli ortaya koymak.
+
+1338
+00:59:22,080 --> 00:59:29,980
+Ama bir yerden sonra ortaya koyduğun iş modeli toplulukta belli insanların aleyhine işleyen bir finansal çarkta olmamalı.
+
+1339
+00:59:29,980 --> 00:59:34,580
+Onu, yani orada çekinceleri, o çok dağıl bu arada olur bu insanların.
+
+1340
+00:59:34,660 --> 00:59:36,380
+Yani benim de var, senin de var.
+
+1341
+00:59:36,640 --> 00:59:37,980
+Onu nasıl engelleyebiliriz?
+
+1342
+00:59:38,740 --> 00:59:41,240
+Ama bunların konuşulması gerekiyor işte.
+
+1343
+00:59:41,440 --> 00:59:53,180
+Yani bizim 20-25 yıllık işte bilişim deneyimi, topluluk deneyimi sonunda geldiğimiz nokta,
+
+1344
+00:59:53,300 --> 00:59:56,520
+tek tek kalifiye insanlar var, gerçekten var toplulukta.
+
+1345
+00:59:56,520 --> 01:00:03,740
+Fakat insanların iş yapma ve bu işten fayda görme konusundaki alışkanlıkları kötü oturmuş.
+
+1346
+01:00:03,940 --> 01:00:13,760
+Yani gönüllülük, mesela şey bile, gönüllülüğün algılanışı bile bizde biraz problemli birçok açıdan.
+
+1347
+01:00:13,960 --> 01:00:16,400
+Bunları o eğitim yayınlarında çok...
+
+1348
+01:00:16,400 --> 01:00:19,680
+Hani sırtımız sıvazlansın yeter, motivasyonu bizde çok fazla var.
+
+1349
+01:00:19,680 --> 01:00:21,140
+Evet, gönüllülük bu değil mesela.
+
+1350
+01:00:21,140 --> 01:00:27,140
+Yani bunu çok nazik bir şekilde söylemiştim, bir posta kurumun bir şeyinde.
+
+1351
+01:00:27,640 --> 01:00:29,620
+Orada çok kötü bir ilişki var, tamam mı?
+
+1352
+01:00:29,700 --> 01:00:36,040
+Yani mesela gönüllü iş yapanla o gönüllü yapılan işten faydalanan insanlar arasında acayip adı konulmamış.
+
+1353
+01:00:36,180 --> 01:00:40,280
+Ama iki tarafında çok iyi bildiği bir bağlantı var, bir ilişki var.
+
+1354
+01:00:40,360 --> 01:00:45,620
+O ilişki o kadar aslında kötü bir ilişki ki, biraz böyle sezdirmek istediğim nazik bir şekilde.
+
+1355
+01:00:46,320 --> 01:00:48,200
+Galiba da başardım diye düşünüyorum.
+
+1356
+01:00:48,280 --> 01:00:52,280
+Yani bir taraf kendini iyi hissediyor, sırtını sıvazlanmış hissediyor.
+
+1357
+01:00:52,360 --> 01:00:53,660
+O kendini değerli hissediyor.
+
+1358
+01:00:53,740 --> 01:00:55,800
+Bir taraf işi görülmüş hissediyor.
+
+1359
+01:00:55,920 --> 01:00:56,620
+İkisi de aslında...
+
+1360
+01:00:57,320 --> 01:00:59,540
+Çıkarcı sıvazlama gibi bir şey var ortada.
+
+1361
+01:00:59,540 --> 01:01:01,840
+Hayır, bunu çıkarcılık da demek istemiyorum, tamam mı?
+
+1362
+01:01:01,840 --> 01:01:02,240
+Hayır, hayır.
+
+1363
+01:01:02,480 --> 01:01:07,420
+Kastım şu, bu söz biraz talihsiz bir söz ama kastım şu.
+
+1364
+01:01:07,600 --> 01:01:09,580
+Mesela sen bir şey geliştiriyorsun benim için.
+
+1365
+01:01:09,860 --> 01:01:14,460
+Ben biliyorum ki ben senin sırtını sıvazladığım sürece sen onu geliştirmeye devam edeceksin.
+
+1366
+01:01:14,460 --> 01:01:17,000
+Senin yakıtın bu, tamam mı?
+
+1367
+01:01:17,100 --> 01:01:18,720
+Yani senin motivi...
+
+1368
+01:01:18,720 --> 01:01:21,280
+Çıkarcı sıvazlama derken bunu kastediyorum.
+
+1369
+01:01:21,360 --> 01:01:23,760
+Çünkü benim de çıkarım var ya, senin sırtını sıvazlayacağım.
+
+1370
+01:01:24,100 --> 01:01:25,680
+Sen benim problemlerimi çözeceksin.
+
+1371
+01:01:25,860 --> 01:01:26,840
+Aferin sana Mustafa.
+
+1372
+01:01:27,100 --> 01:01:29,160
+Canım Mustafa'm, canım Mustafa'm.
+
+1373
+01:01:29,160 --> 01:01:30,800
+Sen çöz benim problemimi.
+
+1374
+01:01:30,960 --> 01:01:31,700
+Helal olsun sana.
+
+1375
+01:01:31,800 --> 01:01:33,480
+Yürü be Mustafa, kim tutar seni paşam?
+
+1376
+01:01:33,600 --> 01:01:35,520
+Ama burada şey var işte Bora.
+
+1377
+01:01:35,700 --> 01:01:37,260
+Burada yani insanlar bunu...
+
+1378
+01:01:37,260 --> 01:01:40,060
+Ben bunu söylerken şunu söylemek istemiyorum.
+
+1379
+01:01:40,200 --> 01:01:42,460
+Yani insanlar kötü niyetli oldukları için olmuyor bu.
+
+1380
+01:01:42,460 --> 01:01:46,420
+Bu ilişki bir kere böyle kurulduğu için bu toplulukta.
+
+1381
+01:01:46,520 --> 01:01:47,160
+Böyle kötü kurulduğu için.
+
+1382
+01:01:47,160 --> 01:01:49,660
+Ama sadece topluluğu suçlamak da doğru değil bu arada.
+
+1383
+01:01:49,820 --> 01:01:51,680
+Yani bizim imkanlarımız gereği.
+
+1384
+01:01:51,940 --> 01:01:53,820
+Yani şimdi bak bu tabii burada mesela...
+
+1385
+01:01:53,820 --> 01:01:57,660
+Abi sosyal, şimdi sosyal devlet politikaları gereği de mi böyle?
+
+1386
+01:01:57,660 --> 01:02:01,720
+Evet böyle çünkü yani bu topluluk kendi başına bırakılmış.
+
+1387
+01:02:02,320 --> 01:02:05,300
+Aslında Türk körü düşünülenden daha fazla şeyi...
+
+1388
+01:02:05,300 --> 01:02:10,020
+Yani biz burada eleştirsek de biraz kıssan etsek de çok fazla şeyi yapmış bir topluluk.
+
+1389
+01:02:10,100 --> 01:02:14,600
+Yani aslında sosyal politika olarak desteklenmemiş bir topluluk.
+
+1390
+01:02:14,780 --> 01:02:17,960
+O yüzden de bazı pratikler gelişmiş durumda.
+
+1391
+01:02:18,020 --> 01:02:18,520
+Anlatabiliyor muyum?
+
+1392
+01:02:18,600 --> 01:02:20,160
+O pratikler yani kastettiğim o.
+
+1393
+01:02:20,460 --> 01:02:21,220
+Ama iyi değil.
+
+1394
+01:02:21,360 --> 01:02:22,680
+Yani iki tarafa da zarar veriyor.
+
+1395
+01:02:22,760 --> 01:02:23,880
+Yani onu söylemeye çalışıyorum.
+
+1396
+01:02:23,880 --> 01:02:25,640
+Bir tarafı geliştirmiyor.
+
+1397
+01:02:25,960 --> 01:02:27,840
+Bir tarafı da ilerletmiyor aslında.
+
+1398
+01:02:28,160 --> 01:02:29,640
+İki tarafı da şey yapıyor.
+
+1399
+01:02:29,840 --> 01:02:30,920
+Kısır döngüye sokuyor.
+
+1400
+01:02:30,920 --> 01:02:31,060
+Kısır döngüye sokuyor.
+
+1401
+01:02:31,120 --> 01:02:32,320
+Ve bu iyi bir şey değil.
+
+1402
+01:02:32,780 --> 01:02:36,760
+Ve sonunda geldiğimiz noktada...
+
+1403
+01:02:36,760 --> 01:02:38,920
+Yani ben şey yapıyorum.
+
+1404
+01:02:40,540 --> 01:02:43,160
+Arkadaşlar bunların bir kısmı kısmen önyargı olabilir.
+
+1405
+01:02:43,360 --> 01:02:45,700
+Yani kalk ben bunları ampirik olarak gösteremiyorum şu anda.
+
+1406
+01:02:46,020 --> 01:02:47,680
+Bir gün göstereceğim tabii de.
+
+1407
+01:02:47,920 --> 01:02:48,880
+Şimdilik gösteremiyorum.
+
+1408
+01:02:49,000 --> 01:02:53,760
+Ama ben mesela eposta gruplarında alt metinlerde o kadar fazla şey fark edebiliyorum ki.
+
+1409
+01:02:53,760 --> 01:02:56,800
+Bu toplulukta yani benim de içinde bulunduğum...
+
+1410
+01:02:56,800 --> 01:02:58,520
+Ya dedim ya kendimi dışarıda tutmuyorum.
+
+1411
+01:02:59,100 --> 01:03:05,800
+Birbirimizle olan ilişkilerimizle o kadar net çalışan, sosyal kuramda yeri olan ilişkiler fark ediyorum ki.
+
+1412
+01:03:05,920 --> 01:03:07,360
+Bu o kadar açık, net bir şeyim de.
+
+1413
+01:03:07,900 --> 01:03:08,840
+Üzücü yani.
+
+1414
+01:03:09,000 --> 01:03:10,160
+Onu söylemek istiyorum.
+
+1415
+01:03:10,320 --> 01:03:17,220
+Bu birbirimize karşı ilişkilerimiz yeterince şeffaf değil, yeterince özgüvenli değil.
+
+1416
+01:03:17,640 --> 01:03:20,100
+Yeterince geliştirici, destekleyici değil.
+
+1417
+01:03:20,100 --> 01:03:29,000
+Yani neden bu toplulukta bu topluluğun çok büyük bir kısmı yabancı diliye ihtiyaç duyarken bu dili bilmiyor mesela, kullanamıyor.
+
+1418
+01:03:29,760 --> 01:03:32,260
+Neden matematikte yine aynı şekilde?
+
+1419
+01:03:32,400 --> 01:03:35,840
+Ya mesela Türkçe basitken ana dilin gibi diye düşünüyorsun.
+
+1420
+01:03:35,980 --> 01:03:37,560
+Ama orada da mesela eksik.
+
+1421
+01:03:37,560 --> 01:03:48,760
+Yani onun için bizim bütün eğitim, bilgi meseleleri başta olmak üzere bu meseleleri baştan ele alıp, şeffaf biçimde ele alıp, bir iş modeline ihtiyacımız var.
+
+1422
+01:03:48,900 --> 01:03:50,680
+Belki ben hata yapıyorumdur.
+
+1423
+01:03:50,800 --> 01:03:55,900
+Yani emek ve finans ilişkisi benim tasavvur ettiğim gibi kurulmamalıdır.
+
+1424
+01:03:55,980 --> 01:03:56,460
+Bilemiyorum.
+
+1425
+01:03:56,580 --> 01:03:57,440
+Tartışmak lazım.
+
+1426
+01:03:57,540 --> 01:03:59,320
+Ama tartışmak lazım işte.
+
+1427
+01:03:59,320 --> 01:04:04,420
+Yani bu şekilde yani biri bizim için bir şey yaptı, biz de ona teşekkür edik.
+
+1428
+01:04:04,520 --> 01:04:06,300
+Yarın bir daha oldu, bir daha teşekkür edik.
+
+1429
+01:04:06,380 --> 01:04:09,680
+Böyle yıllar geçtiği sürece hiçbir şey tartışmamış olacağız.
+
+1430
+01:04:09,880 --> 01:04:11,120
+Yani mesele bu.
+
+1431
+01:04:11,280 --> 01:04:11,520
+Evet.
+
+1432
+01:04:11,800 --> 01:04:13,800
+Ben burada şunu düşünüyorum abi.
+
+1433
+01:04:13,940 --> 01:04:21,380
+Şimdi bizim söylediğimiz her şey bu tarz konularda, şimdi bu toplumun bam teline basan konular bunlar biliyorsun.
+
+1434
+01:04:21,380 --> 01:04:26,960
+Yani aslında kimsenin konuşmak istemediği, örtü kalmasını istediği konular bunlar.
+
+1435
+01:04:27,080 --> 01:04:27,800
+Biz bunlardan bahsediyoruz.
+
+1436
+01:04:27,800 --> 01:04:30,240
+Çünkü İngilizce insanları bak ben bunu anlayabiliyorum.
+
+1437
+01:04:30,240 --> 01:04:35,160
+Evet yani sanki eleştiriyormuşuz gibi, sanki işte aşağılıyormuşuz gibi ne bileyim.
+
+1438
+01:04:35,240 --> 01:04:40,520
+Biz sihirbazızda bunlar mugglemış gibi falan hani bir şey söylüyormuşuz gibi düşünülüyor.
+
+1439
+01:04:40,700 --> 01:04:42,160
+Ben de anlıyorum.
+
+1440
+01:04:42,280 --> 01:04:44,400
+Çünkü o topluluğun içinde biriyim.
+
+1441
+01:04:44,420 --> 01:04:44,660
+Evet.
+
+1442
+01:04:44,660 --> 01:04:48,800
+Sonuçta ben bu topluluğu piramidin tepesinde olan bir insan değilim ki.
+
+1443
+01:04:48,800 --> 01:04:51,800
+Yani beni kim ne yapsın baktığın zaman normalde.
+
+1444
+01:04:51,840 --> 01:04:55,560
+Ben sadece farklı bir girişimin peşinden koşan bir körüm.
+
+1445
+01:04:55,660 --> 01:05:01,400
+Bunun dışında benim herhangi bir şekilde beni özel kılan bir yanım yok baktığın zaman.
+
+1446
+01:05:01,600 --> 01:05:08,440
+Ama fark ettiğim, tecrübe ettiğim şeyler, senin tecrübelerinde, senin fark ettiğinde paralel şeyler benim de hep.
+
+1447
+01:05:08,520 --> 01:05:13,120
+Zaten bizim fikir birliğimizin bu kadar örtüşmesinin sebebi de buydu.
+
+1448
+01:05:13,120 --> 01:05:18,740
+Yani farklı yollardan geçip aynı sonuçlara varma yolculuğu bizi bir araya getirdi biliyorsun.
+
+1449
+01:05:19,120 --> 01:05:21,880
+Şimdi şey gibi Mustafa'yla dostluğumuzu iade ediyoruz.
+
+1450
+01:05:22,020 --> 01:05:22,520
+Nereden?
+
+1451
+01:05:23,020 --> 01:05:25,180
+Kaçma sapan bir yere doğru gidiyor şu anda bu.
+
+1452
+01:05:25,180 --> 01:05:26,820
+Şimdi sen anlat ben bir...
+
+1453
+01:05:26,820 --> 01:05:28,380
+Alkolik bir şey gibi oldu farkında.
+
+1454
+01:05:28,460 --> 01:05:29,480
+Vay be Mustafa.
+
+1455
+01:05:30,140 --> 01:05:32,260
+Ben sen anlat ben bir örnek vereceğim.
+
+1456
+01:05:32,920 --> 01:05:35,400
+Şimdi ben şunu söylemeye çalışıyorum.
+
+1457
+01:05:35,520 --> 01:05:38,220
+Şimdi yanlış anlaşılması çok kolay şeyler konuşuyoruz şu an.
+
+1458
+01:05:38,220 --> 01:05:46,020
+Yani bizim, çok affedersiniz, farklı algılanabileceğimiz tehlikesi yüksek olan konulardan bahsediyoruz.
+
+1459
+01:05:46,160 --> 01:05:47,900
+Ama burada açık fikirli olmak lazım.
+
+1460
+01:05:48,020 --> 01:05:49,540
+Burada ileriye dönük olmak lazım.
+
+1461
+01:05:49,680 --> 01:05:54,040
+Biz şimdi bu işte ne bileyim proje yönetim döngüsüymüş, yazılım geliştirme, yaşam döngüsü...
+
+1462
+01:05:54,040 --> 01:05:58,160
+Bunlarla biz tabii yeni yeni yapay zeka destekli olarak uğraşıyoruz.
+
+1463
+01:05:58,260 --> 01:06:08,700
+Ama bunlar şu an dünyaya gelen bir kör ya da kör adayı 7-8 sene sonra, 10 sene sonra bunlardan daha farklı şeylerin trend olduğu bir Türkiye'de yaşayacak.
+
+1464
+01:06:08,860 --> 01:06:09,020
+Evet.
+
+1465
+01:06:09,020 --> 01:06:14,100
+Yani dolayısıyla bizim onlara karşı da bir sorumluluğumuz olduğu için bunları konuşuyoruz.
+
+1466
+01:06:14,200 --> 01:06:16,760
+Özellikle benim motivasyonlarımdan bir tanesi de bu.
+
+1467
+01:06:16,940 --> 01:06:18,560
+Çünkü bugün bunlar moda.
+
+1468
+01:06:18,720 --> 01:06:20,180
+Yarın bunlar değişecek.
+
+1469
+01:06:20,280 --> 01:06:26,640
+2 sene sonra da başka şeyler konuşuruz ama bugün bunları konuşuyorsak bunlarla ilgili acilen bir şeyler yapmamız gerektiği için.
+
+1470
+01:06:26,740 --> 01:06:28,860
+Yani gerçekten bir şeyler yapmamız gerekiyor.
+
+1471
+01:06:29,180 --> 01:06:31,340
+Şimdi şey olmuştu Bora.
+
+1472
+01:06:31,640 --> 01:06:38,760
+Bu yapay zeka yazılımları yani böyle toplulukta yazılım sayısı artmaya başladığı zaman isim vereceğim bu sefer.
+
+1473
+01:06:38,760 --> 01:06:43,680
+Bir e-posta grubunda Pelit Hanım'ın soy ismini unuttum şimdi hatırlamıyorum.
+
+1474
+01:06:44,260 --> 01:06:50,020
+Dedi ki yani bir dernekleşme olsa yani işte herkes arada böyle insanlar hayallerini falan yazıyorlar ya doğal olarak.
+
+1475
+01:06:50,400 --> 01:06:54,660
+Orada o e-posta şeyinde Engelser iPhone grubunda olması gerekiyor.
+
+1476
+01:06:55,240 --> 01:06:58,820
+Orada kendi fikirlerimi çok detaylı yazma fırsatım oldu.
+
+1477
+01:07:00,040 --> 01:07:03,200
+O yazdıklarım mesela benim içime bayağı bir silmiştir.
+
+1478
+01:07:03,300 --> 01:07:07,440
+Ve son yazdığım e-postalardan birinde şöyle düşündüğümü söylemiştim.
+
+1479
+01:07:07,440 --> 01:07:12,620
+Şimdi ortalama olarak bugün bir kör inisiyatif, dernek olur, inisiyatif olur, birey olur.
+
+1480
+01:07:12,720 --> 01:07:17,100
+Gidip işini projelendirmek istese yani şu işi yapmak istiyoruz.
+
+1481
+01:07:17,300 --> 01:07:19,660
+Bu kadar böyle katma değer üretir bu topluluk için.
+
+1482
+01:07:19,800 --> 01:07:28,280
+Dolayısıyla bunun için finansman arasa, bunu projelendirse finansmanı verecek kurumun çok farklı bagajları oluyor Bora.
+
+1483
+01:07:28,520 --> 01:07:30,620
+Yani o bagajları karşılaması lazım.
+
+1484
+01:07:30,800 --> 01:07:32,700
+Korkut bir bürokrasiyle boğuşması lazım.
+
+1485
+01:07:32,700 --> 01:07:34,620
+Alacağı işte ne kadar bir finansmansa.
+
+1486
+01:07:34,680 --> 01:07:37,800
+Ve artık topluluklar proje yapalım şeyine geliyor yani.
+
+1487
+01:07:37,980 --> 01:07:45,640
+Ve yapıyorsun ve aslında senin işinle doğrudan, alanınla, yapmak istediğin işle doğrudan ilintili olmayan bir sürü şeyle boğuşuyorsun.
+
+1488
+01:07:46,000 --> 01:07:50,200
+Ve sonunda finansmanı verenin sosyal sorumluluk raporunda bir şey oluyorsun.
+
+1489
+01:07:50,360 --> 01:07:51,120
+Nesne oluyorsun.
+
+1490
+01:07:51,120 --> 01:07:58,520
+Orada mesela spontane dedim ki yani bununla yani uğraşılacağına evet bu bir yol yani bunu reddetmiyorum.
+
+1491
+01:07:58,840 --> 01:08:00,740
+Fakat yani topluluğun nazını çekmek.
+
+1492
+01:08:00,840 --> 01:08:08,800
+Yani bu finansmanı topluluktan bekleyip topluluğun kendi içerisinde şeffaf biçimde bu finansmanı döndürüp topluluğun nazını çekmek daha makul.
+
+1493
+01:08:08,900 --> 01:08:10,540
+Çünkü dert topluluğun nerde.
+
+1494
+01:08:10,620 --> 01:08:11,240
+Anlatabiliyor muyum?
+
+1495
+01:08:11,240 --> 01:08:23,240
+Yani bizim yapacağımız işleri daha genel ölçekli kamuya götürmeden önce kendi içimizde yürüyebilir, çalışabilir hale getirmemiz lazım.
+
+1496
+01:08:23,360 --> 01:08:31,440
+Ve bu topluluğun topluluk olarak mali ve entelektüel ve teknik kapasitesi buna yeterli.
+
+1497
+01:08:31,440 --> 01:08:34,860
+Yani bir aracı düşün bir motoru çalıştırmak var.
+
+1498
+01:08:35,300 --> 01:08:37,860
+Çok kötü bir örnek veriyorum da işte alanım değil ya.
+
+1499
+01:08:38,200 --> 01:08:42,180
+İşte böyle bir gaza basıp işte 120 ile 150 ile gidiyorsun ya bir o var değil mi?
+
+1500
+01:08:42,260 --> 01:08:48,300
+Evet belki bir aracı 150 ile götürebilecek bir kaynağımız yok ama motoru çalıştırabiliriz.
+
+1501
+01:08:48,380 --> 01:08:55,470
+Bu motoru çalıştırdığımızda da buradan elde edilecek maddi ve sosyal itibarın.
+
+1502
+01:08:56,310 --> 01:08:59,810
+O çıktığı da en azından sunarak, raporlaştırarak.
+
+1503
+01:08:59,810 --> 01:09:06,070
+Topluluğa paylaştırarak bunun denetleme mekanizmalarını da aramızda tartışan.
+
+1504
+01:09:06,130 --> 01:09:10,950
+Yani insanlar birileri topluluk adına bir şey yapıyormuş gibi olup da bunlar da oldu ya.
+
+1505
+01:09:11,070 --> 01:09:13,630
+Hani senin de başın belaya yirdi ya bir tanesiyle.
+
+1506
+01:09:14,270 --> 01:09:17,290
+Ne oldu sonra o iş?
+
+1507
+01:09:17,470 --> 01:09:19,270
+Nasıl podcast'da ama var ya.
+
+1508
+01:09:19,430 --> 01:09:21,250
+Off Allah'ım yar edin ya.
+
+1509
+01:09:21,590 --> 01:09:26,730
+Şimdi yani bundan da hani bunlarda da bizim ağzımız yandı ya bizim.
+
+1510
+01:09:26,730 --> 01:09:38,370
+Şimdi bunun da önüne geçecek şekilde evet çok büyük maddi ve maddi kaynaklarımız olmayabilir ama projelerimizi taslak halinde ayağa kaldıracak kuvvetimiz var.
+
+1511
+01:09:38,490 --> 01:09:41,070
+Ben buna inanıyorum açıkçası.
+
+1512
+01:09:41,070 --> 01:09:47,810
+Ama bunu birbirimiz için, topluluk için ve bu topluluğun geleceği için yapmayı ne kadar istiyoruz.
+
+1513
+01:09:48,350 --> 01:09:48,890
+Bu önemli.
+
+1514
+01:09:49,770 --> 01:09:51,370
+O yayınları da detaylandıracağım.
+
+1515
+01:09:51,450 --> 01:09:52,910
+Burada şimdi iç çöküyorum tamam mı?
+
+1516
+01:09:52,910 --> 01:09:56,570
+Meselenin de böyle anlaşılması lazım.
+
+1517
+01:09:56,710 --> 01:10:03,910
+Çünkü bu mesele böyle anlaşıldığında bazı konularda tartışan insanlar daha kolay uzlaşabilirler.
+
+1518
+01:10:04,110 --> 01:10:05,990
+Çünkü dert çok ortak olduğu için.
+
+1519
+01:10:06,910 --> 01:10:16,910
+Ama dediğim gibi yani hani bugün mesela şu şeylerin falan proje bulmak için, kaynak bulmak için insanların yani işte derneklerin, inisiyatiflerin o dörtte harcadıkları mesaiyeyi bir görseniz.
+
+1520
+01:10:16,910 --> 01:10:20,850
+Yani görsek, bilsek ya değmez yani şöyle değmez yani çıktı.
+
+1521
+01:10:21,030 --> 01:10:22,990
+Attıkları taş ürküttükleri kuşa değmeyecek.
+
+1522
+01:10:23,010 --> 01:10:26,030
+Değmeyecek yani o kadar yoruluyor insanlar o kadar yoruluyor.
+
+1523
+01:10:26,150 --> 01:10:30,230
+Gerek ya oysa topluluğu bu şeyin içine dahil etmek gerekiyor.
+
+1524
+01:10:30,430 --> 01:10:33,810
+Eğer bir çekince varsa onu da orada konuşmak gerekiyor.
+
+1525
+01:10:33,930 --> 01:10:39,270
+Yani efendim bir finans tek tarafa işleyen bir çar kurma çekincesi.
+
+1526
+01:10:39,330 --> 01:10:40,030
+Bunu da tartışalım.
+
+1527
+01:10:40,090 --> 01:10:41,350
+Bunu da eleştirelim şey yapalım.
+
+1528
+01:10:41,610 --> 01:10:42,410
+Yani hangi şartlarda?
+
+1529
+01:10:42,410 --> 01:10:45,050
+Abi şey gibi bir platform olsa nasıl olur ya?
+
+1530
+01:10:45,050 --> 01:10:51,230
+Bu hani yayıncılar mayıncılar böyle kullanıyorlar ya ya da ne bileyim böyle fon platformları var.
+
+1531
+01:10:51,430 --> 01:10:53,490
+Böyle projelerini açıyor millet orada.
+
+1532
+01:10:53,730 --> 01:10:54,890
+Diğerleri de fonluyor.
+
+1533
+01:10:54,970 --> 01:10:57,630
+Benim diyor şöyle bir müzik grubu kurma hayalim var diyor.
+
+1534
+01:10:57,870 --> 01:10:59,510
+Şöyle bir bütçe ihtiyacım var diyor.
+
+1535
+01:10:59,850 --> 01:11:00,690
+Şu kadar toplanıyor.
+
+1536
+01:11:00,770 --> 01:11:02,830
+Ona sonra o sayfasında müzik grubunu kurmuş.
+
+1537
+01:11:02,950 --> 01:11:05,170
+İşte parçalarını paylaşıyor falan filan böyle.
+
+1538
+01:11:05,230 --> 01:11:05,970
+Çıklılarınız sunuyor.
+
+1539
+01:11:06,070 --> 01:11:07,490
+Millet böyle şey yapıyor falan.
+
+1540
+01:11:07,570 --> 01:11:09,050
+Hani bizim de böyle bir kuruluşumuz.
+
+1541
+01:11:09,910 --> 01:11:10,830
+Dernek demeyeceğim.
+
+1542
+01:11:10,830 --> 01:11:14,610
+Dernek kelimesine artık gına geldi bana bu dernek kelimesinden ama.
+
+1543
+01:11:14,610 --> 01:11:17,730
+Böyle bir yönetim kuruluşu olsa.
+
+1544
+01:11:17,890 --> 01:11:19,690
+Mesela biz bu kuruluş üzerinde atıyorum.
+
+1545
+01:11:19,830 --> 01:11:22,710
+Ben Mustafa abi dese ki ben şöyle bir eğitim çekmek istiyorum.
+
+1546
+01:11:22,870 --> 01:11:24,330
+Benim böyle bir müfredatım var.
+
+1547
+01:11:24,450 --> 01:11:26,290
+Ben bunu çok sağlam bir şekilde yaparım.
+
+1548
+01:11:26,410 --> 01:11:29,110
+Ama bana şu kadar bir bütçe gerekiyor bunu yapabilmem için.
+
+1549
+01:11:29,270 --> 01:11:31,670
+Hem motivasyonum için hem de kullanacağım.
+
+1550
+01:11:31,790 --> 01:11:32,390
+Sürdüğümde.
+
+1551
+01:11:32,630 --> 01:11:34,790
+Tabii belki donanım kullanacağım.
+
+1552
+01:11:34,790 --> 01:11:38,390
+İçerik üreteceğim ya da ne bileyim ödünç alacağım.
+
+1553
+01:11:38,470 --> 01:11:40,890
+Bir şey kiralayacağım bunun için falan filan gibi.
+
+1554
+01:11:41,330 --> 01:11:44,050
+Atıyorum 40 bin lira bir bütçeye ihtiyacım var.
+
+1555
+01:11:44,350 --> 01:11:46,530
+Topluluk bu bütçeyi bana sunabilir mi?
+
+1556
+01:11:46,590 --> 01:11:48,430
+Böyle bir landing page olacak.
+
+1557
+01:11:48,610 --> 01:11:48,970
+Tamam mı?
+
+1558
+01:11:48,970 --> 01:11:55,190
+Topluluktaki insanlar da buraya kendi kartları ya da ne bileyim işte EFT Hawaii artık neyse bunun doğru yolu.
+
+1559
+01:11:55,310 --> 01:11:57,350
+Nasıl yapılması gerekiyorsa bunu kurum yapacak.
+
+1560
+01:11:57,490 --> 01:11:59,470
+Burada herkes ilerlemeyi görecek.
+
+1561
+01:11:59,610 --> 01:12:00,130
+Tamam mı?
+
+1562
+01:12:00,150 --> 01:12:01,510
+Herkes paylaşımı görecek.
+
+1563
+01:12:01,590 --> 01:12:05,630
+Kurum bu fonlama işini mesela bu kurum yönetecek.
+
+1564
+01:12:05,750 --> 01:12:07,970
+Mesela bana diyelim eğitim için bir fon geldi.
+
+1565
+01:12:08,110 --> 01:12:10,370
+İşte 40 bin lira eğitime ihtiyacım oldu diyelim ki.
+
+1566
+01:12:10,430 --> 01:12:14,050
+Ben 40 bin lira topluluğa bu eğitimi çok kapsamlı bir eğitim.
+
+1567
+01:12:14,050 --> 01:12:15,290
+Ve ücretsiz sunabilirim.
+
+1568
+01:12:15,410 --> 01:12:18,490
+Ama bunun için 40 bin lira atıyorum bir şey lazım oldu bana dedim.
+
+1569
+01:12:18,650 --> 01:12:22,410
+Ben bu eğitimi çektiğimde bunun bütün paylaşımları falan.
+
+1570
+01:12:22,570 --> 01:12:24,890
+Change Oak gibi bir platform düşün abi ama.
+
+1571
+01:12:25,030 --> 01:12:27,910
+İmza toplamak yerine foundation topladığını düşün.
+
+1572
+01:12:28,030 --> 01:12:32,090
+Ve bütün çıktıklarını sonuçlarını da bu platform üzerinden resmi olarak paylaştırın.
+
+1573
+01:12:32,150 --> 01:12:34,250
+Eğitimi de buradan dağıttığını düşün.
+
+1574
+01:12:34,490 --> 01:12:36,470
+Eğitimi işte sonunda geteme mi yüklüyorsun?
+
+1575
+01:12:36,650 --> 01:12:38,750
+Geteme dediğine dair bilgi paylaş.
+
+1576
+01:12:38,910 --> 01:12:39,770
+Ne bileyim bir şeyler yap.
+
+1577
+01:12:40,070 --> 01:12:43,830
+Bence böyle bir portala ihtiyacı var Türkör Camii'ye.
+
+1578
+01:12:43,830 --> 01:12:52,850
+Şimdi mesela bunu idari ve hukuki olarak şey yapabilecek hukukçular da var toplulukta ama şey orada işte Bora.
+
+1579
+01:12:53,010 --> 01:13:01,050
+Yani ondan önce bir insan yani mesela insanların tek tek yani Bora'nın, Mustafa'nın işte ne bileyim Ali'nin, Mehmet'in, Fatma'nın, Ayşe'nin neyse.
+
+1580
+01:13:01,610 --> 01:13:06,250
+Bir işin bir tarafında olduğunda o işin çıktığını görmesi lazım.
+
+1581
+01:13:06,370 --> 01:13:06,510
+Evet.
+
+1582
+01:13:06,510 --> 01:13:07,990
+Böyle bir deneyim hiç yok ya.
+
+1583
+01:13:08,350 --> 01:13:08,510
+Yani.
+
+1584
+01:13:09,330 --> 01:13:10,490
+İnsanlar tedirgin olacak zaten.
+
+1585
+01:13:10,490 --> 01:13:15,810
+Yani tabii mesela ben mesela bir gün şey yani anlatabiliyor muyum?
+
+1586
+01:13:15,870 --> 01:13:16,810
+Böyle bir deneyim yok ya.
+
+1587
+01:13:16,890 --> 01:13:20,050
+Mesela ben bu işe şöyle para koydum.
+
+1588
+01:13:20,110 --> 01:13:20,730
+Bak bu iş oldu.
+
+1589
+01:13:20,810 --> 01:13:21,930
+Ben de bu işin parçasıyım.
+
+1590
+01:13:21,990 --> 01:13:23,230
+Ya da şu işe emek koydum.
+
+1591
+01:13:23,310 --> 01:13:24,810
+Yani bu bölümü ben çektim.
+
+1592
+01:13:24,890 --> 01:13:25,270
+Tamam mı?
+
+1593
+01:13:25,410 --> 01:13:28,130
+Belki üç kişi çektim mesela o eğitimi atıyorum sallıyorum şu anda.
+
+1594
+01:13:28,250 --> 01:13:28,570
+Tamam mı?
+
+1595
+01:13:28,570 --> 01:13:30,070
+Şu bölümü ben çektim mesela.
+
+1596
+01:13:30,190 --> 01:13:30,830
+Ve bu iş oldu.
+
+1597
+01:13:30,950 --> 01:13:32,810
+Mesela bu işte şu kadar para koymuştum.
+
+1598
+01:13:32,890 --> 01:13:35,390
+Sonra ben başka bir projede şey oldum.
+
+1599
+01:13:36,640 --> 01:13:37,720
+Yürütücü oldum mesela.
+
+1600
+01:13:37,880 --> 01:13:38,800
+Yani anlatabiliyor muyum?
+
+1601
+01:13:39,220 --> 01:13:45,720
+Yani şeyin pencerenin iki tarafında da insanların kendilerini aktif hissettikleri ve hakikaten ya bu iş oluyor.
+
+1602
+01:13:45,880 --> 01:13:46,660
+Bak bu daha iyi böyle.
+
+1603
+01:13:46,720 --> 01:13:49,660
+Bu gerçekten ve aslında maliyetle inanılmaz da düşüyor.
+
+1604
+01:13:49,780 --> 01:13:50,260
+Çünkü niye?
+
+1605
+01:13:50,880 --> 01:13:51,480
+Şey oluyorsun.
+
+1606
+01:13:52,400 --> 01:13:53,640
+Tek taraflı değil ya.
+
+1607
+01:13:53,740 --> 01:13:55,340
+Yani mesela.
+
+1608
+01:13:55,460 --> 01:13:56,440
+Şey çok bölünüyor.
+
+1609
+01:13:56,540 --> 01:13:56,800
+Bölünüyor.
+
+1610
+01:13:56,800 --> 01:13:57,340
+Bölünüyor.
+
+1611
+01:13:57,340 --> 01:13:57,720
+Tabii tabii.
+
+1612
+01:13:57,960 --> 01:13:58,460
+Hisse düşüyor.
+
+1613
+01:13:58,460 --> 01:14:05,520
+Tabii yani sen şimdi mesela burada ben sana sen Python'ı anlatıyorsun da öbürü de gidiyor sana dil anlatıyor mesela.
+
+1614
+01:14:05,720 --> 01:14:06,700
+Şu an sallıyorum tamam mı?
+
+1615
+01:14:06,940 --> 01:14:13,260
+Ve aslında birinin başına ödenen harcadığımız para çok düşüyor ve üstelik bu kamusallaşıyor.
+
+1616
+01:14:13,360 --> 01:14:15,540
+Yani artık kamu malı oluyor, toplum malı oluyor.
+
+1617
+01:14:15,620 --> 01:14:17,480
+Belli bir yerden, belli bir aşamadan sonra.
+
+1618
+01:14:17,600 --> 01:14:19,500
+Ve şöyle bir güzellik oluyor.
+
+1619
+01:14:19,700 --> 01:14:25,300
+Ya mesela senin fonun ya da ne bileyim benim fonun, benim yaptığım katkı sana da yarıyor.
+
+1620
+01:14:25,300 --> 01:14:27,760
+Ama atıyorum Türkçe eğitimi çekecek bir arkadaşa da yarayacak o kaynak.
+
+1621
+01:14:27,760 --> 01:14:38,540
+Ama işte bu Türkiye'de çok şey olduğu için Bora, normalde zaten bizim son talide varmamız gereken noktalardan bir tanesi burası ama bunun çok kötü örnekleri oldu Bora.
+
+1622
+01:14:38,540 --> 01:14:39,200
+Maalesef.
+
+1623
+01:14:39,200 --> 01:14:44,660
+Evet yani kelimenin kendisi bile, fon kelimesinin kendisinin çağrışımı bile kötü şey.
+
+1624
+01:14:45,600 --> 01:14:46,440
+Finansman diye.
+
+1625
+01:14:46,660 --> 01:14:47,340
+Finansman.
+
+1626
+01:14:47,340 --> 01:14:51,200
+Ama son talide böyle buna şeyimiz olacak.
+
+1627
+01:14:51,360 --> 01:14:56,880
+Yani emekle parayı buluşturacak bir iş modeline bir şekilde ihtiyacımız olacak.
+
+1628
+01:14:58,080 --> 01:15:02,220
+Açıkçası yani bunu konuşmaktan çok rahatsız değilim.
+
+1629
+01:15:02,420 --> 01:15:03,580
+Yani hatta çok...
+
+1630
+01:15:03,580 --> 01:15:04,880
+Ya ne kadar ilginç bir şey Bora.
+
+1631
+01:15:04,980 --> 01:15:07,160
+Biz oturup komponent konuşacaktı mesela bugün.
+
+1632
+01:15:07,500 --> 01:15:10,300
+Ki bunları eğitim yayınlarında çok detaylandıracağım.
+
+1633
+01:15:10,300 --> 01:15:12,400
+Çok doluyum dediğim gibi.
+
+1634
+01:15:12,620 --> 01:15:14,240
+Çok ihtiyacımız var Bora yani.
+
+1635
+01:15:14,340 --> 01:15:16,980
+Abi bugünkü program dinleme programı oldu.
+
+1636
+01:15:17,120 --> 01:15:18,580
+Hastalıktan daha yeniye çıktım yani.
+
+1637
+01:15:18,580 --> 01:15:21,440
+Bora kardeşimize rehabilite ettik burayı.
+
+1638
+01:15:21,620 --> 01:15:21,800
+Evet.
+
+1639
+01:15:21,940 --> 01:15:23,540
+Evet beni ısındırdılar.
+
+1640
+01:15:23,740 --> 01:15:25,120
+Şimdi haftaya ben yaracağım.
+
+1641
+01:15:25,660 --> 01:15:26,740
+Dalacağım yani.
+
+1642
+01:15:26,840 --> 01:15:26,980
+Evet.
+
+1643
+01:15:26,980 --> 01:15:27,440
+Dalacağım.
+
+1644
+01:15:27,500 --> 01:15:27,800
+Pizza.
+
+1645
+01:15:28,260 --> 01:15:29,300
+Bol malzemeli...
+
+1646
+01:15:29,820 --> 01:15:31,300
+Bol malzemeli...
+
+1647
+01:15:31,300 --> 01:15:32,300
+Malzemeli...
+
+1648
+01:15:33,300 --> 01:15:35,580
+Bol malzemeli imle ços.
+
+1649
+01:15:36,300 --> 01:15:37,300
+İmle ços pizza.
+
+1650
+01:15:37,300 --> 01:15:39,900
+Bir miktar buton...
+
+1651
+01:15:39,900 --> 01:15:40,560
+Şey şey değil mi?
+
+1652
+01:15:40,660 --> 01:15:41,320
+Carrot pizza.
+
+1653
+01:15:41,620 --> 01:15:42,580
+Carrot pizza.
+
+1654
+01:15:43,580 --> 01:15:45,960
+Bir miktar buton.
+
+1655
+01:15:46,340 --> 01:15:47,500
+İki tutam checkbox.
+
+1656
+01:15:48,040 --> 01:15:48,380
+Şey şey.
+
+1657
+01:15:48,460 --> 01:15:49,800
+Combo box soslu falan.
+
+1658
+01:15:50,800 --> 01:15:52,340
+Evet yani.
+
+1659
+01:15:52,640 --> 01:15:56,380
+Ama işte evet Bora yani bu konuda çok böyle spontane konuştuk.
+
+1660
+01:15:56,440 --> 01:15:59,080
+Ama gerçekten şeffaflık burada çok önemli olacak tabii.
+
+1661
+01:15:59,340 --> 01:16:06,580
+Her şeyin bir polisiye, bir politikaya, bir bildirime dayanması, bir deklarasyona dayanması gerekecek.
+
+1662
+01:16:06,580 --> 01:16:11,320
+Aslında altından kalkınabilirse var ya sonuçları devrimsel olur.
+
+1663
+01:16:11,320 --> 01:16:12,760
+Çok, çok, çok değiştir.
+
+1664
+01:16:12,920 --> 01:16:13,580
+Çok değiştir.
+
+1665
+01:16:13,680 --> 01:16:25,440
+Yani söylüyorum ya bir sürü tartışmanın, bu toplulukta çıkan bir sürü tartışmanın ve sonuçlanamayan tartışmaların çok büyük bir kısmı toplulukta bilgiye eşitsiz erişimden kaynaklanıyor.
+
+1666
+01:16:25,520 --> 01:16:26,840
+Bunun bir kısmında dil var.
+
+1667
+01:16:27,080 --> 01:16:28,740
+Bir kısmında bir tarafında bilişim var.
+
+1668
+01:16:28,740 --> 01:16:35,700
+Bunu genele yayabilirsek, buraya bu erişimi bil, dil, matematik.
+
+1669
+01:16:35,880 --> 01:16:38,980
+Bu dil derken Türkçe de dahil yani cendana dilimiz de dahil.
+
+1670
+01:16:39,180 --> 01:16:40,500
+Dil, matematik, bilişim.
+
+1671
+01:16:42,100 --> 01:16:43,940
+Konuların başta olmak üzere.
+
+1672
+01:16:44,040 --> 01:16:46,220
+Yani yayabilirsek çok farklı şeyler.
+
+1673
+01:16:46,480 --> 01:16:48,540
+Mesela çok farklı bir soru soracağım sana ben abi.
+
+1674
+01:16:48,720 --> 01:16:49,720
+Bu da son soru olsun.
+
+1675
+01:16:49,880 --> 01:16:51,040
+Bugünün son sorusu olsun.
+
+1676
+01:16:51,180 --> 01:16:52,540
+Ona sonra kapanışa geçeriz.
+
+1677
+01:16:52,540 --> 01:17:02,380
+Mesela bir körün şöyle bütün yaşantısına baktığınız zaman, bir körün doğumundan ölümüne, bütün yaşantısını böyle bir timeline'de, zaman çizelgesi üzerinde görsen.
+
+1678
+01:17:02,460 --> 01:17:06,320
+Bir körün en çok ihtiyacı olan şey sence nedir?
+
+1679
+01:17:06,820 --> 01:17:08,600
+Buna tek bir kelimeyle cevap vereyim mi?
+
+1680
+01:17:08,760 --> 01:17:09,800
+Tek kelime olmayacak da.
+
+1681
+01:17:09,940 --> 01:17:11,820
+Zaten en çok ihtiyacı olan şey ne olabilir?
+
+1682
+01:17:12,040 --> 01:17:19,160
+Bana göre akranlarının veya önceki neslin bir şeyi doğru yapmak için kaybettikleri zamanı geri kazanmak derim.
+
+1683
+01:17:19,280 --> 01:17:21,540
+Ben çok farklı bir yerden bakacağım bu meseleye.
+
+1684
+01:17:21,540 --> 01:17:31,520
+Mesela bence bir zaman çizelgesinde böyle soldan sağa doğru körün doğumundan ölümüne ele aldığımda bu durumu, bence bir körün en çok ihtiyacı olan şey bağımsız hareketi yapmak.
+
+1685
+01:17:32,000 --> 01:17:37,980
+Şimdi baktığın zaman hani teknolojiyi bir kenara koy, ne bileyim bilişimi bir kenara koy, cihazları bir kenara koy.
+
+1686
+01:17:38,080 --> 01:17:42,300
+En yalın haliyle bir körün en ihtiyacı olan şey bağımsız hareketi.
+
+1687
+01:17:42,360 --> 01:17:44,140
+Ha sen en somut şekilde başlamak.
+
+1688
+01:17:44,140 --> 01:17:46,600
+Evet yani net olarak çok yüzeysel bahsediyor.
+
+1689
+01:17:46,600 --> 01:17:50,800
+Evet şimdi kaç yıldır teknoloji ile haşır neşeriz?
+
+1690
+01:17:50,800 --> 01:17:53,120
+Biz 25-30 yıl değil mi yaklaşık yani?
+
+1691
+01:17:53,200 --> 01:17:56,000
+Daha çeyrek asır yeni yeni hani teknoloji ile.
+
+1692
+01:17:56,020 --> 01:17:59,400
+Yani hani herhalde 25 yılı biraz geçiyordur topluluğun şey.
+
+1693
+01:17:59,560 --> 01:18:02,800
+Abi nerede bir bağımsızlık eğitimi dijitalde?
+
+1694
+01:18:03,680 --> 01:18:04,720
+Var mı biliyor musun?
+
+1695
+01:18:04,840 --> 01:18:05,860
+Hiç denk geldin mi?
+
+1696
+01:18:05,940 --> 01:18:07,840
+Ama zor mu dijitalde vermek ya bu arada?
+
+1697
+01:18:07,840 --> 01:18:12,060
+Hayır abi dijitalde vermek zor ama ya anlatım bile yok ulan.
+
+1698
+01:18:12,120 --> 01:18:13,620
+Bir kitap vardı diye hatırlıyorum.
+
+1699
+01:18:13,700 --> 01:18:17,700
+Kitabı geç abi kitabı bir zahmet Milli Eğitim bassın zaten kitabı.
+
+1700
+01:18:17,780 --> 01:18:19,100
+Hani ben ondan bahsetmiyorum.
+
+1701
+01:18:19,240 --> 01:18:21,120
+Böyle bir eğitim serisi hani.
+
+1702
+01:18:21,200 --> 01:18:22,840
+Ha sen şey demek istiyorsun ben anladım bunu.
+
+1703
+01:18:22,840 --> 01:18:25,440
+Uzaktan nota eğitimi verdi Kerim abi.
+
+1704
+01:18:25,440 --> 01:18:27,620
+Bu çok temel bir şey ya diyorsun.
+
+1705
+01:18:27,900 --> 01:18:30,020
+Yani o en temel şeyin niye eğitimi yok?
+
+1706
+01:18:30,200 --> 01:18:32,580
+Niye bunu hiç kimse sorgulamıyor mesela?
+
+1707
+01:18:32,780 --> 01:18:36,220
+Bunun eksikliğini niye hiç kimse gündeme getirmiyor?
+
+1708
+01:18:36,420 --> 01:18:42,620
+Bak benim şahsi olarak bağımsız hareketim çok iyidir ve bağımsız hareket konusunda ben biraz sezgiselciyimdir.
+
+1709
+01:18:42,620 --> 01:18:51,100
+Yani o kitaptaki kuralların günlük yaşama uymadığını deneyimleyen, kendi kurallarını koyan bir bağımsız hareket tekniğim var benim.
+
+1710
+01:18:51,280 --> 01:18:53,760
+Mesela ben bunu çok düşünüyorum.
+
+1711
+01:18:53,920 --> 01:18:57,760
+Zaman zaman diyorum ki arkadaş madem ben eğitimle uğraşıyorum.
+
+1712
+01:18:58,020 --> 01:19:01,780
+Bununla alakalı neden bir dijital varlık üretmiyorum?
+
+1713
+01:19:02,300 --> 01:19:05,840
+Yani baston nasıl tutulurdan bahsetmiyorum ben.
+
+1714
+01:19:06,020 --> 01:19:10,180
+Yani mesela yer-yön farkındalığı eğitimi çok güzel verilebilir.
+
+1715
+01:19:10,320 --> 01:19:11,000
+Nasıl verilebilir?
+
+1716
+01:19:11,000 --> 01:19:13,560
+Sonuçta o matematiksel bir şey.
+
+1717
+01:19:14,540 --> 01:19:19,400
+3D modelleyebiliyorsun normal stereo bile olsa sen sağa sol ön arka yapabiliyorsun.
+
+1718
+01:19:19,540 --> 01:19:21,500
+En dandik oyunlarda bile bu var yani.
+
+1719
+01:19:22,120 --> 01:19:27,380
+Bununla alakalı bir materyal üretip bunun üzerinden sesli simülasyonlara sokulabilir.
+
+1720
+01:19:27,540 --> 01:19:31,460
+Küçük mini oyunlarla körlerin en azından duysal çocuklar için.
+
+1721
+01:19:31,460 --> 01:19:33,320
+Ben Q9 ile öğrendim lan.
+
+1722
+01:19:33,600 --> 01:19:39,180
+Hani sağa sol nedir bir şey bana yaklaştığı mı uzaklaştığımız adım mı önünde miyim arkasında mıyım?
+
+1723
+01:19:39,180 --> 01:19:42,240
+Adım değişimleri bana bir şey fark ettiriyor mu?
+
+1724
+01:19:42,360 --> 01:19:46,200
+Ya bunlar ne kadar güzel farkındalıklar ama bunları kullanarak çok güzel.
+
+1725
+01:19:46,300 --> 01:20:00,520
+Evet bir baston kullanmayı öğretemezsin belki ama etrafını dinlemeyi, farkındalık geliştirmeyi, ne bileyim işte çevresel uyaranlara tepki vermeyi, doğru sonuçlar çıkarmayı falan öğretebilirsin aslında ya.
+
+1726
+01:20:00,520 --> 01:20:07,620
+Yani niye bugüne kadar mesela kimse bunun eksikliğini sorgulamış hele bu kadar materyal sıkıntısı olmayan bir dönem değiliz?
+
+1727
+01:20:07,620 --> 01:20:10,500
+Ben bununla ilgili altta yatan psikolojik bir şeyden bahsedeceğim.
+
+1728
+01:20:10,740 --> 01:20:14,420
+Bu sadece bağımsız hareket için değil de yani bu 3P için geçerli bir şey.
+
+1729
+01:20:16,180 --> 01:20:20,100
+İnsanlar, ben bu tarafta bu insanların çok hoşuna gidecek bir şey biliyorum.
+
+1730
+01:20:20,100 --> 01:20:28,060
+Topluluk da yani normalde çok çirkin bir şey bak bunu söyleyeyim ama bu çirkin olduğu için de hiç çirkin olduğunun söylenmesi lazım.
+
+1731
+01:20:28,480 --> 01:20:30,480
+Ve hiçbir kurama boğmadan anlatacağım bunu.
+
+1732
+01:20:30,560 --> 01:20:33,260
+En gündelik haliyle bunun kuramda da karşılığı vardır.
+
+1733
+01:20:33,900 --> 01:20:41,140
+Biz görenlerle mücadele ettiğimizden çok daha fazla bir şekilde birbirimizle mücadele ediyoruz.
+
+1734
+01:20:41,500 --> 01:20:42,480
+İşte bu evet.
+
+1735
+01:20:42,480 --> 01:20:43,880
+Şimdi bu ne demek?
+
+1736
+01:20:43,880 --> 01:20:45,180
+Kesinlikle katılıyorum.
+
+1737
+01:20:45,240 --> 01:20:46,060
+Bu ne demek?
+
+1738
+01:20:46,620 --> 01:20:53,440
+Bağımsız hareketi iyi olanlar, orta seviyede olanlar, bir tık daha aşağı olanlar hiç olmayanlar.
+
+1739
+01:20:53,480 --> 01:20:55,080
+Beş kademeye böl hadi.
+
+1740
+01:20:55,260 --> 01:20:55,460
+Evet.
+
+1741
+01:20:55,580 --> 01:20:58,800
+Bu tabakalar arasında bir güç ilişkisi var.
+
+1742
+01:20:58,860 --> 01:21:01,120
+Bak bu dillendirilmesinde var.
+
+1743
+01:21:01,140 --> 01:21:01,800
+Şey değil mi? Kast.
+
+1744
+01:21:02,140 --> 01:21:02,900
+Var tabii ki.
+
+1745
+01:21:02,940 --> 01:21:09,540
+Çünkü sosyal ilişkide bu açıkçası ve bu aynı şeyi hadi çevirdin şimdi bileşime çevir.
+
+1746
+01:21:09,540 --> 01:21:10,980
+İyi bilenler, az bilenler.
+
+1747
+01:21:11,040 --> 01:21:15,600
+İşte dil için bunları, bunlar tabii bir yerde kesişiyorlar da böyle çok aşırı basit anlatıyor.
+
+1748
+01:21:15,740 --> 01:21:17,000
+Dil bilenleri düşün.
+
+1749
+01:21:17,120 --> 01:21:20,480
+Şimdi bu ilişkiler bazı körleri daha kör yapıyor.
+
+1750
+01:21:20,620 --> 01:21:21,540
+Bazı körleri daha...
+
+1751
+01:21:22,380 --> 01:21:23,540
+Modernleştiriyor.
+
+1752
+01:21:24,840 --> 01:21:32,440
+Bazılarını topluluğa lütfeden konuma getirirken bazılarımızı daha aşağıda bir konuma, özür dilerim daha alıcı bir konuma sürüklüyor.
+
+1753
+01:21:32,580 --> 01:21:34,020
+Burada bazı ilişkiler var.
+
+1754
+01:21:34,140 --> 01:21:37,300
+Bu bizi çok içten sarmalamış bir şeydir.
+
+1755
+01:21:37,800 --> 01:21:38,360
+Sosyal al.
+
+1756
+01:21:38,360 --> 01:21:39,800
+Tabii ki bu a...
+
+1757
+01:21:39,800 --> 01:21:46,200
+Yani biz aslında kendi becerilerimizi ve beceri eksikliklerimizi birbirimize karşı performe ediyoruz.
+
+1758
+01:21:46,400 --> 01:21:48,960
+Bunu biliyoruz biz içten içe topluluk olarak.
+
+1759
+01:21:49,060 --> 01:21:51,040
+O yüzden bazı stratejilerimiz var.
+
+1760
+01:21:51,120 --> 01:21:52,840
+Ben bunları çok detaylandırmayacağım.
+
+1761
+01:21:53,360 --> 01:21:54,640
+O yüzden işte olmuyor.
+
+1762
+01:21:54,640 --> 01:21:56,300
+Ulan ne güzel konular aslında ya.
+
+1763
+01:21:56,300 --> 01:21:58,040
+Yani o yüzden olmuyor.
+
+1764
+01:21:58,140 --> 01:22:09,960
+Çünkü bizim bunu birbirimize yargılanmayacağımızdan ya da üzerimizde bir güç ilişkisi kurulmayacağından emin olarak birbirimizi açma şansımız pek yok.
+
+1765
+01:22:09,960 --> 01:22:12,340
+Genel olarak, bireysel olarak söylüyorum.
+
+1766
+01:22:12,340 --> 01:22:13,180
+Mesela dernekler...
+
+1767
+01:22:13,180 --> 01:22:16,080
+Çünkü çöl camiası olarak bizim bu toplumsal dinamiğimiz bunlar bizim.
+
+1768
+01:22:16,100 --> 01:22:16,260
+Evet.
+
+1769
+01:22:16,380 --> 01:22:19,660
+Bunun için mesela dernekler bunu tüzel olarak daha rahat yapabiliyorlar.
+
+1770
+01:22:19,940 --> 01:22:21,300
+Çünkü onların tüzel çiçekleri var.
+
+1771
+01:22:21,400 --> 01:22:25,780
+Ve onların hani söylemleri de tüzel olduğu için sen ben konuşmuyormuşuz gibi oluyor.
+
+1772
+01:22:25,780 --> 01:22:26,280
+Tamam mı?
+
+1773
+01:22:26,780 --> 01:22:32,380
+Yani körler adına birileri konuşuyormuş gibi oluyor ve o bireysel bir konuşma olmadığı için kimse...
+
+1774
+01:22:32,380 --> 01:22:35,400
+O zaman biz var ya Fır Mus Derneği kuralım biz de dernek gibi konuşalım.
+
+1775
+01:22:35,400 --> 01:22:37,040
+Hayır bak bu çok önemli iş de var.
+
+1776
+01:22:37,120 --> 01:22:38,460
+Yani o yüzden olmuyor işte.
+
+1777
+01:22:38,560 --> 01:22:41,460
+Çünkü bu bahsettiği şey bireysel olarak.
+
+1778
+01:22:41,580 --> 01:22:43,120
+Çünkü bunlar çok kritik meseleler ya.
+
+1779
+01:22:43,580 --> 01:22:45,680
+Bağımsız hareket ve birleşim çok kritik meseleler.
+
+1780
+01:22:45,840 --> 01:22:48,640
+Fakat bunlar aynı zamanda bilgi ve güç meseleleridir.
+
+1781
+01:22:48,760 --> 01:22:51,120
+Yani biz alanda birbirimize karşı...
+
+1782
+01:22:51,120 --> 01:22:53,560
+Mesela biz niye bu yayını yapabiliyoruz?
+
+1783
+01:22:53,560 --> 01:22:56,400
+Yani bu yayını niye biz yapıyoruz da başkası yapmıyor ya da mesela...
+
+1784
+01:22:56,400 --> 01:22:59,180
+Çünkü benim Mustafa'ya yazılım konusunda bir egom yok.
+
+1785
+01:22:59,220 --> 01:23:00,660
+Hayır şu, şu.
+
+1786
+01:23:00,860 --> 01:23:02,220
+Yani bu yayını birilerinin...
+
+1787
+01:23:02,220 --> 01:23:04,180
+Normalde ben benim bununla ne işim oğlum normalde?
+
+1788
+01:23:04,240 --> 01:23:05,560
+Bunun yazılımı bilmiyor, bir şey bilmiyor.
+
+1789
+01:23:05,660 --> 01:23:06,820
+Benim bununla yani.
+
+1790
+01:23:07,820 --> 01:23:09,860
+O yüzden şey işte Bora.
+
+1791
+01:23:09,980 --> 01:23:11,300
+Yani bak hayatta...
+
+1792
+01:23:11,300 --> 01:23:13,480
+Yani bu tabii bu şey de olabilir.
+
+1793
+01:23:13,620 --> 01:23:14,920
+Yani bunu nasıl ifade edebilirim?
+
+1794
+01:23:15,420 --> 01:23:20,940
+İnsanların doğrudan değil de dolaylı olarak ne yaptıklarını kendilerinin tabii sorgulamanızları gerekir.
+
+1795
+01:23:21,000 --> 01:23:23,320
+Bu en başta sen ben diye başlamamız lazım.
+
+1796
+01:23:23,320 --> 01:23:24,620
+Bu yüzden olmuyor işte.
+
+1797
+01:23:24,780 --> 01:23:32,700
+Yani biz mücadele aslında topluluk içerisinde becerilerin, yeteneklerin, yapabilirliklerin bir savaşı var ve o bir gösteridir.
+
+1798
+01:23:32,880 --> 01:23:38,240
+Mesela o yüzden sağlık, bizim aramızdaki sağlamcılık eleştirisi gerçekten bir yere o yüzden değmiyor.
+
+1799
+01:23:38,440 --> 01:23:43,040
+Çünkü gerçekte aramızda yapabilirlikler üzerinden kurulan bir hiyerarşi var.
+
+1800
+01:23:43,160 --> 01:23:46,080
+Bu hiyerarşiden rahatsız olan insanlar var.
+
+1801
+01:23:46,220 --> 01:23:51,660
+Bu hiyerarşiden rahatsız olmasına rağmen kendisini buradan kurtaramayan insanlar var.
+
+1802
+01:23:51,660 --> 01:23:53,600
+Çünkü bireysel bir mevzu değil bu.
+
+1803
+01:23:53,720 --> 01:23:55,740
+Yani senin benim bir mezeyim.
+
+1804
+01:23:55,860 --> 01:24:01,820
+Çünkü biz yani mesela şöyle dediğin zaman ister istemez arkadaşlar yani komut satırından korkmayın.
+
+1805
+01:24:02,660 --> 01:24:06,600
+Dediğin zaman yani bunu diyebilecek biri komut satırından korkmayan biridir.
+
+1806
+01:24:06,660 --> 01:24:08,980
+Bu belli bir bilgi birikiminde olan biri.
+
+1807
+01:24:08,980 --> 01:24:11,400
+Hemen işte bağımsız hareket.
+
+1808
+01:24:11,760 --> 01:24:18,960
+Yani özellikle mesela sokakta kör kimliğine vurgu yapılıyor ya mesela özellikle dışsal hayat içerisinde söylüyorum.
+
+1809
+01:24:19,600 --> 01:24:22,620
+Etkileşimli ilişkilerde, görenlerle etkileşimli ilişkilerde.
+
+1810
+01:24:22,680 --> 01:24:32,220
+Şimdi o etkileşimli ilişkilerde bunu öne çıkaran biri, bunu yapabilen biridir ve bunu yapamayan bir toplumun varlığını gözet, önünde bulundurarak konuşan biridir.
+
+1811
+01:24:32,340 --> 01:24:33,460
+Bu çerçeve çizen biri.
+
+1812
+01:24:33,460 --> 01:24:40,520
+Bu adam bunu şey için yapmıyor yani ben sizden üstünüm demek için yapmıyor ama meselenin doğası böyle bir hiyerarşi kuruyor.
+
+1813
+01:24:41,080 --> 01:24:43,740
+Kurama boğmadan ancak bu kadar anlatabildim.
+
+1814
+01:24:44,000 --> 01:24:48,520
+Ya bunun en başta bir böyle bir hani kendi içimizde farkına varmamız lazım.
+
+1815
+01:24:48,680 --> 01:24:56,460
+Yani bizim topluluk içerisinde başkalarının sahip olmadığını varsaydığımız bazı özel başarılarımız, yeteneklerimiz olabilir tamam mı?
+
+1816
+01:24:56,540 --> 01:24:58,520
+Yani hani genelin sahip olmadığını düşündüğümüz.
+
+1817
+01:24:58,820 --> 01:25:02,100
+İşte o özel yetenekler bizi ne kılıyor?
+
+1818
+01:25:02,100 --> 01:25:08,000
+O yüzden o mücadele yani o topluluk içerisindeki mücadelenin son bulması lazım en başta.
+
+1819
+01:25:08,080 --> 01:25:10,700
+O performatif şeyin son bulması lazım.
+
+1820
+01:25:10,720 --> 01:25:12,120
+Enerjimizin oraya akmaması lazım.
+
+1821
+01:25:12,120 --> 01:25:13,220
+Oraya akmaması lazım.
+
+1822
+01:25:13,380 --> 01:25:20,240
+Evet yani şöyledir yani bu sen efendim çok böyle nasıl ifade edeyim?
+
+1823
+01:25:20,420 --> 01:25:22,240
+Herhangi bir alanın uzmanı bir körü düşün.
+
+1824
+01:25:22,600 --> 01:25:24,540
+Şöyle olmasa bana ne?
+
+1825
+01:25:24,640 --> 01:25:30,180
+Yani senin uzmanlığının ancak senin için bir değer taşıyabilecek bir şeydir.
+
+1826
+01:25:30,180 --> 01:25:37,480
+Bunun topluluk üzerinde bir pozitif çıktığa dönüşmediği sürece ancak bir hiyerarşi kurar.
+
+1827
+01:25:37,560 --> 01:25:38,240
+Onu kastediyorum.
+
+1828
+01:25:38,340 --> 01:25:48,980
+Yani mesela bunun ben bunun farkına varıp bu problemin farkına varıp bu problemi aşmak isteyen insanlar ben hiç mesela bu insanlarla hiç konuşmadım birebir.
+
+1829
+01:25:48,980 --> 01:25:55,440
+Ama ben hissediyorum mesela ki insanların yaptıkları eylemlerden bu problemin ne kadar farkına vardıklarını.
+
+1830
+01:25:55,520 --> 01:25:58,980
+Bazı arkadaşlar gerçekten de bunun sezgesel olarak farkında dillendirmiyorlar.
+
+1831
+01:25:59,640 --> 01:26:00,940
+Ama bununla mücadele etmeye çalışıyorlar.
+
+1832
+01:26:00,940 --> 01:26:02,380
+Onlara dışlanmaktan korkuyorlar.
+
+1833
+01:26:02,380 --> 01:26:16,600
+Bu ilişkiyi bilmek lazım yani kastettiğim şey bu yani körler adına konuşan, körler adına bir şeyin çerçevesini çizen, bilişimin, bağımlısız hareketin, sosyal ilişkilerin, bireyilin çerçevesini çizen adam, kadın neyse.
+
+1834
+01:26:16,760 --> 01:26:20,080
+O aslında o çerçevenin dışında olan başka körler adına konuşmuş.
+
+1835
+01:26:20,140 --> 01:26:23,780
+Oluyor doğal olarak yani bu onun kötü niyetinden falan değil.
+
+1836
+01:26:23,780 --> 01:26:24,720
+İlişkinin doğalını.
+
+1837
+01:26:24,760 --> 01:26:30,640
+O yüzden işte bu kadar kritik bir konuda, bağımlısız hareket gibi kritik konuda şey olmuyor.
+
+1838
+01:26:30,860 --> 01:26:32,220
+Dijital bir üretim olmuyor.
+
+1839
+01:26:32,360 --> 01:26:36,960
+Çünkü o hassas konuşulması istenmeyen konulardan bir tanesi.
+
+1840
+01:26:37,040 --> 01:26:38,640
+Bunlardan bir tanesi de şeydir dediğim gibi.
+
+1841
+01:26:38,980 --> 01:26:40,360
+Bilgidir, bilgi, soyut bilgi.
+
+1842
+01:26:40,480 --> 01:26:42,180
+İşte bu dil olsun, matematik olsun.
+
+1843
+01:26:42,640 --> 01:26:43,800
+Bunlardan bir tanesi de dildir.
+
+1844
+01:26:43,880 --> 01:26:47,980
+Bu mesela hani bağımlısız hareket çok böyle somut böyle insanların gözünün önünde bir şeydi.
+
+1845
+01:26:48,060 --> 01:26:50,820
+Bilgi, soyut ona rağmen o da utandırıcı bir şey aslında.
+
+1846
+01:26:50,820 --> 01:26:52,640
+Yani o da insanlar üzerine yetersin.
+
+1847
+01:26:52,640 --> 01:26:54,980
+Ya bağımlısız hareketin ama çok güzel katmanları var ya.
+
+1848
+01:26:55,020 --> 01:26:56,100
+Ben bunları süre düşüneceğim.
+
+1849
+01:26:56,260 --> 01:26:56,520
+Evet.
+
+1850
+01:26:56,640 --> 01:26:58,540
+Çok güzel katmanları var o işin var ya.
+
+1851
+01:26:58,720 --> 01:26:58,900
+Tabii.
+
+1852
+01:26:58,960 --> 01:27:01,240
+Yani enerjimi buna ayırabilirsem.
+
+1853
+01:27:01,580 --> 01:27:02,860
+Ya bir arkadaş var bana şey diyor.
+
+1854
+01:27:02,940 --> 01:27:05,300
+Bildiğin her şeyi anlatmadan ölme falan diyor.
+
+1855
+01:27:05,380 --> 01:27:05,640
+Bak.
+
+1856
+01:27:05,740 --> 01:27:06,840
+Bir arkadaşım var benim.
+
+1857
+01:27:06,920 --> 01:27:09,820
+Zaman meselesini ben şimdi biraz böyle fazla soyuttan aldım ya.
+
+1858
+01:27:09,900 --> 01:27:11,600
+Onu bir somutlamak istiyorum ben.
+
+1859
+01:27:11,660 --> 01:27:13,300
+Bu çok önemlisedeyim bir şey şimdi.
+
+1860
+01:27:13,560 --> 01:27:14,280
+Kısa somutla abi.
+
+1861
+01:27:14,300 --> 01:27:15,500
+Tamam kısa somut değil mi bitireceğim.
+
+1862
+01:27:15,700 --> 01:27:16,980
+Şimdi herkesin günü 24 saat.
+
+1863
+01:27:16,980 --> 01:27:18,140
+Şimdi yine biz daldık çünkü.
+
+1864
+01:27:18,140 --> 01:27:18,420
+Evet.
+
+1865
+01:27:18,420 --> 01:27:20,080
+Ve herkesin günü 24 saat değil mi?
+
+1866
+01:27:20,080 --> 01:27:25,040
+Fakat sen bir kör olarak bir konuyla uğraşmaya başladığın zaman genelde sıfırdan
+
+1867
+01:27:25,040 --> 01:27:25,420
+alıyorsun.
+
+1868
+01:27:25,660 --> 01:27:26,780
+Türkiye'de bir kör olarak değil mi?
+
+1869
+01:27:26,840 --> 01:27:28,160
+Yani bu hangi konuysa genel.
+
+1870
+01:27:28,340 --> 01:27:33,160
+Hani genel bilgi birikiminin senin işine yaradığı durumları kastetmiyorum.
+
+1871
+01:27:33,420 --> 01:27:36,780
+Körcül olarak bir şeyi ele almak istediğinde sıfırdan ele alıyorsun.
+
+1872
+01:27:36,880 --> 01:27:38,760
+Bu senin diyelim ki 6 ayına mal oluyor.
+
+1873
+01:27:38,900 --> 01:27:39,720
+Bir yılına mal oluyor.
+
+1874
+01:27:39,860 --> 01:27:40,200
+Neyse.
+
+1875
+01:27:40,200 --> 01:27:42,920
+Ama dikkat edersen bu senin bir yılına mal oldu ya.
+
+1876
+01:27:43,020 --> 01:27:46,080
+Bu bir yılda yapabileceğin başka şeylerde gerilemeni seyip oluyor.
+
+1877
+01:27:46,200 --> 01:27:47,420
+Bu çok normal.
+
+1878
+01:27:47,660 --> 01:27:48,160
+Öyle canım.
+
+1879
+01:27:48,160 --> 01:27:49,980
+Sen bir insansın ya 24 saatinde.
+
+1880
+01:27:50,220 --> 01:27:53,580
+Mesela bir şeye odaklandığında başka bir şeyi de zayıflaman gerekir değil mi?
+
+1881
+01:27:53,640 --> 01:27:54,680
+Bunu görenler de yaşar ama.
+
+1882
+01:27:54,740 --> 01:27:57,380
+Bu şey yani yemek maliyeti böyle.
+
+1883
+01:27:57,460 --> 01:27:57,660
+Evet.
+
+1884
+01:27:57,660 --> 01:28:01,760
+Ama işte bunun kör topluluğa etkisi biraz daha fazla.
+
+1885
+01:28:01,880 --> 01:28:02,720
+İki sebebden fazla.
+
+1886
+01:28:03,320 --> 01:28:04,580
+Bir daha yavaş çalışıyoruz.
+
+1887
+01:28:04,720 --> 01:28:05,580
+Yani ben öyle düşünüyorum.
+
+1888
+01:28:05,800 --> 01:28:06,620
+Her zaman değil ama.
+
+1889
+01:28:07,040 --> 01:28:09,580
+Daha yavaş çalışıyoruz ve daha yavaş ediniyoruz.
+
+1890
+01:28:09,640 --> 01:28:12,520
+Yani bu edinme artık bir şey tasarrufunu alma anlamında.
+
+1891
+01:28:12,680 --> 01:28:12,960
+Evet.
+
+1892
+01:28:13,380 --> 01:28:15,940
+Daha yavaş ediniyoruz ve kolay aktaramıyoruz.
+
+1893
+01:28:15,940 --> 01:28:19,280
+Yani mesela ben bunu öğrendim edindim sen sıfırdan başlıyorsun.
+
+1894
+01:28:19,500 --> 01:28:21,480
+Sen öğrendim üçüncü kişi sıfırdan başlıyor.
+
+1895
+01:28:21,620 --> 01:28:23,260
+Halbuki bunu bir kişi öğrenmiş ya.
+
+1896
+01:28:23,340 --> 01:28:24,840
+İkinci kişi niye sıfırdan başlıyor?
+
+1897
+01:28:24,840 --> 01:28:28,640
+Burası mesela 100 birimlik bir BMS'e onun 20'den başlaması lazım.
+
+1898
+01:28:28,820 --> 01:28:29,020
+Değil mi?
+
+1899
+01:28:29,320 --> 01:28:30,660
+Onun nedeni çok basit abi.
+
+1900
+01:28:30,780 --> 01:28:32,480
+Çok basit bir nedenden dolayı.
+
+1901
+01:28:32,620 --> 01:28:35,980
+Ben neden sıfırdan başladıysam o da ondan sıfırdan başlıyor.
+
+1902
+01:28:36,340 --> 01:28:40,080
+Şimdi işte o yüzden ve bunun bazı sonuçları var.
+
+1903
+01:28:40,180 --> 01:28:42,960
+Bak bugün insanların mesela dikkat eşikleri çok düşüyor.
+
+1904
+01:28:42,960 --> 01:28:44,020
+Sebeplerini biliyorsun.
+
+1905
+01:28:44,420 --> 01:28:46,860
+Ve çok ilginç bir şekilde şu olacak.
+
+1906
+01:28:47,320 --> 01:28:52,880
+Eğer örgün eğitim bu açığı kapatmazsa teknik imkanlar genişlemesine rağmen
+
+1907
+01:28:52,880 --> 01:28:58,200
+Türkiye'de körlerin uzmanlık keskinliklerinin düşme riski var.
+
+1908
+01:28:58,280 --> 01:29:06,860
+Çünkü şu insanlar bir şeyde uzman olmak için bir alanda uzman olmak için harcamaları gereken vakti
+
+1909
+01:29:06,860 --> 01:29:09,520
+harcama konusunda tedirgin olacak körler.
+
+1910
+01:29:09,600 --> 01:29:11,160
+Görenlerde oluyor bu arada.
+
+1911
+01:29:11,160 --> 01:29:13,740
+Yani görenlerde de var bu.
+
+1912
+01:29:13,960 --> 01:29:20,280
+Ama bizde daha yoğun bir zaman yatırımı gerektiği için ve göreceğiz ki insanlar ehliyet için
+
+1913
+01:29:20,280 --> 01:29:27,400
+yani bir konuda sahip olmaları gereken ehliyet için harcamaları beklenen zamanı harcayamayacak olacaklar.
+
+1914
+01:29:27,460 --> 01:29:29,280
+Mesela kitap okumayacak, podcast dinleyecek.
+
+1915
+01:29:29,400 --> 01:29:30,000
+Anlatabiliyor muyum?
+
+1916
+01:29:30,220 --> 01:29:30,480
+Evet.
+
+1917
+01:29:30,620 --> 01:29:31,320
+Hap isteyecek.
+
+1918
+01:29:31,400 --> 01:29:32,300
+Her şey hap olsun.
+
+1919
+01:29:32,360 --> 01:29:33,300
+Bu çünkü niye?
+
+1920
+01:29:33,440 --> 01:29:34,560
+Çok fazla şey var.
+
+1921
+01:29:34,740 --> 01:29:35,920
+Zihin organize değil.
+
+1922
+01:29:35,920 --> 01:29:39,540
+Materyaller yapılandırılmış şekilde önüne gelmemiş.
+
+1923
+01:29:39,640 --> 01:29:40,480
+Anlatabiliyor muyum?
+
+1924
+01:29:40,580 --> 01:29:43,300
+Çünkü sen bir gören olarak gidiyorsun program olmadan örnek at.
+
+1925
+01:29:43,320 --> 01:29:45,320
+Açıyorsun videoyu gözünün önünde değil mi?
+
+1926
+01:29:45,400 --> 01:29:46,020
+Görüyor ya adam.
+
+1927
+01:29:46,060 --> 01:29:47,240
+Gözünün önünde adam anlatıyor.
+
+1928
+01:29:47,300 --> 01:29:48,240
+Canlı canlı.
+
+1929
+01:29:48,300 --> 01:29:49,460
+Tabii sen şimdi gir bakayım.
+
+1930
+01:29:49,600 --> 01:29:55,700
+Efendim Yudemide ya da ne bileyim herhangi bir şeyde öyle doğallaştırılmış eğitim alabiliyor musun?
+
+1931
+01:29:55,820 --> 01:29:57,360
+Niye biz eğitim eğitim diye şey yapıyoruz?
+
+1932
+01:29:57,440 --> 01:29:59,040
+Bunu eğitim yayınlarında konuşacağız.
+
+1933
+01:29:59,040 --> 01:30:04,260
+Bu insanların zaman kazanması yani zaman kaybetmesi o kadar önemli bir şey ki.
+
+1934
+01:30:04,280 --> 01:30:07,200
+Bir odaklanmış bilgi lazım bu insanlara tamam mı?
+
+1935
+01:30:07,260 --> 01:30:09,100
+Odaklanmış, derlenmiş, toplanmış.
+
+1936
+01:30:09,340 --> 01:30:17,480
+Kendi araştırmaları gerektiğinde kaybedecekleri zamanı kaybetmemeyeceklerinin garantisinin olduğu bir model lazım.
+
+1937
+01:30:17,680 --> 01:30:18,040
+Evet, evet.
+
+1938
+01:30:18,120 --> 01:30:22,740
+İkincisi, ikincisi şimdi her şeyi öğrenmek günümüzde kolay.
+
+1939
+01:30:22,880 --> 01:30:26,640
+Ama birinin tecrübesine edinmek hala maliyetli bir şey.
+
+1940
+01:30:26,640 --> 01:30:35,340
+Yani benim öğrenirken zorlandığım şeyleri, çözdüğüm problemleri, nasıl çözdüğümü öğrenmek senin için başka şey.
+
+1941
+01:30:35,580 --> 01:30:39,700
+Benim öğrendiğim materyalleri kullanarak benim gibi öğrenmem başka şey.
+
+1942
+01:30:39,760 --> 01:30:41,860
+Sana burada şey lazım.
+
+1943
+01:30:42,000 --> 01:30:43,520
+İkinci olarak kastediğim o.
+
+1944
+01:30:43,720 --> 01:30:45,360
+Deneyim alman lazım.
+
+1945
+01:30:45,480 --> 01:30:46,880
+Pratiklik alman lazım.
+
+1946
+01:30:47,000 --> 01:30:49,120
+Evet, bilgi, rafineri alman lazım.
+
+1947
+01:30:49,280 --> 01:30:53,940
+Ama benim kazandığım deneyimi de senin benden kazanabilmen lazım.
+
+1948
+01:30:53,940 --> 01:30:58,520
+Benim yapmamam gereken şeylerin ne olduğunu senin anlaman lazım.
+
+1949
+01:30:58,740 --> 01:31:02,120
+Çünkü günümüzde yapa yapa öğrenmek artık zaman kaybı.
+
+1950
+01:31:02,200 --> 01:31:04,000
+O hatayı yapmak zaman kaybı.
+
+1951
+01:31:04,060 --> 01:31:07,260
+Hele kör camiasında zaten dikkat süreleri gittikçe düşüyor.
+
+1952
+01:31:07,560 --> 01:31:09,400
+Zaten materyal sıkıntısı var.
+
+1953
+01:31:09,540 --> 01:31:18,220
+Ben tabii eğitim konusunda daha detaylı görüşlerimi bildireceğim ama burada insanların neyi görmediğini fark etmiş olmak çok acıklı bir şey.
+
+1954
+01:31:18,220 --> 01:31:19,660
+Maalesef diyorum ve...
+
+1955
+01:31:19,660 --> 01:31:21,780
+Yani oydu onu söyleyeceğim ya.
+
+1956
+01:31:21,880 --> 01:31:25,560
+Hatta bunu bir gün bir e-posta grubunun Mahir Saygı Beyefendi.
+
+1957
+01:31:25,640 --> 01:31:27,320
+Bunu alalım Mahir Bey bir gün yayına.
+
+1958
+01:31:27,400 --> 01:31:32,540
+Bak o alanı psikoloji olduğu için psikolog diyebiliyorum psikolojik danışman da olabilir.
+
+1959
+01:31:32,700 --> 01:31:33,520
+Şimdi çok emin değilim.
+
+1960
+01:31:33,700 --> 01:31:35,440
+Bu zaman meselesi çok önemli.
+
+1961
+01:31:35,580 --> 01:31:37,280
+Çünkü zamanını yönetemediğin için.
+
+1962
+01:31:37,400 --> 01:31:38,840
+Yani bir şeyde uzmanlaşmak istiyorsun.
+
+1963
+01:31:39,000 --> 01:31:39,800
+İki saat izliyorsun.
+
+1964
+01:31:40,020 --> 01:31:41,880
+Hani bir gören gibi verimli çalışamıyorsun ya.
+
+1965
+01:31:42,000 --> 01:31:42,860
+Materyal eksik bir şey.
+
+1966
+01:31:42,940 --> 01:31:43,380
+Tabii canım.
+
+1967
+01:31:43,380 --> 01:31:45,120
+Çalışımın moralin bozuluyor.
+
+1968
+01:31:45,360 --> 01:31:46,780
+Başladığı şeyi bırakıyorsun.
+
+1969
+01:31:46,940 --> 01:31:48,880
+Bir şeyi, iki konuyu, üç konuyu bırakıyorsun.
+
+1970
+01:31:49,040 --> 01:31:53,000
+Ondan sonra hayatını düşük dozlu bir entertainment şeyinde geçiriyorsun.
+
+1971
+01:31:53,140 --> 01:31:57,020
+Yani mesela kitap okuyarak edineceğim bir yedin gibi podcast izliyorsun.
+
+1972
+01:31:57,200 --> 01:31:57,380
+İşte...
+
+1973
+01:31:58,460 --> 01:32:04,040
+Okuyarak belki blog yazısı okuyarak öğrenebileceğim bir şeyi short videosunu da ne bileyim normal videoda öğrenmeye çalışıyorsun.
+
+1974
+01:32:04,040 --> 01:32:09,640
+Çünkü o yenilgiyle tekrar tekrar o kaygıyı taşımak istemiyor.
+
+1975
+01:32:09,740 --> 01:32:10,340
+Anlatabiliyor muyum?
+
+1976
+01:32:10,500 --> 01:32:11,920
+Yani o başarısızlık kaygısı.
+
+1977
+01:32:11,920 --> 01:32:15,100
+Şu anda bu önemli bir kısmı.
+
+1978
+01:32:15,140 --> 01:32:16,800
+Beyaz yakalı da olmuş körlerin.
+
+1979
+01:32:16,900 --> 01:32:18,180
+Ben tahmin ediyorum tabii.
+
+1980
+01:32:18,300 --> 01:32:20,060
+Ben bunu dediğim gibi bunu başta da söyleyeyim.
+
+1981
+01:32:20,220 --> 01:32:21,920
+Amperik olarak şu an gösteremem.
+
+1982
+01:32:22,160 --> 01:32:24,860
+Hiç açmazlarından bir tanesi.
+
+1983
+01:32:25,020 --> 01:32:29,660
+Yani materyal yapılandırılmış bir müfredat, bir pedagojik bir ölçü...
+
+1984
+01:32:29,660 --> 01:32:33,920
+...ölçüleyip sonuç çıktısı ölçülmüş bir şey müfredat yok alanlarında.
+
+1985
+01:32:34,000 --> 01:32:35,040
+Ve yoruluyorlar.
+
+1986
+01:32:35,080 --> 01:32:38,600
+Ve artık belli bir noktadan sonra o emeği harcamaya eriniyorlar.
+
+1987
+01:32:38,600 --> 01:32:42,820
+Ve daha düşük seviye şeylerle düşmeden yollarına devam edecek kadar.
+
+1988
+01:32:42,940 --> 01:32:43,700
+Anlatabiliyor muyum?
+
+1989
+01:32:43,780 --> 01:32:45,180
+Yani hani nasıl söylenir bu?
+
+1990
+01:32:45,820 --> 01:32:47,740
+Yani öldürmeyecek kadar yaşamak yani.
+
+1991
+01:32:47,860 --> 01:32:48,120
+Evet.
+
+1992
+01:32:48,280 --> 01:32:48,760
+Bu...
+
+1993
+01:32:48,760 --> 01:32:49,540
+Riske girmeden.
+
+1994
+01:32:49,540 --> 01:32:49,740
+Evet.
+
+1995
+01:32:49,980 --> 01:32:53,060
+Bir gün gerçekten Mahir Bey'i alalım yayına.
+
+1996
+01:32:53,160 --> 01:32:54,060
+Yani nasıl şey olursa.
+
+1997
+01:32:54,120 --> 01:32:55,140
+Konuşalım kendisiyle.
+
+1998
+01:32:55,140 --> 01:33:00,160
+Bunun mesela insan bilincine, piskişeye yaptığı tahribatı bize anlatsın.
+
+1999
+01:33:00,260 --> 01:33:02,500
+Çünkü çok önemli bir şey o.
+
+2000
+01:33:02,640 --> 01:33:03,300
+Yani bir şey...
+
+2001
+01:33:03,300 --> 01:33:06,560
+Bunu eğitim yayınları serisinin birinde Mahir Bey'i konuk alalım.
+
+2002
+01:33:06,560 --> 01:33:06,780
+Evet.
+
+2003
+01:33:06,780 --> 01:33:09,940
+Çünkü bak bir şeyin uzmanı olmanın verdiği has çok aşka bir şey.
+
+2004
+01:33:10,100 --> 01:33:10,600
+O mesela...
+
+2005
+01:33:10,600 --> 01:33:11,560
+Şahsen biliyorum.
+
+2006
+01:33:11,620 --> 01:33:13,260
+Ben bunu şahsen biliyorum.
+
+2007
+01:33:13,320 --> 01:33:16,120
+Bu mesela bu topluluğun elinden alınmış bir şey.
+
+2008
+01:33:16,880 --> 01:33:17,280
+Bu topluluğun...
+
+2009
+01:33:17,280 --> 01:33:19,920
+Ero topluluğunu kendisinin bilerek bıraktığı bir şey.
+
+2010
+01:33:19,960 --> 01:33:20,200
+Tamam.
+
+2011
+01:33:20,600 --> 01:33:21,140
+O da evet.
+
+2012
+01:33:21,280 --> 01:33:21,460
+Evet.
+
+2013
+01:33:21,560 --> 01:33:22,060
+O da doğru.
+
+2014
+01:33:22,240 --> 01:33:25,240
+Ama sonuç itibariyle bu topluluğun tadamadığı bir şey.
+
+2015
+01:33:25,400 --> 01:33:27,380
+Yani bu topluluk derken bizden bahsediyorum.
+
+2016
+01:33:27,520 --> 01:33:29,060
+Bu topluluk derken yani şey...
+
+2017
+01:33:29,060 --> 01:33:30,520
+Hani bu topluluksuz değil yani.
+
+2018
+01:33:30,600 --> 01:33:31,500
+Bizden bahsediyorum.
+
+2019
+01:33:31,640 --> 01:33:32,900
+Ya alınmış bir şey.
+
+2020
+01:33:33,180 --> 01:33:35,760
+O yüzden bir gün gerçekten Mahir Bey'i alalım yani.
+
+2021
+01:33:36,080 --> 01:33:36,540
+Bunu...
+
+2022
+01:33:36,540 --> 01:33:38,180
+Çünkü dedim ya ben...
+
+2023
+01:33:38,180 --> 01:33:39,540
+Bora şey yapıyorum yani.
+
+2024
+01:33:39,780 --> 01:33:40,980
+İnsanların da...
+
+2025
+01:33:40,980 --> 01:33:42,760
+Ben dahi tartışırken...
+
+2026
+01:33:42,760 --> 01:33:43,980
+Neyi söylerken...
+
+2027
+01:33:43,980 --> 01:33:45,680
+Neyi söylememek...
+
+2028
+01:33:45,680 --> 01:33:47,200
+Söylemediklerini...
+
+2029
+01:33:47,200 --> 01:33:49,720
+Hangi noktada dillerini ısırdıklarını...
+
+2030
+01:33:49,720 --> 01:33:54,800
+Biliyorum mesela çok işte polemiğe girdiğim insanlarınla bile aslında ben bunu hiçbir yerde söylememiştim.
+
+2031
+01:33:54,860 --> 01:33:55,220
+Söylemediğim...
+
+2032
+01:33:55,220 --> 01:33:56,900
+Empati yapabiliyorum aslında.
+
+2033
+01:33:57,180 --> 01:33:57,780
+Yapıyorum da.
+
+2034
+01:33:58,020 --> 01:33:59,240
+Fakat şeydir yani...
+
+2035
+01:33:59,240 --> 01:34:00,220
+Bunu bilmek lazım.
+
+2036
+01:34:00,380 --> 01:34:06,000
+Yani bizim sınırlıklarımızı yani bizi sınırlayan şeyin körlük olmadığını...
+
+2037
+01:34:06,000 --> 01:34:10,220
+O sınırlayan başka şartlar hakkında özgüvenli tartışmamız lazım.
+
+2038
+01:34:10,380 --> 01:34:12,540
+Benim bu zaman meselesi şeyim oydu yani.
+
+2039
+01:34:12,660 --> 01:34:14,840
+Zaman kaybetmek çok kötü bir şeydir arkadaşlar.
+
+2040
+01:34:14,840 --> 01:34:15,840
+Yani...
+
+2041
+01:34:15,840 --> 01:34:17,840
+Geri alınamayacak tek şey.
+
+2042
+01:34:17,980 --> 01:34:18,220
+Evet.
+
+2043
+01:34:18,220 --> 01:34:20,060
+Yani hani baktığınız zaman...
+
+2044
+01:34:20,060 --> 01:34:21,940
+Geri alınamayacak tek şey.
+
+2045
+01:34:22,120 --> 01:34:23,200
+Bizim de zamanımız bitti.
+
+2046
+01:34:23,620 --> 01:34:24,180
+Evet.
+
+2047
+01:34:24,480 --> 01:34:25,640
+Bak geri alamıyoruz.
+
+2048
+01:34:25,860 --> 01:34:26,060
+Evet.
+
+2049
+01:34:26,180 --> 01:34:29,120
+Yani şu yayının buraya gideceğini tahammel edebilir misin sonra?
+
+2050
+01:34:29,220 --> 01:34:30,100
+Hayır alakası yok.
+
+2051
+01:34:30,180 --> 01:34:30,360
+Ben komponent hazırlamıştım.
+
+2052
+01:34:30,360 --> 01:34:32,260
+Açk önümde duruyor hala biliyor musun?
+
+2053
+01:34:32,360 --> 01:34:33,860
+Biz de siparişi olamazsın.
+
+2054
+01:34:34,000 --> 01:34:34,980
+Ben kapatalı çok oldu.
+
+2055
+01:34:35,080 --> 01:34:35,840
+Vazgeçtim ben.
+
+2056
+01:34:35,940 --> 01:34:36,380
+Anladın.
+
+2057
+01:34:37,120 --> 01:34:37,640
+Evet.
+
+2058
+01:34:38,020 --> 01:34:38,180
+Evet.
+
+2059
+01:34:38,180 --> 01:34:39,860
+Bugünkü programımızın da...
+
+2060
+01:34:39,860 --> 01:34:41,500
+Bunun başlığını ne koyacağız acaba?
+
+2061
+01:34:41,640 --> 01:34:43,280
+Bunun en zor kısım burası.
+
+2062
+01:34:43,360 --> 01:34:43,820
+Hadi bakalım.
+
+2063
+01:34:44,000 --> 01:34:45,060
+Ya ona bakacağım ben.
+
+2064
+01:34:45,140 --> 01:34:47,400
+Onu ben Whisper'dan bir geçirdim mi...
+
+2065
+01:34:47,400 --> 01:34:48,240
+Benim...
+
+2066
+01:34:48,240 --> 01:34:50,320
+...skilim onun üzerinde çalışır.
+
+2067
+01:34:50,400 --> 01:34:50,940
+Sen rahat ol.
+
+2068
+01:34:50,940 --> 01:34:51,320
+Eyvah.
+
+2069
+01:34:51,820 --> 01:34:53,400
+Benim çok güzel skill'lerim var.
+
+2070
+01:34:53,480 --> 01:34:53,860
+Tamam mı?
+
+2071
+01:34:54,240 --> 01:34:55,140
+Allah Allah.
+
+2072
+01:34:55,560 --> 01:34:56,800
+Sende yok öyle skill'ler.
+
+2073
+01:34:56,900 --> 01:34:58,400
+Ben çok skill'liyimdir bu konuda.
+
+2074
+01:34:58,400 --> 01:34:59,960
+Cam kırıklarım var.
+
+2075
+01:35:00,040 --> 01:35:00,240
+Ya.
+
+2076
+01:35:00,580 --> 01:35:01,760
+Benim de şakır taşlarım var.
+
+2077
+01:35:01,820 --> 01:35:02,760
+Ne olmuş Allah Allah.
+
+2078
+01:35:03,060 --> 01:35:04,120
+Bir ili ufaklı yani.
+
+2079
+01:35:04,260 --> 01:35:04,800
+Allah Allah.
+
+2080
+01:35:04,980 --> 01:35:06,400
+Neden bahsediyorsun sen şimdi?
+
+2081
+01:35:07,040 --> 01:35:07,340
+Evet.
+
+2082
+01:35:07,480 --> 01:35:09,480
+Arkadaşlar bir bölümün daha sonuna geldik.
+
+2083
+01:35:09,580 --> 01:35:11,440
+İlk 10 bölümü tamamlamış olduk.
+
+2084
+01:35:12,040 --> 01:35:14,840
+Bundan sonra artık Allah'a emanet gideceğiz yani böyle.
+
+2085
+01:35:15,420 --> 01:35:15,980
+Yürüyeceğiz.
+
+2086
+01:35:16,780 --> 01:35:18,360
+Çok konuşacak konumuz var.
+
+2087
+01:35:18,680 --> 01:35:20,080
+Söylenecek çok sözümüz var.
+
+2088
+01:35:20,200 --> 01:35:22,260
+Ama bir türlü sizin sesiniz çıkmıyor yani.
+
+2089
+01:35:22,580 --> 01:35:22,800
+Evet.
+
+2090
+01:35:23,040 --> 01:35:25,060
+Artık azarlasam mı ne yapsam ya ne diyeyim?
+
+2091
+01:35:25,060 --> 01:35:26,900
+Ben niye okşuruyorum bu arada Bora'ya?
+
+2092
+01:35:26,980 --> 01:35:28,180
+Benden bulaşmamıştır artık.
+
+2093
+01:35:28,400 --> 01:35:28,840
+Bu konuda.
+
+2094
+01:35:28,940 --> 01:35:31,140
+Evet artık birinin azarlaması lazım kardeşim.
+
+2095
+01:35:31,280 --> 01:35:33,120
+Bak bu artık.
+
+2096
+01:35:33,320 --> 01:35:34,100
+Bu artık yeter.
+
+2097
+01:35:34,620 --> 01:35:35,720
+Ya arkadaşlar siz.
+
+2098
+01:35:35,720 --> 01:35:38,600
+Lan yazacaksanız yazın dalacağım artık ama baka size yeter.
+
+2099
+01:35:38,760 --> 01:35:39,580
+Yani hayır şu.
+
+2100
+01:35:39,760 --> 01:35:41,680
+Bak izleniyor da bu videolar ben bunu görüyorum da.
+
+2101
+01:35:41,800 --> 01:35:42,420
+Yani o da var.
+
+2102
+01:35:42,600 --> 01:35:43,080
+Ben de görüyorum.
+
+2103
+01:35:43,080 --> 01:35:45,600
+Arkadaşlar yani çek şey yapma yani olmadı yani.
+
+2104
+01:35:46,280 --> 01:35:47,080
+Çok saçmalıyorsunuz.
+
+2105
+01:35:49,320 --> 01:35:50,080
+Diyebilirsiniz yani.
+
+2106
+01:35:50,600 --> 01:35:52,500
+Bence güzel de dinliyorlar ha var ya.
+
+2107
+01:35:52,500 --> 01:35:55,660
+Yani ortalama izlenme süreleri de güzel yani.
+
+2108
+01:35:55,980 --> 01:35:57,380
+Tabii sen onları görmüyorsun ama.
+
+2109
+01:35:57,400 --> 01:35:58,080
+Evet evet evet.
+
+2110
+01:35:58,080 --> 01:36:02,240
+Ortalama 20 dakika 16 saniye falan gözüküyor.
+
+2111
+01:36:02,420 --> 01:36:03,960
+Yani ortalama 20 dakika.
+
+2112
+01:36:04,440 --> 01:36:04,780
+Çok iyi.
+
+2113
+01:36:04,900 --> 01:36:06,360
+Böyle uzun uzun ölçü için çok iyi.
+
+2114
+01:36:06,360 --> 01:36:07,620
+Böyle uzun uzun videolar için çok iyi.
+
+2115
+01:36:07,780 --> 01:36:08,960
+Belli izleniyor da.
+
+2116
+01:36:09,420 --> 01:36:11,560
+Ama insanlar ses soluk çıkarmıyor.
+
+2117
+01:36:11,620 --> 01:36:12,980
+Ama bak ben tekrar söyleyeyim.
+
+2118
+01:36:13,080 --> 01:36:15,020
+Bu topluluğu kurmamız lazım bizim.
+
+2119
+01:36:15,140 --> 01:36:17,260
+Muhtemelen insanlar anlı kabarlı şeyler.
+
+2120
+01:36:17,260 --> 01:36:18,760
+Değil mi?
+
+2121
+01:36:18,960 --> 01:36:21,140
+Bak bir bu topluluk.
+
+2122
+01:36:21,600 --> 01:36:22,080
+Bir bu.
+
+2123
+01:36:22,260 --> 01:36:24,080
+Şimdi Meriç Bey'den geçen hafta bahsetmiş.
+
+2124
+01:36:24,240 --> 01:36:25,380
+Bir gün alalım diye yayını.
+
+2125
+01:36:25,380 --> 01:36:27,400
+Mahir Bey'den bahsettik.
+
+2126
+01:36:27,480 --> 01:36:30,600
+Bizim burada bahsetmediğimiz başka konuk adaya da.
+
+2127
+01:36:30,600 --> 01:36:31,900
+Muzdaha.
+
+2128
+01:36:32,440 --> 01:36:34,200
+Ve bu topluluğu kuralım evet Bora ya.
+
+2129
+01:36:34,260 --> 01:36:35,380
+Biz bunu gel size geciktirmeyelim.
+
+2130
+01:36:35,480 --> 01:36:36,380
+Bu topluluğu kuralım evet.
+
+2131
+01:36:36,500 --> 01:36:37,300
+Ha bu hafta içinde kuruyoruz.
+
+2132
+01:36:37,300 --> 01:36:40,280
+Şunu şu yayını bir kapattıktan sonra bu hafta içinde bir şey.
+
+2133
+01:36:40,580 --> 01:36:42,080
+Bu hafta içinde kuralım o topluluğu.
+
+2134
+01:36:42,240 --> 01:36:42,700
+Yeter artık.
+
+2135
+01:36:42,800 --> 01:36:43,880
+Yeter bak bana gına geldi.
+
+2136
+01:36:43,960 --> 01:36:45,200
+Bu insanlardan ses soluk çıkma.
+
+2137
+01:36:45,280 --> 01:36:46,740
+En son sanat alacağım sinerinden yeter.
+
+2138
+01:36:47,740 --> 01:36:48,760
+Kapat program Mustafa abi.
+
+2139
+01:36:48,760 --> 01:36:49,380
+Ben mi kapatacağım?
+
+2140
+01:36:49,620 --> 01:36:50,940
+Ben açtım sen kapat.
+
+2141
+01:36:51,260 --> 01:36:51,820
+Sen kapat.
+
+2142
+01:36:51,880 --> 01:36:52,560
+Ne olur sen kapat.
+
+2143
+01:36:52,720 --> 01:36:53,820
+Nasıl kapatılıyordu ya?
+
+2144
+01:36:54,820 --> 01:36:55,340
+Çevir.
+
+2145
+01:36:55,740 --> 01:36:56,360
+Allah Allah.
+
+2146
+01:36:57,060 --> 01:36:57,660
+Bir dakika.
+
+2147
+01:36:58,240 --> 01:36:58,800
+Şöyle.
+
+2148
+01:36:59,260 --> 01:36:59,620
+Bir dakika.
+
+2149
+01:36:59,760 --> 01:37:00,740
+Bora nasıl yapıyordu?
+
+2150
+01:37:01,220 --> 01:37:01,660
+Bir dakika.
+
+2151
+01:37:02,140 --> 01:37:03,700
+Eski programları izle gel falan.
+
+2152
+01:37:04,300 --> 01:37:04,860
+Bora.
+
+2153
+01:37:06,540 --> 01:37:07,100
+Evet.
+
+2154
+01:37:07,300 --> 01:37:09,240
+Şey ya nasıl kapatılıyordu annem bu?
+
+2155
+01:37:11,920 --> 01:37:13,900
+Şey var ya.
+
+2156
+01:37:14,280 --> 01:37:17,860
+Hani eve yedi alınan çamaşır makineyi yaşlı babaannenin kullanamadığı için.
+
+2157
+01:37:18,440 --> 01:37:20,600
+Bora gel kapat oğlum şunu falan diye.
+
+2158
+01:37:21,830 --> 01:37:22,830
+Şöyle yapacağız.
+
+2159
+01:37:23,830 --> 01:37:25,890
+Her şey bir tecrübedir.
+
+2160
+01:37:25,950 --> 01:37:26,650
+Bir de meyelim bakalım.
+
+2161
+01:37:26,730 --> 01:37:27,170
+Şöyle yapalım.
+
+2162
+01:37:27,230 --> 01:37:27,670
+Hadi bakalım.
+
+2163
+01:37:27,770 --> 01:37:28,450
+Evet arkadaşlar.
+
+2164
+01:37:28,770 --> 01:37:31,230
+Bugünkü yayınımızın sonuna geldik.
+
+2165
+01:37:31,510 --> 01:37:33,450
+Bir sonraki inceleme imleci yayınında.
+
+2166
+01:37:33,650 --> 01:37:35,710
+Umarım komplementleri konuşacağız.
+
+2167
+01:37:35,810 --> 01:37:36,770
+Ama emin değiliz yani.
+
+2168
+01:37:36,970 --> 01:37:37,410
+Neler olur.
+
+2169
+01:37:37,410 --> 01:37:39,410
+Bir de bir sonraki inceleme imleci yayınında.
+
+2170
+01:37:39,470 --> 01:37:42,830
+Yenine kadar Mustafa abi komponente komponent demeyi bırakacak inşallah.
+
+2171
+01:37:42,970 --> 01:37:44,090
+Ben yine neyi dedim değil mi?
+
+2172
+01:37:44,150 --> 01:37:44,870
+Komponent demedim değil mi?
+
+2173
+01:37:44,870 --> 01:37:45,150
+Komponent diyorsun.
+
+2174
+01:37:45,150 --> 01:37:45,830
+Komponent diyorsun.
+
+2175
+01:37:45,990 --> 01:37:47,590
+Ya benim böyle bir şeyim var bu arada.
+
+2176
+01:37:47,710 --> 01:37:50,910
+Mesela kat kapya biber var ya.
+
+2177
+01:37:51,030 --> 01:37:51,170
+Evet.
+
+2178
+01:37:51,270 --> 01:37:53,950
+Ben mesela bana çok uzun süre katya biber demiştim.
+
+2179
+01:37:54,150 --> 01:37:54,670
+Katya.
+
+2180
+01:37:54,850 --> 01:37:55,530
+Katya evet.
+
+2181
+01:37:55,670 --> 01:37:56,070
+Katya.
+
+2182
+01:37:56,070 --> 01:37:57,530
+Ya şu hareketi yapma bak.
+
+2183
+01:37:57,690 --> 01:37:59,070
+Yani gerçekten.
+
+2184
+01:37:59,510 --> 01:38:01,030
+Mesela böyle bir şey var.
+
+2185
+01:38:01,110 --> 01:38:03,630
+Mesela gene komponente komponent dedim değil mi?
+
+2186
+01:38:03,850 --> 01:38:04,030
+Evet.
+
+2187
+01:38:04,670 --> 01:38:04,910
+Peki.
+
+2188
+01:38:06,910 --> 01:38:11,650
+Bir sonraki yayında artık komponentleri konuşacağız diye düşünüyorum.
+
+2189
+01:38:11,790 --> 01:38:12,750
+Yani inşallah.
+
+2190
+01:38:12,750 --> 01:38:17,070
+İnceleme imleci'nin 11. yayınında görüşmek üzere kendi gününde kendi saatinde
+
+2191
+01:38:17,070 --> 01:38:17,690
+diyemiyorum.
+
+2192
+01:38:17,890 --> 01:38:21,710
+Yani çünkü ama bir gün gelecek tekrar o kendi günün kendi saati oturacak.
+
+2193
+01:38:21,790 --> 01:38:23,090
+Emin olamıyoruz yani arkadaşlar.
+
+2194
+01:38:23,090 --> 01:38:28,630
+Çünkü bu hafta mesela hastalık ve benim bir iki günlük programım yoğunluğum sebep oldu buna.
+
+2195
+01:38:28,690 --> 01:38:29,850
+Bir sonraki yayında görüşürüz.
+
+2196
+01:38:29,970 --> 01:38:33,390
+Ama dediğimiz gibi görüşlerinizi yazın arkadaşlar.
+
+2197
+01:38:33,530 --> 01:38:37,210
+Özellikle bu yayında biraz spontane çok fazla şey dokunduğumuzu hissedim.
+
+2198
+01:38:37,410 --> 01:38:39,110
+Bir zahmet bir iki şey söyle canım ha.
+
+2199
+01:38:39,270 --> 01:38:40,490
+Hadi görüşürüyoruz bayban.
+
+2200
+01:38:43,420 --> 01:38:44,760
+Ustama böyle kalıyormuş.
+
+2201
+01:38:47,960 --> 01:38:50,360
+Arkadaşlar videomuzu beğenin.
+
+2202
+01:38:50,600 --> 01:38:51,920
+Yorumlarınızı bizlerle paylaşın.
+
+2203
+01:38:51,980 --> 01:38:53,440
+Fişirlerinizi mutlaka söyleyin.
+
+2204
+01:38:53,440 --> 01:38:55,600
+Ve videoyu da paylaşın sevdiklerinizle.
+
+2205
+01:38:55,660 --> 01:38:57,300
+Bak bunlar böyle bıdı bıdı bir şeyler konuşuyor.
+
+2206
+01:38:57,380 --> 01:38:58,520
+Sen de bak lan falan yapın.
+
+2207
+01:38:58,620 --> 01:39:00,780
+Ne diyor lan bu falan diye böyle paylaşın ki.
+
+2208
+01:39:01,100 --> 01:39:01,780
+Biraz şey olsun.
+
+2209
+01:39:01,900 --> 01:39:04,660
+İnsanlar da bizi daha fazla görsünler.
+
+2210
+01:39:04,860 --> 01:39:07,340
+Bu arada bir sorum olsun buradan.
+
+2211
+01:39:07,500 --> 01:39:09,360
+Buraya kadar izleyenler cevap alsın.
+
+2212
+01:39:09,440 --> 01:39:10,620
+Biraz huni etkisi yapalım.
+
+2213
+01:39:11,000 --> 01:39:14,180
+Videonun diğer videolardan itibaren şey fikrim var.
+
+2214
+01:39:14,680 --> 01:39:17,240
+Ekranın görseli daha dinamik olsun istiyorum.
+
+2215
+01:39:17,380 --> 01:39:19,020
+Bu konuda önerisi fikri olan varsa.
+
+2216
+01:39:19,020 --> 01:39:22,280
+Ekranda şu dönebilir aslında abi falan filan diyenleriniz varsa da.
+
+2217
+01:39:22,380 --> 01:39:23,380
+Yorumlara bekliyorum.
+
+2218
+01:39:23,440 --> 01:39:24,700
+Programı kapatıyoruz.
+
+2219
+01:39:24,880 --> 01:39:25,840
+Kendinize iyi bakın.
+
+2220
+01:39:25,940 --> 01:39:27,600
+Bir sonraki bölümde görüşürüz arkadaşlar.
+
+2221
+01:39:27,860 --> 01:39:27,880
+Aa bir şey söyleyeceğim.
+
+2222
+01:39:27,880 --> 01:39:29,980
+Aa bak son dakika Mustafa unutmadı.
+
+2223
+01:39:30,140 --> 01:39:31,140
+Evet onu söyleyeyim.
+
+2224
+01:39:31,340 --> 01:39:33,600
+Şimdi bir Alman hukukçu yazardı.
+
+2225
+01:39:33,780 --> 01:39:35,660
+İsmini unuttuğum için özür dilerim.
+
+2226
+01:39:35,740 --> 01:39:36,480
+Bir roman bu.
+
+2227
+01:39:36,780 --> 01:39:42,980
+Az önce bahsettiğimiz topu küçük düşme karşısında insanoğlu neleri feda edebilir?
+
+2228
+01:39:43,140 --> 01:39:46,700
+Anlamak için Getem'de bulabileceğiniz bir roman öneriyim.
+
+2229
+01:39:46,820 --> 01:39:48,620
+Okuyucu ve filmi de var aslında.
+
+2230
+01:39:49,020 --> 01:39:51,440
+Filmi de var da filmi bitimlenmiş değil diye biliyorum.
+
+2231
+01:39:51,580 --> 01:39:52,520
+Getem'de yoktur.
+
+2232
+01:39:52,520 --> 01:39:53,280
+Ama romanı var.
+
+2233
+01:39:53,380 --> 01:39:54,780
+Şimdi romancının adını unuttum.
+
+2234
+01:39:54,920 --> 01:39:56,180
+Alman bir hukukçu aslında.
+
+2235
+01:39:56,360 --> 01:39:58,320
+Ama yazarsanız okuyucu diye çıkar.
+
+2236
+01:39:58,460 --> 01:40:01,560
+Metin olarak sesli insan sesi olarak da var diye biliyorum.
+
+2237
+01:40:01,960 --> 01:40:03,800
+O romanı okuyabilirsiniz arkadaşlar.
+
+2238
+01:40:04,500 --> 01:40:10,540
+Burada çok bazı konularda kimseyi incitmemek için çok detaylandıramadım.
+
+2239
+01:40:10,700 --> 01:40:12,460
+Yani burada hassas o meseleleri.
+
+2240
+01:40:12,460 --> 01:40:19,960
+Aslında arka planını insanların onurlarını korumak için neleri feda edebileceklerini, küçük düşmek için neleri feda edebileceklerini.
+
+2241
+01:40:19,960 --> 01:40:21,140
+Ben de okuyacağım lan merak etme.
+
+2242
+01:40:21,200 --> 01:40:22,900
+Okuyucu romanını okuyabilirsiniz.
+
+2243
+01:40:23,280 --> 01:40:26,500
+Bora'nın bazı sorduğu sorular orada gizli diye düşünüyorum.
+
+2244
+01:40:26,720 --> 01:40:29,020
+Tabii bu işin arkası kuram ama o dediğin gibi.
+
+2245
+01:40:29,260 --> 01:40:30,020
+Yani o kuramsal şeyleri çok...
+
+2246
+01:40:30,020 --> 01:40:31,620
+O bizim kanalımızın konusu değil.
+
+2247
+01:40:31,640 --> 01:40:32,080
+Konusu değil.
+
+2248
+01:40:32,140 --> 01:40:33,680
+Çok şey yapınca da kızıyorlar zaten.
+
+2249
+01:40:33,800 --> 01:40:34,620
+O yüzden bıraktım onu.
+
+2250
+01:40:34,640 --> 01:40:38,580
+Evet çok tribe girmesen yine sosyalistlerin üstünde sakin ol canım.
+
+2251
+01:40:38,800 --> 01:40:38,980
+Peki.
+
+2252
+01:40:39,060 --> 01:40:41,320
+O zaman kendinize iyi bakın.
+
+2253
+01:40:41,620 --> 01:40:42,440
+Görüşmek üzere.
+
+2254
+01:40:42,580 --> 01:40:43,120
+Hoşçakalın.
+
+2255
+01:40:43,180 --> 01:40:44,280
+Bir sonraki bölümde görüşelim.
+
+2256
+01:40:44,300 --> 01:40:44,660
+Görüşmek üzere.
