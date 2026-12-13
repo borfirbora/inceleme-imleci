@@ -1,8 +1,64 @@
 ---
 title: "Program Hakkında"
 image: profile.jpg
+image-alt: "İnceleme İmleci kapak görseli"
 about:
+  id: hero-heading
   template: jolla
+  links:
+    - icon: youtube
+      text: YouTube
+      href: https://www.youtube.com/playlist?list=PLV6yKnB3ZoFU
+    - icon: telegram
+      text: Telegram
+      href: https://t.me/incelemeimleci
+    - icon: whatsapp
+      text: WhatsApp
+      href: https://chat.whatsapp.com/Dpd5KTyclXu7kjTTIBZgu8
+    - icon: rss
+      text: RSS
+      href: index.xml
 ---
 
-About this blog
+:::{#hero-heading}
+**İnceleme İmleci**, görme engelli bilgisayar kullanıcılarının dijital erişilebilirlik, üretkenlik, arayüz mimarisi ve ekran okuyucu etkileşimi üzerine derinlemesine düşündüğü düzenli bir yayın serisidir. Bu sitede YouTube yayınlarına ve bölümlerden derlenen yazılı notlara bir arada ulaşabilirsiniz.
+:::
+
+## Programın Amacı ve Yaklaşımı
+
+Dijital erişilebilirlik tartışmaları çoğu zaman bir uygulamanın ekran okuyucuyla teknik olarak çalışıp çalışmadığı sınırında kalır. Oysa bir aracın erişilebilir olması, onun hızlı, sürdürülebilir ve zihinsel açıdan yormayan bir üretim ortamı sunduğu anlamına gelmez. *İnceleme İmleci*, Türkiye'deki görme engelli teknoloji camiasında yeterince tartışılmayan bu **erişilebilirlik ve verimlilik dengesini** ortak bir gündeme taşımayı amaçlar.
+
+Programda grafik arayüzler topyekûn reddedilmez; her görev için en az sürtünme ve en yüksek kontrol sağlayan aracı bilinçli biçimde seçen **hibrit bir yaklaşım** savunulur. İşaretleme dilleri ve komut satırı araçlarından ekran okuyucu imleçlerine, kapsayıcı ve pencere hiyerarşisinden eylem güdümlü (*event-driven*) arayüz mimarisine kadar ele alınan başlıklar, arayüzleri görsel birer taklit olarak değil **anlamsal (semantik) bir nesne koleksiyonu** olarak kavramaya odaklanır. Her bölüm tek başına takip edilebilir; ancak bölümler bir araya geldikçe kör kullanıcı deneyimini bütüncül biçimde kapsayan bir bilgi ağı oluşturur.
+
+## Neden "İnceleme İmleci"?
+
+Seriye adını veren *inceleme imleci* kavramı üç katmanlı bir anlam taşır:
+
+- **Genel anlamda imleç:** Dijital ortamda metinleri, simgeleri ve bağlamları takip ederek etkileşim kurmayı sağlayan temel araçtır; programın birbiriyle ilişkili konuları izleyen ortak takip çizgisini temsil eder.
+- **Özel ekran okuyucu imleçleri:** İşletim sisteminin standart sistem imlecinden ayrı olarak ekran okuyucuların kullanıcıya bilgi sunmak için geliştirdiği mantıksal imleçlerdir; görme engelli kullanıcının bilgisayarla etkileşim biçiminin fare odaklı klasik modellerden neden kökten farklı olduğunu vurgular.
+- **NVDA'daki İnceleme İmleci (*Review Cursor*):** Sistem odağını yerinden oynatmadan ekrandaki herhangi bir nesneyi ayrıntısıyla incelemeye yarayan mekanizmadır; programın camiada gözden kaçan ayrıntıları mercek altına alma misyonuyla birebir örtüşür.
+
+## Sunucular Hakkında
+
+### Bora FIRLANGEÇ
+
+- **[Baba Programlar](https://youtube.com/c/babaprogramlar)** kanalının sahibi.
+- Yazılım geliştirici bir kör.
+- İzmir'de yaşıyor.
+- E-posta: [bilgi@kodyazabil.me](mailto:bilgi@kodyazabil.me)
+
+### Mustafa Ayçelik
+
+- Sosyolog ve akademisyen.
+- Teknoloji tutkunu ve kodlamacı adayı.
+- Giresun'da yaşıyor.
+- E-posta: [mustafamuhakkik@gmail.com](mailto:mustafamuhakkik@gmail.com)
+
+## Topluluk ve Kurallar
+
+Yayınlarda ele alınan arayüz, ekran okuyucu ve erişilebilirlik konularını anlık ve entelektüel bir zeminde sürdürmek amacıyla **İnceleme İmleci** [Telegram](https://t.me/incelemeimleci) ve [WhatsApp](https://chat.whatsapp.com/Dpd5KTyclXu7kjTTIBZgu8) topluluk grupları kurulmuştur.
+
+Bir teknik destek ya da dosya paylaşım hattı değil, odaklı bir tartışma alanı olarak tasarlanan grupların iki yalın kuralı vardır:
+
+- **Uygulama veya dış bağlantı paylaşımı yapılmaz.**
+- **Sesli mesaj gönderilmez:** Herkesin zamanına saygı gereği görüşler yazılı olarak (gerekirse dikte yardımıyla, okunaklı biçimde) paylaşılır.
