@@ -12,6 +12,7 @@ website:
   draft-mode: gone
   llms-txt: true
   navbar:
+    collapse: false
     right:
       - about.qmd
       - icon: telegram
