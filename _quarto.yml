@@ -14,7 +14,8 @@ website:
   navbar:
     collapse: false
     right:
-      - about.qmd
+      - icon: info
+        href: about.qmd
       - icon: telegram
         href: https://t.me/incelemeimleci
         aria-label: "Telegram Grubumuz"
