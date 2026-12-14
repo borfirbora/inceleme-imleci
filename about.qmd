@@ -49,9 +49,9 @@ Seriye adını veren *inceleme imleci* kavramı üç katmanlı bir anlam taşır
 
 ### Mustafa Ayçelik
 
-- Sosyolog ve akademisyen.
+- Yüksek Lisans öğrencisi.
 - Teknoloji tutkunu ve kodlamacı adayı.
-- Giresun'da yaşıyor.
+- Rize'de yaşıyor.
 - E-posta: [mustafamuhakkik@gmail.com](mailto:mustafamuhakkik@gmail.com)
 
 ## Topluluk ve Kurallar

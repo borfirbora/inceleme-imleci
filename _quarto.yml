@@ -10,6 +10,7 @@ website:
   title: "İnceleme İmleci"
   search: true
   draft-mode: gone
+  llms-txt: true
   navbar:
     right:
       - about.qmd
@@ -19,6 +20,7 @@ website:
       - icon: whatsapp
         href: https://chat.whatsapp.com/Dpd5KTyclXu7kjTTIBZgu8
         aria-label: "WhatsApp Grubumuz"
+
 format:
   html:
     theme:
